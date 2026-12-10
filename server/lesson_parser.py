@@ -373,14 +373,20 @@ def _norm(t: str) -> str:
     return re.sub(r"\s+", " ", t.strip().lower().rstrip(":"))
 
 
+RE_AIUTO = re.compile(r"^\s*(?:>\s*)?(?:aiuto|in parole semplici)\s*:\s*", re.I)
+
+
 def _domande(righe: list[str], r: Renderer, prefisso: str) -> list[dict]:
     out = []
     corrente: list[str] | None = None
     voci: list[list[str]] = []
+    aiuti: dict[int, str] = {}  # B67: "Aiuto: ..." sotto una domanda d'esame = la domanda in parole semplici (non letta dalla voce)
     for riga in righe:
         if re.match(r"^\s*(\d+[.)]|[-*+])\s+", riga):
             corrente = [re.sub(r"^\s*(\d+[.)]|[-*+])\s+", "", riga).strip()]
             voci.append(corrente)
+        elif corrente is not None and RE_AIUTO.match(riga):
+            aiuti[len(voci)] = RE_AIUTO.sub("", riga).strip()
         elif corrente is not None and riga.strip():
             corrente.append(riga.strip())
     if not voci:
@@ -389,11 +395,15 @@ def _domande(righe: list[str], r: Renderer, prefisso: str) -> list[dict]:
             voci = [[testo]]
     for i, v in enumerate(voci, 1):
         src = " ".join(v)
-        out.append({
+        d = {
             "id": f"{prefisso}-q{i}",
             "testo": testo_parlato(src),
             "html": r.frasi(src),
-        })
+        }
+        if aiuti.get(i):
+            d["aiuto"] = testo_parlato(aiuti[i])
+            d["aiuto_html"] = inline_html(aiuti[i], r.ctx)
+        out.append(d)
     return out
 
 

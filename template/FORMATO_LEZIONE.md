@@ -146,6 +146,20 @@ Nei paragrafi (`### Domande`) e in `## Domande d'esame`:
 
 Domande d'esame: 3–6 per lezione, aperte, più ampie (collegano più paragrafi), come quelle di un esame scritto di 2 ore con 3–4 domande.
 
+**Le domande d'esame sono l'unica parte scritta "come all'esame vero" (B67).** Tutta la lezione usa parole semplici; le domande d'esame invece usano
+il linguaggio dei docenti: i termini tecnici della lezione (quelli marcati `[[…]]` e spiegati nel testo) e i verbi e le formule tipiche delle tracce
+d'esame (*illustri, descriva, analizzi, confronti, argomenti, si soffermi su, quali sono le principali differenze tra…, in che misura…*).
+Così, all'esame, chi studia riconosce le domande e sa già che cosa le si chiede. Le domande dei paragrafi restano semplici.
+
+Sotto ogni domanda d'esame si scrive una riga **`Aiuto:`** con la stessa domanda detta in parole semplici (non la risposta!). L'app la nasconde e la
+mostra con il tasto "💡 Che cosa mi chiede?"; la voce non la legge.
+
+```
+1. Si illustrino le principali differenze epistemologiche tra strutturalismo e funzionalismo, soffermandosi sul metodo d'indagine adottato.
+   Aiuto: Spiega in che cosa sono diversi strutturalismo e funzionalismo: che cosa volevano scoprire sulla mente e come la studiavano.
+```
+Le parole difficili non tecniche usate in queste domande (*epistemologico, indagine, soffermarsi…*) vanno nel glossario, gruppo "Parole difficili".
+
 **Controllo obbligatorio quando si prepara una lezione (B22):** per ogni paragrafo si fa l'elenco dei concetti
 (persone, date, definizioni, idee, esperimenti, cause e conseguenze) e si verifica che **ognuno** sia toccato da almeno una
 domanda del paragrafo. Se un concetto non è coperto si aggiunge una domanda; le domande nuove vanno **in fondo all'elenco**,

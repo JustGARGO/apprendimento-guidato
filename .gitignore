@@ -37,3 +37,6 @@ desktop.ini
 
 # audio del corso di prova: va nel pacchetto, non nel repository
 corsi/00 Corso di prova/audio/
+
+# Palestra delle parole: parole che lei conosce già (personale)
+web/parole/da_evitare.txt

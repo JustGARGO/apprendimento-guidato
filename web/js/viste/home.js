@@ -3,6 +3,7 @@ import { stato, imp, gen, testoSaluto, secondiTotali, secondiOggi } from '../sta
 import { Attivita } from '../attivita.js';
 import { statoOggi, serie } from '../ripasso.js';
 import { api } from '../api.js';
+import * as Palestra from '../palestra.js';
 
 function anello(frazione) {
   const r = 70, c = 2 * Math.PI * r;
@@ -67,6 +68,13 @@ export async function mostra(vista) {
         : h('span', `${rip.totale - rip.fatte} schede da ripassare (circa ${rip.minuti} min)`),
     ser > 0 ? h('span.aiuto', `🔥 ${ser} ${ser === 1 ? 'giorno' : 'giorni'} di fila`) : null);
 
+  // B68: Palestra delle parole (minuti a parte rispetto allo studio)
+  const palSec = Palestra.secondiOggi(), palOb = Palestra.obiettivoSecondi(), palSerie = Palestra.serie();
+  const palFatta = palSec >= palOb;
+  const righePalestra = () => [
+    h('span', palFatta ? `Fatto! ${Math.floor(palSec / 60)} minuti di parole oggi.` : `Oggi: ${Math.floor(palSec / 60)} di ${Math.round(palOb / 60)} minuti`),
+    palSerie > 0 ? h('span.aiuto', `🔥 ${palSerie} ${palSerie === 1 ? 'giorno' : 'giorni'} di fila`) : h('span.aiuto', 'Esercizi sulle parole dei libri')];
+
   // B32: totale studiato (con i secondi di oggi non ancora salvati)
   const totale = secondiTotali() + Math.max(0, oggi - secondiOggi());
 
@@ -95,6 +103,8 @@ export async function mostra(vista) {
               : h('span', `${rip.totale - rip.fatte} schede da ripassare (circa ${rip.minuti} min)`)),
         ultimo && ultimo.corso && ultimo.lezione ? azione(`#/corso/${enc(ultimo.corso)}/lezione/${enc(ultimo.lezione)}`, '📖', 'Riprendi da dove hai lasciato',
           h('span', ultimo.titolo || ultimo.lezione), h('span.aiuto', ultimo.corsoTitolo || ultimo.corso)) : null,
+        h(`a.azione-grande.azione-bella${palFatta ? '.ripasso-fatto' : ''}`, { href: '#/palestra' },
+          h('span.icona-grande', palFatta ? '✅' : '🏋️'), h('strong.tit-centro', 'Palestra delle parole'), ...righePalestra()),
         azione('#/vocabolario', '📚', 'Vocabolario', h('span', `${Object.keys(stato.vocabolario.parole || {}).length} parole salvate`)),
         azione('#/stili', '🎨', 'Stili delle lezioni', h('span', stato.stili?.stili?.length ? `${stato.stili.stili.length} ${stato.stili.stili.length === 1 ? 'stile' : 'stili'} · test del livello` : 'Fai il test del livello delle lezioni'))),
       h('div#home-piani', { style: { marginTop: '22px' } })));
@@ -112,6 +122,7 @@ export async function mostra(vista) {
       h('a.azione-grande', { href: '#/corsi' }, h('span.icona', '🎓'), h('strong', 'Corsi'), h('span', 'Scegli il corso e la lezione')),
       ripasso,
       continua,
+      h(`a.azione-grande${palFatta ? '.ripasso-fatto' : ''}`, { href: '#/palestra' }, h('span.icona', palFatta ? '✅' : '🏋️'), h('strong', 'Palestra delle parole'), ...righePalestra()),
       h('a.azione-grande', { href: '#/vocabolario' }, h('span.icona', '📚'), h('strong', 'Vocabolario'),
         h('span', `${Object.keys(stato.vocabolario.parole || {}).length} parole salvate`)),
       h('a.azione-grande', { href: '#/stili' }, h('span.icona', '🎨'), h('strong', 'Stili delle lezioni'), h('span', 'Test del livello e preset per creare i corsi'))),

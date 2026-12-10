@@ -15,6 +15,7 @@ export const PREDEFINITE = {
     minutiRipassoGiorno: 20, maxSchedeRipasso: 20,
     algoritmoRipasso: 'fsrs', ritenzione: 0.9, // B38: 'fsrs' (adattivo) oppure 'fissi' (1, 3, 7, 15, 30, 60 giorni)
   },
+  palestra: { minutiGiorno: 10, eserciziScheda: 12, nuovePerScheda: 3, voce: true, suoni: true }, // B68: Palestra delle parole (tempo a parte)
   interfaccia: { scuro: false, stileHome: 'bello', grandezza: 1, compensaZoom: true, schermoIntero: true }, // modo scuro di tutta l'app (sostituisce i colori di lettura)
   pomodoro: { attivo: true, modalita: 'classico', studio: 45, pausaBreve: 5, pausaLunga: 20, cicliPrimaDellaLunga: 2, suono: true, avviaInLezione: true,
     flowFrazione: 5, flowPausaMin: 3, flowPausaMax: 30, flowPromemoria: 90 }, // B37: Flowtime = pausa di 1/flowFrazione del tempo studiato
@@ -40,6 +41,7 @@ export const stato = {
   vocabolario: null,  // {parole:{parola:{...}}}
   ripasso: null,      // {schede:{}, giorni:{}}
   tempo: {},          // dal server
+  palestra: null,     // B68: {parole:{}, tempo:{}, giorni:{}, fase, xpTotale, prove:{}}
   sistema: null,
 };
 
@@ -73,10 +75,11 @@ export function complimento(nome = stato.profilo?.nome) {
 }
 
 export async function caricaTutto() {
-  const [profilo, preset, progresso, risposte, vocabolario, tempo, ripasso, sistema, stili] = await Promise.all([
+  const [profilo, preset, progresso, risposte, vocabolario, tempo, ripasso, sistema, stili, palestra] = await Promise.all([
     api.get('/api/dati/profilo'), api.get('/api/dati/preset'), api.get('/api/dati/progresso'),
     api.get('/api/dati/risposte'), api.get('/api/dati/vocabolario'), api.get('/api/dati/tempo'),
     api.get('/api/dati/ripasso'), api.sistema().catch(() => null), api.get('/api/dati/stili').catch(() => null),
+    api.get('/api/dati/palestra').catch(() => null),
   ]);
   // B40/B41: test del livello delle lezioni e stili per creare le lezioni
   stato.stili = (stili && stili.stili) ? stili : { stili: [], test: [], predefinito: null };
@@ -98,6 +101,7 @@ export async function caricaTutto() {
   stato.tempo = tempo || {};
   stato.ripasso = (ripasso && ripasso.schede) ? ripasso : { schede: {}, giorni: {} };
   stato.sistema = sistema;
+  stato.palestra = palestra || {}; // B68
 }
 
 export const imp = () => stato.profilo.impostazioni;

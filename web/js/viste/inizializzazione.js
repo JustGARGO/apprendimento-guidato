@@ -32,7 +32,7 @@ export async function mostra(vista, params, query) {
   let registrazione = null;
 
   const passi = [
-    passoBenvenuto, passoNome, passoOre, passoFont,
+    passoBenvenuto, passoNome, passoOre, passoPalestra, passoFont,
     ...SCALE.map((s) => (ctx) => passoScala(ctx, s)),
     passoColori, passoRequisiti, passoStile, passoVoce, passoLettura, passoPomodoro, passoRipasso, passoTestLivello, passoCuscinetto, passoImprevisti, passoMicrofono, passoFine,
   ];
@@ -136,6 +136,20 @@ export async function mostra(vista, params, query) {
   }
 
   // ---- torneo dei font
+  // B68: minuti al giorno per la Palestra delle parole (contati a parte rispetto allo studio)
+  function passoPalestra({ intestazione, navigazione }) {
+    const g = b.imp.palestra = b.imp.palestra || { minutiGiorno: 10, eserciziScheda: 12, nuovePerScheda: 3, voce: true, suoni: true };
+    const val = h('div.numerone', `${g.minutiGiorno} minuti`);
+    const r = h('input', { type: 'range', min: 5, max: 60, step: 5, value: g.minutiGiorno,
+      oninput: (e) => { g.minutiGiorno = Number(e.target.value); val.textContent = `${g.minutiGiorno} minuti`; } });
+    return [
+      ...intestazione('🏋️ Quanti minuti al giorno per le parole?', 'Nella “Palestra delle parole” impari, con esercizi brevi come un gioco, le parole difficili che si trovano nei libri e alle domande d’esame. Questo tempo è contato a parte, non entra nelle ore di studio.'),
+      val, r,
+      h('p.aiuto', 'Consiglio: 10 minuti al giorno. Pochi minuti ogni giorno funzionano meglio di un’ora una volta alla settimana. Si può cambiare quando vuoi nelle Impostazioni.'),
+      navigazione(),
+    ];
+  }
+
   function passoFont(ctx) {
     const gruppi = [FONT.slice(0, 3), FONT.slice(3, 6), FONT.slice(6, 9)];
     const vincitori = [];
@@ -479,7 +493,7 @@ export async function mostra(vista, params, query) {
       h('table.tabella', { style: { margin: '14px 0' } }, h('tbody',
         [['Carattere', l.font], ['Grandezza', `${l.dimensione} px`], ['Spazio lettere', `${l.spazioLettere} em`], ['Spazio parole', `${l.spazioParole} em`],
           ['Interlinea', l.interlinea], ['Parole per riga', `circa ${Math.round(l.larghezzaRiga / 7)}`], ['Velocità voce', `${b.imp.voce.velocita}×`],
-          ['Ore al giorno', b.imp.studio.oreGiorno], ['Pomodoro', !b.imp.pomodoro.attivo ? 'no' : b.imp.pomodoro.modalita === 'flowtime' ? `Flowtime (pausa 1/${b.imp.pomodoro.flowFrazione})` : `${b.imp.pomodoro.studio} + ${b.imp.pomodoro.pausaBreve} min`],
+          ['Ore al giorno', b.imp.studio.oreGiorno], ['Palestra delle parole', `${b.imp.palestra?.minutiGiorno ?? 10} min al giorno`], ['Pomodoro', !b.imp.pomodoro.attivo ? 'no' : b.imp.pomodoro.modalita === 'flowtime' ? `Flowtime (pausa 1/${b.imp.pomodoro.flowFrazione})` : `${b.imp.pomodoro.studio} + ${b.imp.pomodoro.pausaBreve} min`],
           ['Cuscinetto esame', `${b.imp.studio.cuscinettoMinimoGiorni} giorni`], ['Giorni persi per imprevisti', `${b.imp.studio.imprevistiPercento ?? 20}%`]].map(([k, v]) => h('tr', h('td', k), h('td', h('strong', String(v))))))),
       h('div.campo', h('label', 'Nome del preset'), inp),
       navigazione(() => {

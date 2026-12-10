@@ -225,8 +225,13 @@ export async function mostra(vista, { cid, lid }, query) {
         },
       });
       widgetRisposte.push(w);
+      // B67: domanda d'esame scritta "da esame"; il tasto 💡 la dice in parole semplici
+      const aiuto = q.aiuto_html ? h('div.q-aiuto.non-leggere.nascosto', h('strong', '💡 In parole semplici: '), h('span', { html: q.aiuto_html })) : null;
+      const btnAiuto = aiuto ? h('button.btn.btn-chiaro.btn-piccolo.non-leggere', { title: 'La stessa domanda detta in modo più semplice', onclick: (e) => {
+        aiuto.classList.toggle('nascosto'); e.currentTarget.textContent = aiuto.classList.contains('nascosto') ? '💡 Che cosa mi chiede?' : '🙈 Nascondi l\'aiuto';
+      } }, '💡 Che cosa mi chiede?') : null;
       return h('div.domanda-item', { id: `q-${q.id}`, 'data-q': q.id },
-        h('div.q-testo', h('span', `${k + 1}. `), h('span', { html: q.html })), w.el,
+        h('div.q-testo', h('span', `${k + 1}. `), h('span', { html: q.html })), btnAiuto, aiuto, w.el,
         selettoreDifficolta(cid, lid, q.id));
     });
     const copiaControllo = async () => {

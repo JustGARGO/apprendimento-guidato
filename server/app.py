@@ -51,7 +51,7 @@ CONFIG_PREDEFINITA = {
     "aggiornamenti_token": "",  # solo per un repository privato: token di sola lettura
 }
 
-DATI_AMMESSI = {"profilo", "preset", "progresso", "risposte", "vocabolario", "tempo", "ripasso", "stili"}
+DATI_AMMESSI = {"profilo", "preset", "progresso", "risposte", "vocabolario", "tempo", "ripasso", "stili", "palestra"}
 
 _lock_scrittura = threading.Lock()
 
@@ -649,6 +649,19 @@ async def api_dati_put(nome: str, request: Request):
     dati = await request.json()
     salva_json(DATI / f"{nome}.json", dati)
     return {"ok": True}
+
+
+@app.get("/api/palestra/parole")
+def api_palestra_parole():
+    """B68: database della Palestra delle parole (web/parole/fase-NN.json: dentro web/ così arriva anche con l’aggiornamento dalla 1.1.0), tutte le fasi in ordine."""
+    fasi = []
+    for f in sorted((RADICE / "web" / "parole").glob("fase-*.json")):
+        try:
+            fasi.append(json.loads(f.read_text(encoding="utf-8")))
+        except Exception:  # noqa: BLE001
+            continue
+    fasi.sort(key=lambda x: x.get("fase", 0))
+    return JSONResponse({"fasi": fasi})
 
 
 @app.post("/api/tempo")

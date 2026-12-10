@@ -8,7 +8,7 @@ import { applicaScala, zoomBrowser } from '../schermo.js';
 
 const copia = (o) => JSON.parse(JSON.stringify(o));
 const SEZIONI = [
-  ['profilo', '👤 Profilo'], ['lettura', '🔤 Lettura'], ['schermo', '🖥️ Schermo e zoom'], ['voce', '🔊 Voce'], ['studio', '📅 Studio e ripasso'],
+  ['profilo', '👤 Profilo'], ['lettura', '🔤 Lettura'], ['schermo', '🖥️ Schermo e zoom'], ['voce', '🔊 Voce'], ['studio', '📅 Studio e ripasso'], ['palestra', '🏋️ Palestra delle parole'],
   ['pomodoro', '🍅 Pomodoro'], ['preset', '💾 Preset'], ['corsi', '🎓 Inizializzazioni dei corsi'],
   ['trascrizione', '🎤 Trascrizione'], ['componenti', '📦 Componenti'], ['aggiornamenti', '🔄 Aggiornamenti'], ['backup', '🗄️ Backup'], ['dispositivi', '📱 Altri dispositivi'], ['inizializzazione', '🔄 Rifai inizializzazione'],
 ];
@@ -170,6 +170,17 @@ export async function mostra(vista, { sezione = 'profilo' }) {
         (s.algoritmoRipasso || 'fsrs') === 'fsrs' ? cursore('Quanto vuoi ricordare (ritenzione)', s, 'ritenzione', 0.8, 0.95, 0.01,
           (x) => `${Math.round(x * 100)}% – ${x >= 0.93 ? 'più ripassi ogni giorno' : x <= 0.85 ? 'meno ripassi, si dimentica un po\' di più' : 'equilibrato (consigliato 90%)'}`) : null,
         cursore('Tempo riservato al ripasso ogni giorno (per il piano)', s, 'minutiRipassoGiorno', 0, 90, 5, (x) => `${x} minuti`));
+    },
+    palestra() {
+      const g = imp().palestra = imp().palestra || { ...PREDEFINITE.palestra };
+      return h('div.scheda', h('h2', '🏋️ Palestra delle parole'),
+        h('p.aiuto', 'Il tempo passato nella palestra è contato a parte: non entra nelle ore di studio dei corsi.'),
+        cursore('Minuti al giorno', g, 'minutiGiorno', 5, 60, 5, (x) => `${x} min`),
+        cursore('Esercizi per scheda', g, 'eserciziScheda', 6, 24, 1, (x) => `${x} esercizi`),
+        cursore('Parole nuove per scheda (al massimo)', g, 'nuovePerScheda', 1, 6, 1, (x) => `${x}`),
+        casella('Leggi ad alta voce le parole', g, 'voce', 'Usa la voce del computer. Serve anche per l’esercizio di ascolto.'),
+        casella('Suoni per risposta giusta e sbagliata', g, 'suoni'),
+        h('a.btn.btn-chiaro', { href: '#/palestra', style: { marginTop: '10px' } }, 'Vai alla palestra →'));
     },
     pomodoro() {
       const p = imp().pomodoro;

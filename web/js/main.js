@@ -20,6 +20,7 @@ const ROTTE = [
   [/^corso\/([^/]+)\/lezione\/([^/]+)$/, () => import('./viste/lezione.js'), ['cid', 'lid']],
   [/^ripasso(?:\/([^/]+))?$/, () => import('./viste/ripasso.js'), ['cid']],
   [/^vocabolario$/, () => import('./viste/vocabolario.js'), []],
+  [/^palestra$/, () => import('./viste/palestra.js'), []],
   [/^stili(?:\/([\w-]+))?$/, () => import('./viste/stili.js'), ['parte']],
 ];
 
