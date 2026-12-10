@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Tocco: il cappello nero dei laureati con la nappa dorata -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#F4E6C3"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#D9C38F" stroke-width="2"/>
+  <!-- calotta -->
+  <path d="M17 29 V41 C17 46 47 46 47 41 V29 Z" fill="#1E1E24"/>
+  <path d="M17 41 C17 46 47 46 47 41" fill="none" stroke="#3A3A44" stroke-width="1.5"/>
+  <!-- tavoletta -->
+  <polygon points="32,11 59,23 32,35 5,23" fill="#26262E"/>
+  <polygon points="32,11 59,23 32,35 5,23" fill="none" stroke="#45454F" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="32,13.5 54,23 32,32.5 10,23" fill="#2E2E38"/>
+  <!-- nappa -->
+  <path d="M32 23 L51 28 V41" fill="none" stroke="#E2A812" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="23" r="2.6" fill="#E2A812"/>
+  <path d="M48.5 40 h5 l1.2 9 h-7.4 z" fill="#E2A812"/>
+  <path d="M49.8 42 v6 M51 42 v6 M52.2 42 v6" stroke="#B9850A" stroke-width="0.7"/>
+</svg>

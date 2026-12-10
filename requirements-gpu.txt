@@ -1,0 +1,3 @@
+# Librerie CUDA per faster-whisper su GPU NVIDIA (installate solo se c'e' una GPU NVIDIA)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9,<10

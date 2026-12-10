@@ -1,0 +1,32 @@
+# ---- Tocco: cosa NON va su GitHub ----
+# dati personali (profilo, progressi, risposte, registrazioni, stili e test del livello)
+dati/
+stili/
+backup/
+impostazioni_server.json
+TODO.md
+template/PROFILO_LINGUISTICO.md
+PROMPT_GENERAZIONE_CORSO.md
+
+# materiali dei corsi (protetti da diritto d'autore) e corsi (si distribuiscono con il pacchetto)
+Materiale/
+corsi/*
+!corsi/00 Corso di prova/
+
+# modelli e ambienti Python (si scaricano/installano da soli)
+modelli/
+.venv/
+.tts/
+
+# file temporanei
+__pycache__/
+*.pyc
+*.log
+*.lock
+*.tmp
+*.bak
+*.prima
+.cache/
+Tocco.lnk
+desktop.ini
+.claude/

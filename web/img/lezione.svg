@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- pergamena -->
+  <path d="M30 18h62a8 8 0 0 1 8 8v74a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10V30" fill="#F6E7C1" stroke="#8A6A3A" stroke-width="3"/>
+  <path d="M24 30a12 12 0 0 1 12-12h2a6 6 0 0 1 0 12z" fill="#E9D3A0" stroke="#8A6A3A" stroke-width="3"/>
+  <path d="M34 110a10 10 0 0 1-10-10h56a10 10 0 0 0 10 10z" fill="#E9D3A0" stroke="#8A6A3A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- righe scritte -->
+  <path d="M42 40h38M42 50h44M42 60h34M42 70h40M42 80h22" stroke="#6B5530" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <!-- calamaio -->
+  <path d="M86 92h22l-3 14H89z" fill="#2B3A55"/>
+  <rect x="90" y="86" width="14" height="7" rx="2" fill="#3E5277"/>
+  <!-- penna d'oca -->
+  <path d="M97 88C100 60 110 40 122 22c-2 18-8 38-22 58z" fill="#FFFFFF" stroke="#8A6A3A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M97 88l14-44" stroke="#8A6A3A" stroke-width="2"/>
+</svg>

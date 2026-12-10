@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Segoe UI, Arial" font-size="14">
+  <rect width="520" height="300" fill="#fff"/>
+  <line x1="60" y1="250" x2="500" y2="250" stroke="#333"/><line x1="60" y1="30" x2="60" y2="250" stroke="#333"/>
+  <text x="270" y="285" text-anchor="middle">giorni dopo lo studio</text>
+  <text x="20" y="140" transform="rotate(-90 20 140)" text-anchor="middle">quanto ricordi</text>
+  <path d="M60 40 C 100 150, 150 190, 500 215" fill="none" stroke="#C0392B" stroke-width="3"/>
+  <path d="M60 40 C 80 90, 95 100, 110 105 L110 45 C 140 70, 170 80, 200 82 L200 45 C 260 60, 300 65, 340 66 L340 45 C 400 52, 450 55, 500 56" fill="none" stroke="#2F7D4F" stroke-width="3"/>
+  <circle cx="110" cy="45" r="5" fill="#2F7D4F"/><circle cx="200" cy="45" r="5" fill="#2F7D4F"/><circle cx="340" cy="45" r="5" fill="#2F7D4F"/>
+  <text x="360" y="235" fill="#C0392B">senza ripasso</text>
+  <text x="360" y="85" fill="#2F7D4F">con ripasso</text>
+  <text x="110" y="30" text-anchor="middle" fill="#2F7D4F" font-size="12">ripasso</text>
+</svg>

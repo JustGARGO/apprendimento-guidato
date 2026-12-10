@@ -1,0 +1,12 @@
+{
+  "name": "Tocco – studio guidato",
+  "short_name": "Tocco",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF6E9",
+  "theme_color": "#2F6B4F",
+  "icons": [
+    {"src": "img/icona-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icona-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

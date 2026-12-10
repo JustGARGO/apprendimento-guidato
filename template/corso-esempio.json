@@ -1,0 +1,20 @@
+{
+  "titolo": "Psicologia generale",
+  "universita": "Università telematica",
+  "corso_di_laurea": "Scienze e tecniche psicologiche",
+  "anno": 1,
+  "cfu": 9,
+  "descrizione": "Introduzione ai processi mentali: percezione, attenzione, memoria, apprendimento, emozioni.",
+  "lezioni_previste": 30,
+  "in_preparazione": false,
+  "minuti_stimati_totali": 5400,
+  "cuscinetto_giorni": 21,
+  "difficolta": 3,
+  "lingua": "it",
+  "fonti": {
+    "principale": "PDF delle slide",
+    "secondarie": ["trascrizioni delle videolezioni", "appunti di altri studenti"]
+  },
+  "generato_il": "2026-12-09",
+  "note": "minuti_stimati_totali = somma dei minuti_stimati delle lezioni. cuscinetto_giorni = giorni di ripasso consigliati dopo la fine del corso e prima dell'esame."
+}

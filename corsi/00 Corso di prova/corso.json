@@ -1,0 +1,14 @@
+{
+  "titolo": "Corso di prova – Come si usa l'app e come si studia",
+  "universita": "Corso dimostrativo",
+  "corso_di_laurea": "Metodo di studio",
+  "descrizione": "Due lezioni brevi per provare tutte le funzioni dell'app: voce, slide, mappa, parole difficili, domande, ripasso.",
+  "lezioni_previste": 2,
+  "in_preparazione": false,
+  "minuti_stimati_totali": 50,
+  "cuscinetto_giorni": 3,
+  "difficolta": 1,
+  "lingua": "it",
+  "fonti": ["Scritto per l'app"],
+  "generato_il": "2026-12-09"
+}
