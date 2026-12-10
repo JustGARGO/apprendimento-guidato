@@ -10,6 +10,7 @@ Le righe che iniziano con `%%` sono note per chi modifica il file e non finiscon
 |---|---|
 | `spiegazione.md` | Testo selezionato → "Chiedi spiegazione" |
 | `controllo-risposte.md` | Dopo aver risposto alle domande di un paragrafo o d'esame → "Controlla le mie risposte" |
+| `controllo-tutte-risposte.md` | Tutte le risposte della lezione in un solo prompt → "✅ Risposte" (barra in alto) o "Controlla tutte le risposte" (fine lezione). Segnaposto in più: `{{parti}}` |
 | `definizione-parola.md` | Finestra della definizione → "Non è chiara? Copia prompt" |
 
 ## Segnaposto disponibili

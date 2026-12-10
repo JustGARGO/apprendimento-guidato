@@ -4,10 +4,11 @@ import { stato, salva, imp, completa, nuovoId, PREDEFINITE, GENERI, testoSaluto 
 import { FONT, TEMI, applicaAspetto, applicaStile, TESTO_CAMPIONE, impostaModoScuro, descriviPosizione, COLORI_SCURI } from '../aspetto.js';
 import { vociItaliane } from '../voce.js';
 import { api } from '../api.js';
+import { applicaScala, zoomBrowser } from '../schermo.js';
 
 const copia = (o) => JSON.parse(JSON.stringify(o));
 const SEZIONI = [
-  ['profilo', '👤 Profilo'], ['lettura', '🔤 Lettura'], ['voce', '🔊 Voce'], ['studio', '📅 Studio e ripasso'],
+  ['profilo', '👤 Profilo'], ['lettura', '🔤 Lettura'], ['schermo', '🖥️ Schermo e zoom'], ['voce', '🔊 Voce'], ['studio', '📅 Studio e ripasso'],
   ['pomodoro', '🍅 Pomodoro'], ['preset', '💾 Preset'], ['corsi', '🎓 Inizializzazioni dei corsi'],
   ['trascrizione', '🎤 Trascrizione'], ['componenti', '📦 Componenti'], ['aggiornamenti', '🔄 Aggiornamenti'], ['backup', '🗄️ Backup'], ['dispositivi', '📱 Altri dispositivi'], ['inizializzazione', '🔄 Rifai inizializzazione'],
 ];
@@ -43,7 +44,7 @@ export async function mostra(vista, { sezione = 'profilo' }) {
 
   const corpo = h('div');
   const menu = h('nav.imp-menu', SEZIONI.map(([k, t]) => h(`a${k === sezione ? '.attivo' : ''}`, { href: `#/impostazioni/${k}` }, t)));
-  vista.append(h('div.pagina', h('div.titolo-pagina', h('a.indietro', { href: '#/' }, '← Home'), h('h1', 'Impostazioni')),
+  vista.append(h('div.pagina', h('div.titolo-pagina', h('a.indietro', { href: '#/' }, h('span.freccia', '←'), 'Home'), h('h1', 'Impostazioni')),
     h('div.imp-layout', menu, h('div', banner, corpo))));
 
   // ------------------------------------------------------------ controlli
@@ -117,6 +118,21 @@ export async function mostra(vista, { sezione = 'profilo' }) {
           h('div.colori', colore('Sfondo', 'sfondo'), colore('Testo', 'testo'), colore('Frase letta dalla voce', 'evidenziazione'), colore('Parole chiave', 'paroleChiave'), colore('Parole del glossario', 'termini')),
           inScuro ? h('button.btn.btn-chiaro.btn-piccolo', { onclick: () => { delete l.coloriScuri; cambia(); ridisegna(); } }, 'Rimetti i colori scuri dell\'app') : null),
         h('button.btn.btn-chiaro', { onclick: async () => { if (await conferma('Rimettere i valori di lettura predefiniti dell\'app?')) { Object.assign(l, copia(PREDEFINITE.lettura)); cambia(); ridisegna(); } } }, 'Valori predefiniti dell\'app'))];
+    },
+    schermo() {
+      const i = imp().interfaccia;
+      const zb = zoomBrowser();
+      const spunta = (chiave, testo, aiuto) => h('label.riga', h('input', { type: 'checkbox', checked: i[chiave] !== false, onchange: (e) => { i[chiave] = e.target.checked; salva('profilo'); applicaScala(); ridisegna(); } }),
+        h('span', testo, h('div.aiuto', aiuto)));
+      return h('div.scheda', h('h2', 'Schermo e zoom'),
+        h('p', '⌨️ Dentro l’app ', h('strong', 'Ctrl +'), ' e ', h('strong', 'Ctrl −'), ' (o Ctrl + rotellina) ingrandiscono ', h('strong', 'solo il testo da leggere'),
+          ', non i bottoni. ', h('strong', 'Ctrl 0'), ' lo rimette come all’inizio.'),
+        cursore('Grandezza di bottoni e menu (tutta l’app)', i, 'grandezza', 0.6, 1.6, 0.05, (x) => `${Math.round(x * 100)}%${Math.abs(x - 1) < 0.01 ? ' (normale)' : ''}`, () => applicaScala()),
+        h('div.riga-bottoni', h('button.btn.btn-chiaro.btn-piccolo', { onclick: () => { i.grandezza = 1; salva('profilo'); applicaScala(); ridisegna(); } }, '↺ Torna al 100%')),
+        spunta('compensaZoom', 'Annulla lo zoom di Chrome',
+          `Se Chrome è ingrandito o rimpicciolito (Ctrl + / Ctrl − premuti su altri siti), l'app si vede comunque alla grandezza scelta qui sopra. Zoom di Chrome adesso: ${Math.round(zb * 100)}%.`),
+        spunta('schermoIntero', 'Apri l’app a schermo intero',
+          'Al primo clic l’app occupa tutto lo schermo, senza le barre di Chrome. Per uscire: Esc (o F11).'));
     },
     voce() {
       const v = imp().voce;
@@ -256,7 +272,7 @@ export async function mostra(vista, { sezione = 'profilo' }) {
         box.innerHTML = '';
         const campoRepo = h('input', { type: 'text', value: r.repo || '', placeholder: 'utente/nome-repository', style: { width: '320px' } });
         box.append(
-          h('p', { style: { fontSize: '19px' } }, `Versione di Tocco installata: `, h('strong', r.versione)),
+          h('p', { style: { fontSize: '19px' } }, `Versione dell'app installata: `, h('strong', r.versione)),
           r.configurato ? h('p', r.nuova ? h('strong', `🎉 ${r.messaggio}`) : r.messaggio) : h('p.aiuto', 'Gli aggiornamenti non sono ancora collegati a GitHub.'),
           r.nuova && r.note ? h('div.scheda', h('strong', `Novità della versione ${r.ultima}${r.data ? ` (${r.data})` : ''}`), h('div', { style: { whiteSpace: 'pre-wrap', marginTop: '6px' } }, r.note)) : null,
           h('div.riga-bottoni',
@@ -275,7 +291,7 @@ export async function mostra(vista, { sezione = 'profilo' }) {
       };
       api.get('/api/aggiornamenti').then(disegna).catch((e) => { box.textContent = e.message; });
       return h('div.scheda', h('h2', '🔄 Aggiornamenti'),
-        h('p.aiuto', 'Quando esce una versione nuova di Tocco, la installi da qui con un clic. Prima dell\'aggiornamento viene fatto un backup; i tuoi dati non si toccano.'), box);
+        h('p.aiuto', 'Quando esce una versione nuova dell’app, la installi da qui con un clic. Prima dell\'aggiornamento viene fatto un backup; i tuoi dati non si toccano.'), box);
     },
     componenti() {
       return h('div.scheda', h('h2', '📦 Componenti da scaricare'),

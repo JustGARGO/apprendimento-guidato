@@ -56,7 +56,7 @@ export function promptStile(st) {
     : `Metti ${st.esempi === 1 ? 'un esempio' : `${st.esempi} esempi`} per ogni concetto importante, ${NOMI.tipoEsempi[st.tipoEsempi] || NOMI.tipoEsempi.quotidiani}. Gli esempi devono essere concreti, brevi e mai infantili.`;
   return `# Stile delle lezioni: «${st.nome}»
 
-> File generato dall'app Tocco il ${dataLunga(oggiISO())} (sezione "Stili delle lezioni"). Si rigenera da lì: non modificarlo a mano.
+> File generato dall'app Apprendimento Guidato il ${dataLunga(oggiISO())} (sezione "Stili delle lezioni"). Si rigenera da lì: non modificarlo a mano.
 > Queste regole **personalizzano** la sezione "Regole di scrittura" di \`PROMPT_GENERAZIONE_CORSO.md\`: dove sono diverse, valgono queste. Il formato dei file (\`template/FORMATO_LEZIONE.md\`) resta obbligatorio.
 
 ## Per chi sono scritte le lezioni
@@ -96,8 +96,8 @@ export function promptAvvio(corso, st, perc, fileStile, materiali) {
   const lez = (materiali?.lezioni || []).map((l) => `  - lezione ${l.numero}: ${l.quanti} file (${l.file.slice(0, 6).join(', ')}${l.quanti > 6 ? ', …' : ''})`).join('\n');
   return `# Prompt di avvio – creare le lezioni del corso «${corso.titolo}»
 
-Stai lavorando sul computer di chi studia, dentro l'app **Tocco** (cartella dell'app: \`${perc.app}\`).
-Tocco è un'app locale per studiare: mostra le lezioni (file Markdown in un formato preciso) con voce che legge, domande dopo ogni paragrafo, ripasso quotidiano, slide e mappe sincronizzate.
+Stai lavorando sul computer di chi studia, dentro l'app **Apprendimento Guidato** (cartella dell'app: \`${perc.app}\`).
+Apprendimento Guidato è un'app locale per studiare: mostra le lezioni (file Markdown in un formato preciso) con voce che legge, domande dopo ogni paragrafo, ripasso quotidiano, slide e mappe sincronizzate.
 Il tuo compito è trasformare i **materiali grezzi** di questo corso in lezioni nel formato dell'app, scritte con lo **stile** scelto per chi studia.
 
 ## Dove trovi tutto
@@ -167,7 +167,7 @@ function mostraElenco(vista, apri) {
     pagina.innerHTML = '';
     const ultimo = S().test[S().test.length - 1];
     pagina.append(
-      h('div.titolo-pagina', h('a.indietro', { href: '#/' }, '← Home'), h('h1', '🎨 Stili delle lezioni')),
+      h('div.titolo-pagina', h('a.indietro', { href: '#/' }, h('span.freccia', '←'), 'Home'), h('h1', '🎨 Stili delle lezioni')),
       h('div.scheda',
         h('p', 'Uno stile dice all\'intelligenza artificiale **come scrivere le lezioni** per te: quanto lunghe le frasi, quanto difficili le parole, quanti esempi, se a punti o discorsive. Puoi averne più di uno (per esempio uno più semplice e uno più avanzato per migliorare il linguaggio) e sceglierlo corso per corso.'.replace(/\*\*/g, '')),
         h('div.riga-bottoni',
@@ -238,7 +238,7 @@ function mostraTest(vista) {
   function disegna() {
     pagina.innerHTML = '';
     const p = passi[i];
-    pagina.append(h('div.titolo-pagina', h('a.indietro', { href: '#/stili' }, '← Stili'), h('h1', '🧪 Test del livello delle lezioni')), barra());
+    pagina.append(h('div.titolo-pagina', h('a.indietro', { href: '#/stili' }, h('span.freccia', '←'), 'Stili'), h('h1', '🧪 Test del livello delle lezioni')), barra());
     if (p === 'intro') {
       pagina.append(h('div.scheda',
         h('h2', 'A che cosa serve'),

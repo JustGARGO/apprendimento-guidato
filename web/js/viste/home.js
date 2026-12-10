@@ -31,13 +31,13 @@ function anelloOre(frazione, testo) {
 }
 const oreBrevi = (sec) => { const m = Math.round(sec / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60}` : ''}`; };
 
-// B51: avviso nella home quando c'è una versione nuova di Tocco (controllo al massimo ogni 6 ore, lato server)
+// B51: avviso nella home quando c'è una versione nuova dell'app (controllo al massimo ogni 6 ore, lato server)
 function bannerAggiornamento() {
   const b = h('div.banner-aggiornamento', { hidden: true });
   api.get('/api/aggiornamenti').then((r) => {
     if (!r.nuova) return;
     b.hidden = false;
-    b.append(h('span', `🎉 È uscita una nuova versione di Tocco (${r.ultima}).`), h('a.btn.btn-piccolo', { href: '#/impostazioni/aggiornamenti' }, 'Vedi le novità e aggiorna'));
+    b.append(h('span', `🎉 È uscita una nuova versione dell'app (${r.ultima}).`), h('a.btn.btn-piccolo', { href: '#/impostazioni/aggiornamenti' }, 'Vedi le novità e aggiorna'));
   }).catch(() => {});
   return b;
 }

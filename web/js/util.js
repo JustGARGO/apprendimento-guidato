@@ -17,6 +17,7 @@ export function h(tag, attr, ...figli) {
       else if (k === 'html') el.innerHTML = v;
       else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
       else if (k === 'class') el.className = v;
+      else if (k === 'dataset' && typeof v === 'object') Object.assign(el.dataset, v);
       else if (k in el && typeof v !== 'string') el[k] = v;
       else el.setAttribute(k, v === true ? '' : v);
     }

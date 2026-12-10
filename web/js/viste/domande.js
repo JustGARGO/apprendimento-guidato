@@ -33,7 +33,7 @@ export async function mostra(vista, { cid }) {
   const tot = lezioni.reduce((s, l) => s + l.domande.length, 0);
   const risposte = lezioni.reduce((s, l) => s + l.domande.filter((q) => rispostaDi(cid, l.id, q.id)?.testo?.trim()).length, 0);
   vista.append(h('div.pagina-stretta',
-    h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, '← Corso'), h('h1', `Domande · ${corso.titolo}`)),
+    h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, h('span.freccia', '←'), 'Corso'), h('h1', `Domande · ${corso.titolo}`)),
     h('div.scheda',
       h('p', `Hai risposto a ${risposte} domande su ${tot}.`),
       h('label.riga', h('input', { type: 'checkbox', checked: mostraParagrafi, onchange: (e) => { mostraParagrafi = e.target.checked; stato.profilo.mostraDomandeParagrafi = mostraParagrafi; disegna(); } }),

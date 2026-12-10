@@ -108,7 +108,7 @@ CORSI.mkdir(exist_ok=True)
 dizionario = Dizionario(DATI)
 trascrittore = Trascrittore(CFG, DATI / "registrazioni")
 
-app = FastAPI(title="Tocco - studio guidato", version=VERSIONE)
+app = FastAPI(title="Apprendimento Guidato", version=VERSIONE)
 
 
 @app.middleware("http")
@@ -550,7 +550,7 @@ def api_aggiornamenti(forza: int = 0):
 @app.post("/api/aggiornamenti/installa")
 async def api_aggiornamenti_installa(request: Request):
     if not dal_computer(request):
-        raise HTTPException(403, "L'aggiornamento si fa dal computer su cui gira Tocco")
+        raise HTTPException(403, "L'aggiornamento si fa dal computer su cui gira l'app")
     crea_backup("prima dell'aggiornamento", "prima-aggiornamento")
     return await asyncio.to_thread(aggiornamenti.installa, CFG)
 
@@ -558,7 +558,7 @@ async def api_aggiornamenti_installa(request: Request):
 @app.put("/api/aggiornamenti/repo")
 async def api_aggiornamenti_repo(request: Request):
     if not dal_computer(request):
-        raise HTTPException(403, "Si cambia solo dal computer su cui gira Tocco")
+        raise HTTPException(403, "Si cambia solo dal computer su cui gira l'app")
     v = (await request.json()).get("repo", "").strip()
     v = v.replace("https://github.com/", "").strip("/").removesuffix(".git")
     if v and not re.fullmatch(r"[\w.-]+/[\w.-]+", v):

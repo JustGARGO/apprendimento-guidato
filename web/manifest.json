@@ -1,6 +1,6 @@
 {
-  "name": "Tocco – studio guidato",
-  "short_name": "Tocco",
+  "name": "Apprendimento Guidato",
+  "short_name": "Apprendimento",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FBF6E9",

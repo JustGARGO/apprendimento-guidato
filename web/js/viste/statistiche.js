@@ -42,7 +42,7 @@ export async function mostra(vista, { cid }) {
   }
 
   vista.append(h('div.pagina',
-    h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, '← Corso'), h('h1', `Statistiche · ${corso.titolo}`)),
+    h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, h('span.freccia', '←'), 'Corso'), h('h1', `Statistiche · ${corso.titolo}`)),
     h('div.statistiche',
       h('div.stat', h('div.v', durata(totCorso, true)), h('div.e', 'studio attivo su questo corso')),
       h('div.stat', h('div.v', `${corso.lezioni.filter((l) => pc.lezioni[l.id]?.completata).length}/${corso.lezioni.length}`), h('div.e', 'lezioni completate')),

@@ -288,7 +288,7 @@ class MotoreQwen:
 
 
 def avvisa_tocco(libera: bool):
-    """B1: se Tocco è acceso, Whisper lascia la scheda video durante la generazione (e la riprende alla fine)."""
+    """B1: se l'app è accesa, Whisper lascia la scheda video durante la generazione (e la riprende alla fine)."""
     import urllib.request
     try:
         cfg = json.loads((RADICE / "impostazioni_server.json").read_text(encoding="utf-8"))
@@ -300,10 +300,10 @@ def avvisa_tocco(libera: bool):
                                  headers={"Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=5) as r:
-            print("Tocco: Whisper", "sul processore durante la generazione" if libera else "di nuovo sulla scheda video",
+            print("App: Whisper", "sul processore durante la generazione" if libera else "di nuovo sulla scheda video",
                   "-", json.loads(r.read()).get("stato"), flush=True)
     except Exception:
-        pass  # Tocco spento: niente da fare
+        pass  # app spenta: niente da fare
 
 
 def main():

@@ -101,7 +101,7 @@ def main():
     porta_https = int(CFG["porta_https"])
     print()
     print("  ==============================================")
-    print("   Tocco - studio guidato")
+    print("   Apprendimento Guidato")
     print("  ==============================================")
 
     sock = apri_socket(porta)
@@ -149,7 +149,7 @@ def main():
         try:
             r = applicazione.aggiornamenti.controlla(CFG, forza=True)
             if r.get("nuova"):
-                print(f"  🎉 È disponibile la versione {r['ultima']} di Tocco: Impostazioni → Aggiornamenti.\n")
+                print(f"  🎉 È disponibile la versione {r['ultima']} di Apprendimento Guidato: Impostazioni → Aggiornamenti.\n")
         except Exception:  # noqa: BLE001 – senza internet si riprova al prossimo avvio
             pass
     threading.Thread(target=controlla_aggiornamenti, daemon=True).start()

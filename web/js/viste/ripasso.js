@@ -39,7 +39,7 @@ export async function mostra(vista, { cid }) {
   const titoloCorso = cid ? (await corsoDi(cid)).titolo : null;
   const contenitore = h('div');
   vista.append(h('div.pagina-stretta',
-    h('div.titolo-pagina', h('a.indietro', { href: cid ? `#/corso/${enc(cid)}` : '#/' }, cid ? '← Corso' : '← Home'),
+    h('div.titolo-pagina', h('a.indietro', { href: cid ? `#/corso/${enc(cid)}` : '#/' }, h('span.freccia', '←'), cid ? 'Corso' : 'Home'),
       h('h1', `Ripasso di oggi${titoloCorso ? ' · ' + titoloCorso : ''}`)),
     contenitore));
 

@@ -11,7 +11,7 @@ export function contaCompletate(cid, lezioni) {
 export async function mostra(vista) {
   const corsi = await api.corsi();
   vista.append(h('div.pagina',
-    h('div.titolo-pagina', h('a.indietro', { href: '#/' }, '← Home'), h('h1', 'I tuoi corsi'),
+    h('div.titolo-pagina', h('a.indietro', { href: '#/' }, h('span.freccia', '←'), 'Home'), h('h1', 'I tuoi corsi'),
       h('a.btn.btn-piccolo.btn-aggiungi', { href: '#/corsi/nuovo' }, '➕ Aggiungi corso')),
     h('div.griglia', ...corsi.map((c) => {
       const tot = Math.max(c.lezioni.length, c.meta.lezioni_previste || 0);

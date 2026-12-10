@@ -107,7 +107,7 @@ export async function mostra(vista) {
   }
 
   vista.append(h('div.pagina-stretta',
-    h('div.titolo-pagina', h('a.indietro', { href: '#/' }, '← Home'), h('h1', `📚 Il mio vocabolario (${Object.keys(V).length})`)),
+    h('div.titolo-pagina', h('a.indietro', { href: '#/' }, h('span.freccia', '←'), 'Home'), h('h1', `📚 Il mio vocabolario (${Object.keys(V).length})`)),
     contRipasso,
     h('div.scheda', h('div.riga-bottoni', nuova, h('button.btn', { onclick: cercaNuova }, 'Definisci'))),
     h('div.riga-bottoni', { style: { margin: '14px 0' } }, cerca,

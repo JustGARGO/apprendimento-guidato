@@ -39,7 +39,7 @@ export async function mostra(vista, { cid }) {
   for (const d of Object.keys(b.giorni)) if (d < oggi) delete b.giorni[d];
 
   const box = h('div.wizard');
-  vista.append(h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, '← Corso'), h('h1', `Pianifichiamo: ${corso.titolo}`)), box);
+  vista.append(h('div.titolo-pagina', h('a.indietro', { href: `#/corso/${enc(cid)}` }, h('span.freccia', '←'), 'Corso'), h('h1', `Pianifichiamo: ${corso.titolo}`)), box);
   let passo = 0;
   const N = 5;
   const vai = (n) => { passo = n; disegna(); window.scrollTo(0, 0); };

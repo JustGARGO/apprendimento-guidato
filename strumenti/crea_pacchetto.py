@@ -96,7 +96,7 @@ def main():
 
     oggi = dt.date.today().isoformat()
     versione = (RADICE / "VERSIONE.txt").read_text(encoding="utf-8").strip() if (RADICE / "VERSIONE.txt").is_file() else ""
-    nome = f"Tocco{(' ' + versione) if versione else ''} - pacchetto {oggi}"
+    nome = f"Apprendimento Guidato{(' ' + versione) if versione else ''} - pacchetto {oggi}"
     uscita = Path(a.uscita)
     uscita.mkdir(parents=True, exist_ok=True)
     totale = sum(f.stat().st_size for f, _ in elenco)
@@ -109,11 +109,11 @@ def main():
         cfg_mia = {}
     config = json.dumps({**CONFIG_PARTENZA, "aggiornamenti_repo": cfg_mia.get("aggiornamenti_repo", ""),
                          "aggiornamenti_token": cfg_mia.get("aggiornamenti_token", "")}, ensure_ascii=False, indent=1)
-    leggimi = ("TOCCO – come si installa\n\n"
+    leggimi = ("APPRENDIMENTO GUIDATO – come si installa\n\n"
                "1. Estrai questa cartella dove vuoi (per esempio in Documenti).\n"
                "2. Fai doppio clic su AVVIA.bat.\n"
                "   La prima volta prepara tutto da solo (serve internet, ci vogliono alcuni minuti):\n"
-               "   scarica anche Python, solo per Tocco, dentro questa cartella. Non devi installare niente.\n"
+               "   scarica anche Python, solo per l'app, dentro questa cartella. Non devi installare niente.\n"
                "   Non chiudere la finestra nera finché non si apre il browser.\n"
                "3. Si apre il browser con l'app: segui l'inizializzazione.\n\n"
                "Per aggiornare l'app più avanti: Impostazioni → 🔄 Aggiornamenti.\n")

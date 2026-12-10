@@ -49,7 +49,7 @@ export async function mostra(vista, { cid } = {}) {
   let corso = idCorso ? await api.corso(idCorso) : null;
   const box = h('div.wizard');
   vista.append(h('div.titolo-pagina',
-    h('a.indietro', { href: idCorso ? `#/corso/${enc(idCorso)}` : '#/corsi' }, idCorso ? '← Corso' : '← Corsi'),
+    h('a.indietro', { href: idCorso ? `#/corso/${enc(idCorso)}` : '#/corsi' }, h('span.freccia', '←'), idCorso ? 'Corso' : 'Corsi'),
     h('h1', idCorso ? `Aggiungi lezioni: ${corso.titolo}` : 'Aggiungi un corso')), box);
 
   const passi = idCorso ? ['tipo', 'file', 'fatto'] : ['nome', 'tipo', 'file', 'fatto'];

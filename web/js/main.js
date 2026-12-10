@@ -3,6 +3,7 @@ import { caricaTutto, stato, imp, salva, complimento } from './stato.js';
 import { applicaAspetto, impostaModoScuro } from './aspetto.js';
 import { Attivita, testoTempo } from './attivita.js';
 import { initPomodoro } from './pomodoro.js';
+import { initSchermo } from './schermo.js';
 import { h, modale, oggiISO } from './util.js';
 
 const ROTTE = [
@@ -88,11 +89,12 @@ async function avvio() {
     await caricaTutto();
   } catch (e) {
     document.getElementById('vista').append(h('div.pagina-stretta.scheda', h('h2', 'Il server non risponde'),
-      h('p', 'Assicurati che la finestra nera "Tocco" sia aperta (doppio clic su AVVIA.bat), poi ricarica la pagina.')));
+      h('p', 'Assicurati che la finestra nera "Apprendimento Guidato" sia aperta (doppio clic su AVVIA.bat), poi ricarica la pagina.')));
     return;
   }
   impostaModoScuro(imp().interfaccia?.scuro);
   applicaAspetto(imp().lettura);
+  initSchermo(); // zoom di Chrome annullato, Ctrl+/Ctrl− sul testo, schermo intero
   document.getElementById('btn-tema').addEventListener('click', () => {
     imp().interfaccia.scuro = !imp().interfaccia.scuro;
     impostaModoScuro(imp().interfaccia.scuro);
@@ -104,9 +106,9 @@ async function avvio() {
   import('./api.js').then(({ api }) => api.get('/api/aggiornamenti')).then((r) => {
     const b = document.getElementById('btn-aggiornamenti');
     if (!b) return;
-    if (!r.configurato) { b.title = 'Aggiornamenti di Tocco (non ancora collegati a GitHub)'; return; }
-    if (r.nuova) { b.classList.add('nuova-versione'); b.title = `È uscita la versione ${r.ultima} di Tocco: clicca per aggiornare`; b.textContent = '🔄 Nuova versione'; }
-    else b.title = `Tocco ${r.versione}: è l'ultima versione`;
+    if (!r.configurato) { b.title = 'Aggiornamenti (non ancora collegati a GitHub)'; return; }
+    if (r.nuova) { b.classList.add('nuova-versione'); b.title = `È uscita la versione ${r.ultima} dell'app: clicca per aggiornare`; b.textContent = '🔄 Nuova versione'; }
+    else b.title = `Versione ${r.versione}: è l'ultima versione`;
   }).catch(() => {});
   import("./requisiti.js").then((m) => m.leggi().then((r) => { if (r.in_corso) m.segui(); })).catch(() => {}); // B34: download ancora in corso
   Attivita.ascolta(aggiornaTestata);

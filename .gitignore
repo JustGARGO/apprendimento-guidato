@@ -1,4 +1,4 @@
-# ---- Tocco: cosa NON va su GitHub ----
+# ---- Apprendimento Guidato: cosa NON va su GitHub ----
 # dati personali (profilo, progressi, risposte, registrazioni, stili e test del livello)
 dati/
 stili/
@@ -31,5 +31,9 @@ __pycache__/
 *.prima
 .cache/
 Tocco.lnk
+Apprendimento Guidato.lnk
 desktop.ini
 .claude/
+
+# audio del corso di prova: va nel pacchetto, non nel repository
+corsi/00 Corso di prova/audio/

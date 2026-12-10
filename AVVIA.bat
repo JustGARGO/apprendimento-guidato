@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-title Tocco - studio guidato
+title Apprendimento Guidato
 cd /d "%~dp0"
 
 rem ---- ambiente gia' pronto? (se la cartella dell'app e' stata spostata va rifatto)
@@ -11,13 +11,13 @@ echo   La cartella dell'app e' stata spostata: preparo di nuovo l'ambiente...
 rmdir /s /q ".venv"
 
 :trovapython
-rem ---- Python privato di Tocco (cartella "python" dentro l'app): non si installa nel computer,
+rem ---- Python privato dell'app (cartella "python" dentro l'app): non si installa nel computer,
 rem ---- non cambia niente fuori da questa cartella e non chiede permessi. E' il pacchetto ufficiale
 rem ---- della Python Software Foundation (Python 3.12.10, circa 15 MB).
 set "PY="
 if exist "python\python.exe" goto :privato
 echo.
-echo   Primo avvio: scarico Python 3.12 solo per Tocco (circa 15 MB).
+echo   Primo avvio: scarico Python 3.12 solo per l'app (circa 15 MB).
 echo   Non si installa nel computer: resta dentro questa cartella.
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$ProgressPreference='SilentlyContinue'; $ErrorActionPreference='Stop'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; Invoke-WebRequest -UseBasicParsing 'https://www.nuget.org/api/v2/package/python/3.12.10' -OutFile 'python_scaricato.zip'; Expand-Archive -Force 'python_scaricato.zip' 'python_scaricato'; Move-Item 'python_scaricato\tools' 'python'; Remove-Item -Recurse -Force 'python_scaricato', 'python_scaricato.zip'"
 :privato
@@ -56,6 +56,13 @@ echo   Trovata una scheda video NVIDIA: installo le librerie per la trascrizione
 copy /y ".venv\req_nuovi.txt" ".venv\req_installati.txt" >nul
 
 :avvia
+rem ---- B64: icona sul desktop (una volta sola: se la cancelli non torna finche' non si rifa' l'ambiente)
+if exist ".venv\collegamento_desktop.txt" goto :parti
+set "CARTELLA_APP=%CD%"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$c = $env:CARTELLA_APP; $d = [Environment]::GetFolderPath('Desktop'); $s = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d 'Apprendimento Guidato.lnk')); $s.TargetPath = (Join-Path $c 'AVVIA.bat'); $s.WorkingDirectory = $c; $s.IconLocation = (Join-Path $c 'web\img\tocco.ico'); $s.WindowStyle = 7; $s.Description = 'Apprendimento Guidato'; $s.Save()" >nul 2>nul
+if not errorlevel 1 echo   Ho messo l'icona "Apprendimento Guidato" sul desktop: la prossima volta basta un doppio clic li'.
+echo fatto> ".venv\collegamento_desktop.txt"
+:parti
 "%VPY%" server\avvio.py
 if errorlevel 1 pause
 exit /b 0

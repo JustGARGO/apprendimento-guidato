@@ -44,7 +44,7 @@ body {
   font-family: var(--ui-font);
   font-size: 17px;
   line-height: 1.5;
-  min-height: 100vh;
+  min-height: calc(var(--vh, 1vh) * 100);
 }
 a { color: var(--blu); }
 img { max-width: 100%; }
@@ -203,7 +203,7 @@ label.riga { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
 .lezione-layout.con-pdf { grid-template-columns: minmax(0, 1fr) minmax(320px, 40%); }
 @media (max-width: 1000px) { .lezione-layout.con-pdf { grid-template-columns: 1fr; } }
 .barra-lezione {
-  position: sticky; top: 53px; z-index: 40; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
   padding: 8px 10px; margin: -12px -6px 14px; background: var(--bg); border-bottom: 1px solid var(--bordo);
 }
 .barra-lezione .tit { font-weight: 700; margin-right: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 40vw; }
@@ -295,11 +295,11 @@ label.riga { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
 
 /* PDF */
 .pdf-pannello {
-  position: sticky; top: 112px; align-self: start; height: calc(100vh - 130px);
+  position: sticky; top: 64px; align-self: start; height: calc(var(--vh, 1vh) * 100 - 82px);
   display: flex; flex-direction: column; background: var(--pannello); border: 1px solid var(--bordo);
   border-radius: var(--raggio); overflow: hidden;
 }
-@media (max-width: 1000px) { .pdf-pannello { position: static; height: auto; max-height: 70vh; } }
+@media (max-width: 1000px) { .pdf-pannello { position: static; height: auto; max-height: calc(var(--vh, 1vh) * 70); } }
 .pdf-testa { display: flex; align-items: center; gap: 6px; padding: 8px; border-bottom: 1px solid var(--bordo); font-size: 15px; }
 .pdf-testa .pag { margin-right: auto; font-weight: 700; }
 .pdf-corpo { flex: 1; overflow: auto; padding: 8px; display: flex; align-items: flex-start; justify-content: center; background: #8b8b8b22; }
@@ -331,7 +331,7 @@ label.riga { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
 .velo { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.45); display: grid; place-items: center; padding: 16px; }
 .modale {
   background: var(--bg); color: var(--fg); border-radius: 18px; padding: 24px; width: min(640px, 100%);
-  max-height: 90vh; overflow: auto; box-shadow: 0 10px 40px rgba(0,0,0,.35);
+  max-height: calc(var(--vh, 1vh) * 90); overflow: auto; box-shadow: 0 10px 40px rgba(0,0,0,.35);
 }
 .modale h2 { margin-top: 0; }
 .modale .chiudi { float: right; }
@@ -402,7 +402,7 @@ input[type=color] { width: 60px; height: 40px; border: 1px solid var(--bordo); b
 
 /* ===================== Pannello destro: slide (sopra) + mappa (sotto) ===================== */
 .pannello-destro {
-  position: sticky; top: 112px; align-self: start; height: calc(100vh - 190px);
+  position: sticky; top: 64px; align-self: start; height: calc(var(--vh, 1vh) * 100 - var(--alt-barra-voce, 76px) - 78px);
   display: flex; flex-direction: column; gap: 10px; min-width: 0;
 }
 .visore {
@@ -416,7 +416,7 @@ input[type=color] { width: 60px; height: 40px; border: 1px solid var(--bordo); b
 .visore .pdf-corpo.trascina, .visore .pdf-corpo.trascina img { cursor: grabbing; }
 @media (max-width: 1000px) {
   .pannello-destro { position: static; height: auto; }
-  .visore { flex: none; max-height: 60vh; }
+  .visore { flex: none; max-height: calc(var(--vh, 1vh) * 60); }
 }
 .testo-lettura sup.mappa {
   font-family: var(--ui-font); font-size: 12px; font-weight: 700; color: #1C5A35; cursor: pointer;
@@ -501,7 +501,7 @@ input[type=color] { width: 60px; height: 40px; border: 1px solid var(--bordo); b
 .lezione-layout.colonne-libere .testo-lettura p, .lezione-layout.colonne-libere .testo-lettura li,
 .lezione-layout.colonne-libere .testo-lettura blockquote, .lezione-layout.colonne-libere .testo-lettura table { max-width: none; }
 .maniglia-col {
-  position: fixed; top: 112px; bottom: 76px; width: 16px; z-index: 30; cursor: col-resize; touch-action: none;
+  position: fixed; top: 64px; bottom: var(--alt-barra-voce, 76px); width: 16px; z-index: 30; cursor: col-resize; touch-action: none;
   display: flex; justify-content: center; align-items: center;
 }
 .maniglia-col::before { content: ""; position: absolute; top: 0; bottom: 0; left: 7px; width: 2px; background: var(--bordo); opacity: 0; transition: opacity .15s; }
@@ -525,7 +525,7 @@ body.trascina-colonne { cursor: col-resize; user-select: none; }
 
 /* ===================== B27–B29: aggiungere corsi e lezioni ===================== */
 .titolo-pagina .btn-aggiungi { margin-left: auto; }
-.titolo-pagina { position: sticky; top: 53px; z-index: 35; background: var(--bg); padding: 8px 0; }
+.titolo-pagina { position: sticky; top: 0; z-index: 35; background: var(--bg); padding: 8px 0; }
 .carta-aggiungi { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
   border: 3px dashed var(--bordo) !important; background: transparent !important; color: var(--tenue); text-decoration: none; min-height: 180px; }
 .carta-aggiungi:hover { border-color: var(--accento) !important; color: var(--accento); }
@@ -680,3 +680,91 @@ details.avanzate summary { cursor: pointer; font-weight: 700; }
 #btn-aggiornamenti { white-space: nowrap; }
 #btn-aggiornamenti.nuova-versione { background: #2E8B57; border-color: #2E8B57; color: #fff; font-weight: 700; animation: pulsa-agg 2s ease-in-out 3; }
 @keyframes pulsa-agg { 50% { box-shadow: 0 0 0 6px rgba(46,139,87,.35); } }
+
+/* ===================== B59–B61 e zoom: testata compatta, freccia grande, barra audio compatta ===================== */
+/* B61: niente più barra in alto: solo i timer e pochi tasti, piccoli, in alto a destra */
+#testata {
+  position: fixed; top: 6px; right: 10px; left: auto; z-index: 90;
+  gap: 6px; padding: 4px 6px; border: 1px solid var(--bordo); border-radius: 999px;
+  background: var(--pannello); box-shadow: 0 2px 10px rgba(0,0,0,.12); opacity: .82; transition: opacity .15s;
+}
+#testata:hover, #testata:focus-within { opacity: 1; }
+#testata .logo { margin-right: 0; }
+#testata .logo img { width: 24px; height: 24px; }
+#testata .logo span, #link-impostazioni span { display: none; }
+#testata .chip { font-size: 13px; padding: 2px 9px; }
+#testata .btn { padding: 3px 8px; min-height: 30px; font-size: 15px; }
+#vista { padding-top: 12px; }
+.titolo-pagina, .barra-lezione { padding-right: calc(var(--largh-testata, 260px) + 14px); }
+@media (max-width: 700px) { #testata .chip#tempo-oggi { display: none; } }
+
+/* B59: la freccia per tornare indietro è un tasto grande e ben visibile */
+.indietro {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 6px 18px 6px 12px;
+  font-size: 20px; font-weight: 800; color: var(--fg); background: var(--pannello-2);
+  border: 2px solid var(--bordo); border-radius: 999px; text-decoration: none; white-space: nowrap;
+}
+.indietro:hover { border-color: var(--accento); color: var(--accento); }
+.indietro .freccia { font-size: 26px; line-height: 1; }
+
+/* B56: barra dell'audio su una riga sola, compatta, mai più alta di ~12% dello schermo */
+.barra-voce { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; justify-content: center; gap: 6px; padding: 5px 8px; }
+.barra-voce .gruppo-barra { flex: none; padding: 2px 8px 4px; }
+.barra-voce .gruppo-corpo { flex-wrap: nowrap; gap: 4px; }
+.barra-voce button { min-width: 40px; height: 40px; font-size: 18px; padding: 0 8px; }
+.barra-voce .play { min-width: 54px; font-size: 22px; }
+.barra-voce .vel { flex-wrap: nowrap; }
+.barra-voce .vel button { min-width: 40px; height: 32px; font-size: 13px; padding: 0 6px; }
+.barra-voce input[type=number] { width: 62px; padding: 4px; }
+.barra-voce .sel-motore { height: 40px; font-size: 14px; max-width: 170px; }
+.barra-voce.stretta .etichetta-gruppo { display: none; }
+.barra-voce.stretta .vel .scelta-vel { display: none; }
+.barra-voce.stretta .vol-range { width: 80px; }
+.barra-voce.stretta .vol-num, .barra-voce.stretta .motore { display: none; }
+.barra-voce.stretta .sel-motore { max-width: 64px; }
+.barra-voce.strettissima .vol-range, .barra-voce.strettissima .vel input[type=number] { display: none; }
+.barra-voce.strettissima button { min-width: 34px; height: 34px; font-size: 16px; padding: 0 5px; }
+.barra-voce.strettissima .play { min-width: 44px; }
+.barra-voce .vel .passo-vel { min-width: 34px; font-size: 18px; }
+
+/* Ctrl+ / Ctrl−: etichetta con la grandezza del testo */
+.etichetta-zoom { position: fixed; top: 54px; left: 50%; transform: translateX(-50%); z-index: 300; background: #222; color: #fff;
+  font: 700 15px var(--ui-font); padding: 8px 16px; border-radius: 12px; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.etichetta-zoom.vista { opacity: .95; }
+/* B60: scritta "schermo intero" */
+.scritta-schermo-intero { position: fixed; top: 10px; left: 50%; transform: translateX(-50%); z-index: 300; background: rgba(0,0,0,.72); color: #fff;
+  font: 600 13px var(--ui-font); padding: 5px 14px; border-radius: 999px; pointer-events: none; transition: opacity .8s; }
+.scritta-schermo-intero.via { opacity: 0; }
+
+/* B57: cursore per scorrere il testo della lezione */
+.cursore-testo { position: fixed; left: 6px; top: 64px; bottom: calc(var(--alt-barra-voce, 76px) + 10px); width: 26px; z-index: 45;
+  border-radius: 13px; background: var(--pannello-2); border: 1px solid var(--bordo); touch-action: none; cursor: pointer; }
+.cursore-testo .maniglia { position: absolute; left: 2px; right: 2px; min-height: 46px; border-radius: 11px; background: var(--accento); opacity: .75;
+  display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; cursor: grab; transition: opacity .15s; }
+.cursore-testo:hover .maniglia, .cursore-testo.trascina .maniglia { opacity: 1; }
+.cursore-testo.trascina .maniglia { cursor: grabbing; }
+.cursore-testo .dove { position: absolute; left: 32px; transform: translateY(-50%); white-space: nowrap; background: #222; color: #fff;
+  font: 600 14px var(--ui-font); padding: 5px 10px; border-radius: 8px; pointer-events: none; max-width: 50vw; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 1000px) { .cursore-testo { width: 22px; left: 2px; } }
+
+/* banda vuota: slide e mappa ridotte a icona → striscia piccola in alto a destra, il testo usa tutto lo spazio */
+.pannello-destro.pannello-ridotto { display: none; }
+.riapri-pannelli { display: inline-flex; gap: 4px; }
+/* barra della lezione su una riga: il titolo si accorcia con i puntini */
+.barra-lezione { flex-wrap: nowrap; }
+.barra-lezione .tit { flex: 1 1 auto; min-width: 0; max-width: none; }
+.barra-lezione > * { flex-shrink: 0; }
+.barra-lezione > .tit { flex-shrink: 1; }
+/* spazio a sinistra per il cursore di scorrimento */
+#vista.con-cursore { padding-left: 42px; }
+@media (max-width: 1000px) { #vista.con-cursore { padding-left: 30px; } }
+.barra-lezione { overflow-x: auto; scrollbar-width: none; }
+.barra-lezione::-webkit-scrollbar { display: none; }
+
+/* B61: testata = solo i timer; il resto compare con il mouse sopra o con "⋯" */
+#testata .logo, #testata #btn-tema, #testata #link-impostazioni, #testata #btn-aggiornamenti:not(.nuova-versione) { display: none; }
+#testata:hover .logo, #testata.aperta .logo { display: flex; }
+#testata:hover #btn-tema, #testata.aperta #btn-tema, #testata:hover #link-impostazioni, #testata.aperta #link-impostazioni,
+#testata:hover #btn-aggiornamenti, #testata.aperta #btn-aggiornamenti { display: inline-flex; }
+#testata #btn-altro { font-weight: 800; letter-spacing: 1px; }
+#testata:hover #btn-altro, #testata.aperta #btn-altro { display: none; }

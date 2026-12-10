@@ -15,7 +15,7 @@ export const PREDEFINITE = {
     minutiRipassoGiorno: 20, maxSchedeRipasso: 20,
     algoritmoRipasso: 'fsrs', ritenzione: 0.9, // B38: 'fsrs' (adattivo) oppure 'fissi' (1, 3, 7, 15, 30, 60 giorni)
   },
-  interfaccia: { scuro: false, stileHome: 'bello' }, // modo scuro di tutta l'app (sostituisce i colori di lettura)
+  interfaccia: { scuro: false, stileHome: 'bello', grandezza: 1, compensaZoom: true, schermoIntero: true }, // modo scuro di tutta l'app (sostituisce i colori di lettura)
   pomodoro: { attivo: true, modalita: 'classico', studio: 45, pausaBreve: 5, pausaLunga: 20, cicliPrimaDellaLunga: 2, suono: true, avviaInLezione: true,
     flowFrazione: 5, flowPausaMin: 3, flowPausaMax: 30, flowPromemoria: 90 }, // B37: Flowtime = pausa di 1/flowFrazione del tempo studiato
 };

@@ -13,6 +13,7 @@ import { mostraDefinizione } from '../definizione.js';
 import { generaPrompt, mostraPrompt, contestoLezione, testoDi } from '../prompt.js';
 import { aggiungiScheda } from '../ripasso.js';
 import { festeggia } from '../main.js';
+import { scala } from '../schermo.js';
 
 const ETICHETTE = { domanda: '❓ Domanda', risposta_breve: '💡 Risposta breve', spiegazione: '📖 Spiegazione', esempio: '🔎 Esempio', in_breve: '📌 In breve' };
 const ORDINE = ['domanda', 'risposta_breve', 'spiegazione', 'esempio', 'in_breve'];
@@ -252,6 +253,35 @@ export async function mostra(vista, { cid, lid }, query) {
       h('div.riga-bottoni', h('button.btn.btn-blu', { onclick: copiaControllo }, '📋 Controlla le mie risposte (copia prompt)')));
   }
 
+  // B58: "Controlla tutte le risposte": un solo prompt con tutte le domande della lezione, i testi e le risposte date
+  async function controllaTutte() {
+    let n = 0, date = 0;
+    const parti = [];
+    for (const b of lez.blocchi) {
+      if (!b.domande?.length) continue;
+      const esame = b.tipo === 'esame';
+      const righe = b.domande.map((q) => {
+        n += 1;
+        const r = rispostaDi(cid, lid, q.id)?.testo?.trim();
+        if (r) date += 1;
+        return { r, t: `**Domanda ${n}.** ${q.testo}\n**Risposta data:** ${r || '(nessuna risposta)'}` };
+      });
+      const conRisposte = righe.some((x) => x.r);
+      const titolo = esame ? 'Domande d\'esame (tutta la lezione)' : `Parte ${numPar(b)} – ${b.titolo}`;
+      const rif = !conRisposte ? '' : esame
+        ? lez.blocchi.filter((x) => x.tipo === 'riepilogo').map((x) => testoDi(blocchiEl[x.id])).join('\n')
+        : testoDi(blocchiEl[b.id]?.querySelector('.par-testo'));
+      parti.push(`### ${titolo}${esame ? '' : ` (slide ${slideTesto(b)})`}\n`
+        + (rif ? `Testo di riferimento:\n\"\"\"\n${rif}\n\"\"\"\n\n` : '')
+        + righe.map((x) => x.t).join('\n\n'));
+    }
+    if (!n) { avviso('Questa lezione non ha domande.'); return; }
+    if (!date) { avviso('Non hai ancora risposto a nessuna domanda di questa lezione.', 4000); return; }
+    const testo = await generaPrompt('controllo-tutte-risposte', { ...ctxPrompt, parti: parti.join('\n\n---\n\n') });
+    mostraPrompt(`Controlla tutte le risposte (${date} su ${n})`, testo,
+      'Un solo prompt con tutte le risposte che hai dato in questa lezione. Incollalo nella chat dell\'intelligenza artificiale: per le risposte giuste ti dirà solo "corretta", per quelle da sistemare ti spiegherà cosa manca.');
+  }
+
   const slideTesto = (b) => {
     const s = b?.slide || [];
     if (!s.length) return 'non indicate';
@@ -330,10 +360,13 @@ export async function mostra(vista, { cid, lid }, query) {
     if (pl.completata) {
       fine.append(h('p', { style: { fontSize: '20px' } }, `✅ Lezione completata il ${dataLunga(pl.completataIl)}.`),
         h('div.riga-bottoni', { style: { justifyContent: 'center' } }, prossimaLink(),
+          h('button.btn.btn-chiaro', { onclick: controllaTutte }, '📋 Controlla tutte le risposte'),
           h('button.btn.btn-chiaro', { onclick: () => { pl.completata = false; salva('progresso'); disegnaFine(); } }, 'Segna come non completata')));
     } else {
       fine.append(h('p', { style: { fontSize: '19px' } }, 'Hai letto tutto, risposto alle domande e ripassato il glossario?'),
-        h('button.btn.btn-grande', { onclick: completa }, '✅ Ho finito la lezione'));
+        h('div.riga-bottoni', { style: { justifyContent: 'center' } },
+          h('button.btn.btn-blu.btn-grande', { onclick: controllaTutte }, '📋 Controlla tutte le risposte'),
+          h('button.btn.btn-grande', { onclick: completa }, '✅ Ho finito la lezione')));
     }
   };
   const prossima = (() => { const i = corso.lezioni.findIndex((l) => l.id === lid); return corso.lezioni[i + 1]; })();
@@ -405,7 +438,11 @@ export async function mostra(vista, { cid, lid }, query) {
     divisore?.classList.toggle('nascosto', !(mostraS && mostraM) || !!s.slideRidotta || !!s.mappaRidotta);
     applicaRapporto();
     destra.classList.toggle('nascosto', !mostraS && !mostraM);
-    layout.classList.toggle('con-pdf', mostraS || mostraM);
+    // slide e mappa entrambe ridotte a icona: il testo prende tutta la larghezza, i riquadri diventano una striscia in alto a destra
+    const tuttoRidotto = mostraS && mostraM && !!s.slideRidotta && !!s.mappaRidotta;
+    destra.classList.toggle('pannello-ridotto', tuttoRidotto);
+    riapri.classList.toggle('nascosto', !tuttoRidotto);
+    layout.classList.toggle('con-pdf', (mostraS || mostraM) && !tuttoRidotto);
     colonne.applica();
   };
 
@@ -449,7 +486,7 @@ export async function mostra(vista, { cid, lid }, query) {
           const cr = col.getBoundingClientRect(); const p1 = col.querySelector('.blocco p');
           x = k === 'sx' ? cr.left + parseFloat(getComputedStyle(col).paddingLeft) - 16 : (p1 ? p1.getBoundingClientRect().right : cr.right) + 2;
         }
-        el.style.left = `${Math.max(a.sx - 8, x)}px`;
+        el.style.left = `${Math.max(a.sx - 8, x) / scala()}px`;
       }
     };
     const applica = () => {
@@ -457,9 +494,11 @@ export async function mostra(vista, { cid, lid }, query) {
       layout.classList.toggle('colonne-libere', !!c);
       if (c) {
         const p = conPannello() ? c.p : 100;
+        // senza slide/mappa il bordo destro del testo è un altro (dxSolo): di base arriva fino in fondo, niente banda vuota
+        const dx = conPannello() ? c.dx : Math.max(c.sx + 20, Math.min(100, c.dxSolo ?? 100));
         layout.style.setProperty('--c-sx', `${c.sx}%`);
-        layout.style.setProperty('--c-testo', `${c.dx - c.sx}%`);
-        layout.style.setProperty('--c-vuoto', `${Math.max(0, p - c.dx)}%`);
+        layout.style.setProperty('--c-testo', `${dx - c.sx}%`);
+        layout.style.setProperty('--c-vuoto', `${Math.max(0, p - dx)}%`);
         layout.style.setProperty('--c-pannello', `${100 - p}%`);
       }
       requestAnimationFrame(posiziona);
@@ -471,8 +510,10 @@ export async function mostra(vista, { cid, lid }, query) {
         el.setPointerCapture(e.pointerId); el.classList.add('trascina'); document.body.classList.add('trascina-colonne');
         const muovi = (ev) => {
           const a = area(); const c = imp().studio.colonne;
-          c[chi] = Math.round(((ev.clientX - a.sx) / a.w) * 1000) / 10;
-          limita(c, chi); applica();
+          const v = Math.round(((ev.clientX - a.sx) / a.w) * 1000) / 10;
+          if (chi === 'dx' && !conPannello()) c.dxSolo = Math.max(c.sx + 20, Math.min(100, v));
+          else { c[chi] = v; limita(c, chi); }
+          applica();
         };
         const fine = () => {
           el.classList.remove('trascina'); document.body.classList.remove('trascina-colonne');
@@ -489,15 +530,21 @@ export async function mostra(vista, { cid, lid }, query) {
   })();
 
   // ------------------------------------------------------------------ barra in alto
+  // slide e mappa ridotte entrambe: due tasti per riaprirle (al posto della colonna vuota)
+  const riapri = h('span.riapri-pannelli.nascosto',
+    h('button.btn.btn-chiaro.btn-piccolo', { title: 'Mostra di nuovo le slide', onclick: () => { imp().studio.slideRidotta = false; salva('profilo'); aggiornaPannelli(); } }, '🖼↗'),
+    h('button.btn.btn-chiaro.btn-piccolo', { title: 'Mostra di nuovo la mappa', onclick: () => { imp().studio.mappaRidotta = false; salva('profilo'); aggiornaPannelli(); } }, '🗺↗'));
   const casella = (etich, chiave, visibile) => (visibile ? h('label.riga', { style: { margin: 0, fontSize: '15px' } },
     h('input', { type: 'checkbox', checked: imp().studio[chiave], onchange: (e) => { imp().studio[chiave] = e.target.checked; salva('profilo'); aggiornaPannelli(); sincronizza(); } }), etich) : null);
   const barraTop = h('div.barra-lezione',
-    h('a.btn.btn-chiaro.btn-piccolo', { href: `#/corso/${enc(cid)}` }, '← Corso'),
+    h('a.indietro', { href: `#/corso/${enc(cid)}`, title: 'Torna al corso' }, h('span.freccia', '←'), 'Corso'),
     h('span.tit', `${etichettaLezione} · ${lez.titolo}`),
     lez.indice.length ? h('button.btn.btn-chiaro.btn-piccolo', { onclick: () => blocchiEl.indice?.scrollIntoView({ behavior: 'smooth' }) || col.querySelector('.indice')?.scrollIntoView({ behavior: 'smooth' }) }, '🧭 Indice') : null,
     h('button.btn.btn-chiaro.btn-piccolo', { onclick: pannelloAa }, 'Aa'),
+    h('button.btn.btn-chiaro.btn-piccolo', { title: 'Controlla tutte le risposte della lezione con un solo prompt', onclick: controllaTutte }, '✅ Risposte'),
     casella('Slide', 'pdfSincronizzato', !!visoreSlide),
-    casella('Mappa', 'mappaSincronizzata', !!visoreMappa));
+    casella('Mappa', 'mappaSincronizzata', !!visoreMappa),
+    riapri);
 
   function pannelloAa() {
     const l = imp().lettura;
@@ -538,19 +585,19 @@ export async function mostra(vista, { cid, lid }, query) {
         api.audio(cid, lid, v.slice(9)).then((m2) => lettore.cambiaAudio(m2, baseDi(m2), nomeMotore(m2.motore || ''))).catch((err) => avviso(err.message));
       } else lettore.cambiaAudio(manifest, baseDi(manifest), nomeMotore(manifest?.motore || ''));
     },
-  }, h('option', { value: '', selected: !scegliBrowser }, `🔊 ${nomeMotore(manifest.motore || '')} (consigliata)`),
-    ...(manifest.motori || []).filter((m) => m !== manifest.motore).map((m) => h('option', { value: `versione:${m}` }, `🧪 ${nomeMotore(m)} (prova)`)),
-    h('option', { value: '__browser', selected: scegliBrowser }, '💻 Voce del computer'))
-    : h('span.manca-audio', { title: 'Questa lezione non ha ancora l\'audio registrato: legge la voce del computer.' }, '⚠️ Manca l\'audio Chatterbox! Uso la voce del computer');
+  }, h('option', { value: '', selected: !scegliBrowser, title: 'Voce registrata (consigliata)', dataset: { icona: '🔊', testo: `🔊 ${nomeMotore(manifest.motore || '')}` } }, `🔊 ${nomeMotore(manifest.motore || '')}`),
+    ...(manifest.motori || []).filter((m) => m !== manifest.motore).map((m) => h('option', { value: `versione:${m}`, dataset: { icona: '🧪', testo: `🧪 ${nomeMotore(m)} (prova)` } }, `🧪 ${nomeMotore(m)} (prova)`)),
+    h('option', { value: '__browser', selected: scegliBrowser, dataset: { icona: '💻', testo: '💻 Computer' } }, '💻 Computer'))
+    : h('span.manca-audio', { title: 'Questa lezione non ha ancora l\'audio registrato (Chatterbox): legge la voce del computer.' }, '⚠️ 💻');
   pulizie.push(Attivita.aggiungiFonte(() => lettore.stato === 'legge'));
   pulizie.push(Attivita.aggiungiFonte(registrazioneInCorso));
 
   const btnPlay = h('button.btn.play', { title: 'Leggi / pausa (barra spaziatrice)', onclick: () => { if (lettore.stato === 'fermo' && lettore.indice < 0) lettore.play(primaVisibile()); else lettore.alterna(); } }, '▶');
   const stVoce = h('span.motore');
-  const velBtns = VELOCITA.map((v) => h('button.btn.btn-chiaro', { onclick: () => impostaVel(v) }, `${num(v)}×`));
+  const velBtns = VELOCITA.map((v) => h('button.btn.btn-chiaro.scelta-vel', { onclick: () => impostaVel(v) }, `${num(v)}×`));
   const velNum = h('input', { type: 'number', min: 0.5, max: 2.5, step: 0.05, value: imp().voce.velocita, title: 'Velocità precisa', onchange: (e) => impostaVel(Number(e.target.value)) });
   function impostaVel(v) {
-    v = Math.min(2.5, Math.max(0.5, v || 1));
+    v = Math.round(Math.min(2.5, Math.max(0.5, v || 1)) * 100) / 100;
     imp().voce.velocita = v; salva('profilo');
     velNum.value = v;
     velBtns.forEach((b, k) => b.classList.toggle('attivo', VELOCITA[k] === v));
@@ -583,7 +630,10 @@ export async function mostra(vista, { cid, lid }, query) {
       h('button.btn.btn-chiaro', { title: 'Stop', onclick: () => lettore.stop() }, '⏹'),
       h('button.btn.btn-chiaro', { title: 'Frase successiva', onclick: () => lettore.frase(1) }, '▶'),
       h('button.btn.btn-chiaro', { title: 'Paragrafo successivo', onclick: () => lettore.paragrafo(1) }, '⏭')),
-    gruppo('Velocità', h('div.vel', h('span', { title: 'più lento' }, '🐢'), velBtns, velNum, h('span', { title: 'più veloce' }, '🐇'))),
+    gruppo('Velocità', h('div.vel',
+      h('button.btn.btn-chiaro.passo-vel', { title: 'Più lento', onclick: () => impostaVel(imp().voce.velocita - 0.1) }, '🐢'),
+      velBtns, velNum,
+      h('button.btn.btn-chiaro.passo-vel', { title: 'Più veloce', onclick: () => impostaVel(imp().voce.velocita + 0.1) }, '🐇'))),
     gruppo('Volume', btnMuto, volRange, volNum),
     gruppo('Voce', selMotore, stVoce));
   lettore.onFermataDomande = () => avviso('⏸ La voce si è fermata: rispondi alle domande, poi premi ▶ per continuare.', 6000);
@@ -600,10 +650,73 @@ export async function mostra(vista, { cid, lid }, query) {
   // ------------------------------------------------------------------ montaggio
   vista.append(barraTop, layout, barraVoce);
   // B43: il testo non deve finire sotto la barra (che su schermi stretti va su due righe)
-  const osservaBarra = new ResizeObserver(() => { vista.style.paddingBottom = `${Math.ceil(barraVoce.getBoundingClientRect().height) + 24}px`; });
+  let adattando = false;
+  function adattaBarra() {
+    if (adattando) return;
+    adattando = true;
+    const troppo = () => barraVoce.scrollWidth > barraVoce.clientWidth + 2 || barraVoce.getBoundingClientRect().height > window.innerHeight * 0.12;
+    barraVoce.classList.remove('stretta', 'strettissima');
+    if (troppo()) barraVoce.classList.add('stretta');
+    if (troppo()) barraVoce.classList.add('strettissima');
+    // menu della voce: solo l'icona quando la barra è stretta
+    if (selMotore?.options) for (const o of selMotore.options) o.textContent = barraVoce.classList.contains('stretta') ? o.dataset.icona : o.dataset.testo;
+    const alt = Math.ceil(barraVoce.getBoundingClientRect().height / scala());
+    vista.style.paddingBottom = `${alt + 24}px`;
+    document.documentElement.style.setProperty('--alt-barra-voce', `${alt}px`);
+    requestAnimationFrame(() => { adattando = false; });
+  }
+  const osservaBarra = new ResizeObserver(adattaBarra);
   osservaBarra.observe(barraVoce);
+  window.addEventListener('resize', adattaBarra);
+  pulizie.push(() => { window.removeEventListener('resize', adattaBarra); document.documentElement.style.removeProperty('--alt-barra-voce'); });
   pulizie.push(() => { osservaBarra.disconnect(); vista.style.paddingBottom = ''; });
   aggiornaPannelli();
+
+  // ------------------------------------------------------------------ B57: cursore per scorrere il testo
+  const maniglia = h('div.maniglia', '⇕');
+  const dove = h('div.dove.nascosto');
+  const cursore = h('div.cursore-testo', { title: 'Trascina per scorrere la lezione (o clicca un punto)' }, maniglia, dove);
+  document.body.append(cursore);
+  vista.classList.add('con-cursore');
+  pulizie.push(() => { cursore.remove(); vista.classList.remove('con-cursore'); });
+  const corsa = () => Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  function aggiornaCursore() {
+    cursore.style.top = `${Math.round(Math.max(56, barraTop.getBoundingClientRect().bottom) / scala()) + 6}px`;
+    const alt = cursore.clientHeight;
+    const hm = Math.max(46, alt * Math.min(1, window.innerHeight / document.documentElement.scrollHeight));
+    maniglia.style.height = `${hm}px`;
+    maniglia.style.top = `${(alt - hm) * (window.scrollY / corsa())}px`;
+    cursore.classList.toggle('nascosto', document.documentElement.scrollHeight <= window.innerHeight + 4);
+  }
+  const titoloA = (y) => { // il titolo del paragrafo che si trova a quell'altezza della pagina
+    let t = '';
+    for (const b of lez.blocchi) { const el = blocchiEl[b.id]; if (!el) continue; if (el.getBoundingClientRect().top + window.scrollY <= y + 10) t = b.titolo || t; else break; }
+    return t;
+  };
+  let presa = null;
+  const scorriA = (clientY) => {
+    const r = cursore.getBoundingClientRect(); const hm = maniglia.getBoundingClientRect().height;
+    const f = Math.min(1, Math.max(0, (clientY - r.top - (presa ?? hm / 2)) / Math.max(1, r.height - hm)));
+    window.scrollTo(0, f * corsa());
+    const t = titoloA(f * corsa() + window.innerHeight * 0.3);
+    dove.textContent = `${Math.round(f * 100)}%${t ? ` · ${t}` : ''}`;
+    dove.style.top = `${(clientY - r.top) / scala()}px`;
+  };
+  cursore.addEventListener('pointerdown', (e) => {
+    const m = maniglia.getBoundingClientRect();
+    presa = e.target === maniglia ? e.clientY - m.top : m.height / 2;
+    cursore.setPointerCapture(e.pointerId); cursore.classList.add('trascina'); dove.classList.remove('nascosto');
+    scorriA(e.clientY); e.preventDefault();
+  });
+  cursore.addEventListener('pointermove', (e) => { if (presa !== null) scorriA(e.clientY); });
+  const lascia = () => { presa = null; cursore.classList.remove('trascina'); dove.classList.add('nascosto'); };
+  cursore.addEventListener('pointerup', lascia);
+  cursore.addEventListener('pointercancel', lascia);
+  window.addEventListener('scroll', aggiornaCursore, { passive: true });
+  window.addEventListener('resize', aggiornaCursore);
+  const osservaTesto = new ResizeObserver(aggiornaCursore); osservaTesto.observe(col);
+  pulizie.push(() => { window.removeEventListener('scroll', aggiornaCursore); window.removeEventListener('resize', aggiornaCursore); osservaTesto.disconnect(); });
+  aggiornaCursore();
 
   // ------------------------------------------------------------------ sincronizzazione e paragrafi letti
   const marcaLetto = (id) => {
@@ -687,8 +800,9 @@ export async function mostra(vista, { cid, lid }, query) {
     const rect = s.range.getBoundingClientRect();
     menu.classList.remove('nascosto');
     const w = menu.offsetWidth;
-    menu.style.left = `${Math.max(8, Math.min(window.innerWidth - w - 8, rect.left + rect.width / 2 - w / 2 + window.scrollX))}px`;
-    menu.style.top = `${Math.max(60, rect.top + window.scrollY - menu.offsetHeight - 10)}px`;
+    const z = scala();
+    menu.style.left = `${Math.max(8, Math.min(window.innerWidth - w * z - 8, rect.left + rect.width / 2 - (w * z) / 2 + window.scrollX)) / z}px`;
+    menu.style.top = `${Math.max(60, rect.top + window.scrollY - menu.offsetHeight * z - 10) / z}px`;
   }
   const dopoSelezione = () => setTimeout(mostraMenu, 10);
   col.addEventListener('mouseup', dopoSelezione);

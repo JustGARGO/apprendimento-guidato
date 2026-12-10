@@ -42,7 +42,7 @@ def _num(v: str) -> tuple:
 
 
 def _richiesta(url: str, token: str | None, accetta="application/vnd.github+json"):
-    h = {"User-Agent": "Tocco-aggiornamenti", "Accept": accetta}
+    h = {"User-Agent": "Apprendimento-Guidato-aggiornamenti", "Accept": accetta}
     if token:
         h["Authorization"] = f"Bearer {token}"
     return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60)
@@ -100,7 +100,7 @@ def installa(cfg: dict) -> dict:
             continue
         nuovi[rel] = z.read(n)
     if not any(r.startswith("server/") for r in nuovi) or "VERSIONE.txt" not in nuovi:
-        return {"ok": False, "messaggio": "Il pacchetto scaricato non sembra una versione di Tocco: non installo niente."}
+        return {"ok": False, "messaggio": "Il pacchetto scaricato non sembra una versione dell'app: non installo niente."}
     copia = _backup_programma()
     for rel, contenuto in nuovi.items():
         p = RADICE / rel
@@ -114,7 +114,7 @@ def installa(cfg: dict) -> dict:
                 p.unlink(); tolti += 1
     _cache.clear()
     return {"ok": True, "versione": versione(), "file": len(nuovi), "tolti": tolti, "backup": str(copia),
-            "messaggio": f"Aggiornata alla versione {versione()}. Chiudi Tocco e riaprilo (doppio clic su AVVIA.bat) per usarla."}
+            "messaggio": f"Aggiornata alla versione {versione()}. Chiudi l'app e riaprila (doppio clic su AVVIA.bat) per usarla."}
 
 
 if __name__ == "__main__":

@@ -77,7 +77,7 @@ export async function mostra(vista, { cid }) {
   }).catch(() => {});
 
   vista.append(h('div.pagina',
-    h('div.titolo-pagina', h('a.indietro', { href: '#/corsi' }, '← Corsi'), h('h1', corso.titolo),
+    h('div.titolo-pagina', h('a.indietro', { href: '#/corsi' }, h('span.freccia', '←'), 'Corsi'), h('h1', corso.titolo),
       h('button.btn.btn-chiaro.btn-piccolo', { title: 'Cambia il nome del corso', onclick: rinomina }, '✏️ Rinomina'),
       h('button.btn.btn-chiaro.btn-piccolo', { title: 'Apre in Esplora file la cartella dei materiali grezzi (slide, trascrizioni, audio…)', onclick: () => api.post('/api/sistema/apri-cartella', { cosa: `materiali:${cid}` }).catch((e) => avviso(e.message)) }, '📂 Materiali'),
       h('button.btn.btn-chiaro.btn-piccolo', { title: 'Crea il prompt per far scrivere le lezioni da un\'intelligenza artificiale sul computer', onclick: async () => { const { apriPromptAvvio } = await import('./stili.js'); apriPromptAvvio({ ...corso, id: cid }); } }, '🤖 Prompt per creare le lezioni'),
