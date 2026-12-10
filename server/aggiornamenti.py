@@ -28,7 +28,7 @@ PROGRAMMA = ["server", "web", "strumenti", "template", "prompts", "AVVIA.bat", "
              "PROMPT_GENERAZIONE_CORSO.md", "requirements.txt", "requirements-gpu.txt", "VERSIONE.txt", ".gitignore"]
 # in queste cartelle i file che non esistono più nella nuova versione vengono tolti (codice puro)
 DA_RIPULIRE = ["server", "web"]
-MAI = ("dati/", "corsi/", "modelli/", "backup/", "stili/", "Materiale/", ".venv/", ".tts/", "impostazioni_server.json")
+MAI = ("dati/", "corsi/", "modelli/", "backup/", "stili/", "Materiale/", ".venv/", ".tts/", "python/", "impostazioni_server.json")
 
 _cache: dict = {}
 

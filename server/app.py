@@ -911,6 +911,13 @@ print(p or "")
 """
 
 
+SCRIPT_SCEGLI_CARTELLA_PS = (
+    "Add-Type -AssemblyName System.Windows.Forms; $d = New-Object System.Windows.Forms.FolderBrowserDialog; "
+    "if ($args[0]) { $d.SelectedPath = $args[0] }; $d.Description = $args[1]; $d.ShowNewFolderButton = $true; "
+    "$f = New-Object System.Windows.Forms.Form -Property @{TopMost = $true}; "
+    "if ($d.ShowDialog($f) -eq 'OK') { [Console]::OutputEncoding = [Text.Encoding]::UTF8; $d.SelectedPath }")
+
+
 @app.post("/api/sistema/scegli-cartella")
 async def api_scegli_cartella(request: Request):
     """Apre la finestra di Windows per scegliere una cartella (B35). Funziona solo dal computer stesso."""
@@ -918,8 +925,14 @@ async def api_scegli_cartella(request: Request):
         raise HTTPException(403, "La cartella si può scegliere solo dal computer, non da un altro dispositivo.")
     corpo = await request.json()
     import subprocess
-    r = await asyncio.to_thread(subprocess.run, [sys.executable, "-c", SCRIPT_SCEGLI_CARTELLA, corpo.get("iniziale") or "", corpo.get("titolo") or "Scegli una cartella"],
-                                capture_output=True, text=True, timeout=600)
+    iniziale, titolo = corpo.get("iniziale") or "", corpo.get("titolo") or "Scegli una cartella"
+    import importlib.util
+    if importlib.util.find_spec("tkinter"):
+        cmd = [sys.executable, "-c", SCRIPT_SCEGLI_CARTELLA, iniziale, titolo]
+    else:  # B54: il Python privato dell'app non ha tkinter → finestra di Windows (PowerShell)
+        cmd = ["powershell", "-NoProfile", "-STA", "-Command", SCRIPT_SCEGLI_CARTELLA_PS, iniziale, titolo]
+    r = await asyncio.to_thread(subprocess.run, cmd, capture_output=True, text=True, timeout=600,
+                                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     p = (r.stdout or "").strip()
     return {"cartella": str(Path(p)) if p else ""}
 

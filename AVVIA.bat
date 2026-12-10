@@ -3,18 +3,38 @@ chcp 65001 >nul
 title Tocco - studio guidato
 cd /d "%~dp0"
 
-rem ---- trova Python ------------------------------------------------------
+rem ---- ambiente gia' pronto? (se la cartella dell'app e' stata spostata va rifatto)
+if not exist ".venv\Scripts\python.exe" goto :trovapython
+".venv\Scripts\python.exe" -c "1" >nul 2>nul
+if not errorlevel 1 goto :pacchetti
+echo   La cartella dell'app e' stata spostata: preparo di nuovo l'ambiente...
+rmdir /s /q ".venv"
+
+:trovapython
+rem ---- Python privato di Tocco (cartella "python" dentro l'app): non si installa nel computer,
+rem ---- non cambia niente fuori da questa cartella e non chiede permessi. E' il pacchetto ufficiale
+rem ---- della Python Software Foundation (Python 3.12.10, circa 15 MB).
 set "PY="
-rem Python 3.12: e' la versione con cui l'app e' provata (le piu' nuove possono non avere ancora tutte le librerie)
+if exist "python\python.exe" goto :privato
+echo.
+echo   Primo avvio: scarico Python 3.12 solo per Tocco (circa 15 MB).
+echo   Non si installa nel computer: resta dentro questa cartella.
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$ProgressPreference='SilentlyContinue'; $ErrorActionPreference='Stop'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; Invoke-WebRequest -UseBasicParsing 'https://www.nuget.org/api/v2/package/python/3.12.10' -OutFile 'python_scaricato.zip'; Expand-Archive -Force 'python_scaricato.zip' 'python_scaricato'; Move-Item 'python_scaricato\tools' 'python'; Remove-Item -Recurse -Force 'python_scaricato', 'python_scaricato.zip'"
+:privato
+if exist "python\python.exe" set PY="%CD%\python\python.exe"
+if defined PY goto :creaambiente
+
+rem ---- download non riuscito: provo un Python 3.12 gia' installato nel computer
+if exist "python_scaricato" rmdir /s /q "python_scaricato"
+if exist "python_scaricato.zip" del /q "python_scaricato.zip"
 where py >nul 2>nul && py -3.12 -c "1" >nul 2>nul && set "PY=py -3.12"
 if not defined PY where py >nul 2>nul && set "PY=py -3"
 if not defined PY where python >nul 2>nul && set "PY=python"
 if not defined PY goto :nopython
 
-rem ---- primo avvio: crea l'ambiente --------------------------------------
-if exist ".venv\Scripts\python.exe" goto :pacchetti
+:creaambiente
 echo.
-echo   Primo avvio: preparo l'app. Ci vogliono alcuni minuti, serve internet.
+echo   Preparo l'app. La prima volta ci vogliono alcuni minuti, serve internet.
 echo.
 %PY% -m venv .venv
 if errorlevel 1 goto :nopython
@@ -42,7 +62,8 @@ exit /b 0
 
 :nopython
 echo.
-echo   Python non e' installato su questo computer.
+echo   Non sono riuscito a scaricare Python (controlla la connessione a internet e riprova).
+echo   Se continua a non funzionare, installalo a mano:
 echo   Installa Python 3.12 (non una versione piu' nuova) da https://www.python.org/downloads/release/python-31210/
 echo   In fondo alla pagina scegli "Windows installer (64-bit)".
 echo   Durante l'installazione spunta "Add python.exe to PATH".

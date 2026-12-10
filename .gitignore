@@ -15,6 +15,9 @@ corsi/*
 
 # modelli e ambienti Python (si scaricano/installano da soli)
 modelli/
+python/
+python_scaricato/
+python_scaricato.zip
 .venv/
 .tts/
 
