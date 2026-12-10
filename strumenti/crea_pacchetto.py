@@ -112,10 +112,9 @@ def main():
     leggimi = ("TOCCO – come si installa\n\n"
                "1. Estrai questa cartella dove vuoi (per esempio in Documenti).\n"
                "2. Fai doppio clic su AVVIA.bat.\n"
-               "   La prima volta installa i componenti (serve internet e Python 3.12).\n"
-               "   Se Python manca: scarica Python 3.12.10 da https://www.python.org/downloads/release/python-31210/\n"
-               "   (in fondo alla pagina: \"Windows installer (64-bit)\"). NON una versione più nuova (3.13, 3.14, 3.15…).\n"
-               "   Durante l'installazione spunta \"Add python.exe to PATH\".\n"
+               "   La prima volta prepara tutto da solo (serve internet, ci vogliono alcuni minuti):\n"
+               "   scarica anche Python, solo per Tocco, dentro questa cartella. Non devi installare niente.\n"
+               "   Non chiudere la finestra nera finché non si apre il browser.\n"
                "3. Si apre il browser con l'app: segui l'inizializzazione.\n\n"
                "Per aggiornare l'app più avanti: Impostazioni → 🔄 Aggiornamenti.\n")
     if a.cartella:
