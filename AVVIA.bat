@@ -5,7 +5,9 @@ cd /d "%~dp0"
 
 rem ---- trova Python ------------------------------------------------------
 set "PY="
-where py >nul 2>nul && set "PY=py -3"
+rem Python 3.12: e' la versione con cui l'app e' provata (le piu' nuove possono non avere ancora tutte le librerie)
+where py >nul 2>nul && py -3.12 -c "1" >nul 2>nul && set "PY=py -3.12"
+if not defined PY where py >nul 2>nul && set "PY=py -3"
 if not defined PY where python >nul 2>nul && set "PY=python"
 if not defined PY goto :nopython
 
@@ -41,11 +43,12 @@ exit /b 0
 :nopython
 echo.
 echo   Python non e' installato su questo computer.
-echo   Installa Python 3.12 da https://www.python.org/downloads/
+echo   Installa Python 3.12 (non una versione piu' nuova) da https://www.python.org/downloads/release/python-31210/
+echo   In fondo alla pagina scegli "Windows installer (64-bit)".
 echo   Durante l'installazione spunta "Add python.exe to PATH".
 echo   Poi fai di nuovo doppio clic su AVVIA.bat
 echo.
-start "" "https://www.python.org/downloads/"
+start "" "https://www.python.org/downloads/release/python-31210/"
 pause
 exit /b 1
 
