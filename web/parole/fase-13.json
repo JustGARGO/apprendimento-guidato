@@ -1,0 +1,1340 @@
+{
+ "fase": 13,
+ "titolo": "Parole da libro 13 – le emozioni",
+ "parole": [
+  {
+   "parola": "angoscia",
+   "tipo": "nome",
+   "definizione": "paura forte e senza un motivo preciso",
+   "definizione2": "grande ansia che stringe il petto",
+   "sinonimi": [
+    "ansia",
+    "inquietudine",
+    "tormento"
+   ],
+   "contrari": [
+    "serenità",
+    "tranquillità"
+   ],
+   "frasi": [
+    "Viveva nell'{angoscia} di perdere il lavoro.",
+    "Un senso di {angoscia} lo svegliava di notte.",
+    "L'attesa dei risultati è un'{angoscia}.",
+    "Un film pieno di {angoscia}.",
+    "L'{angoscia} si è sciolta in un pianto."
+   ],
+   "sbagliate": [
+    "Ha provato una profonda angoscia vincendo la lotteria e ballando di gioia.",
+    "L'angoscia del bambino era la sua gioia più serena.",
+    "Che angoscia questa vacanza: relax totale e nessun pensiero."
+   ]
+  },
+  {
+   "parola": "apprensione",
+   "tipo": "nome",
+   "definizione": "preoccupazione per qualcosa che può succedere",
+   "definizione2": "timore",
+   "sinonimi": [
+    "preoccupazione",
+    "ansia",
+    "inquietudine"
+   ],
+   "contrari": [
+    "tranquillità",
+    "calma"
+   ],
+   "frasi": [
+    "La mamma è in {apprensione} per il viaggio.",
+    "Aspettavano con {apprensione} il medico.",
+    "Un'{apprensione} esagerata.",
+    "Non stare in {apprensione}: andrà bene.",
+    "Seguono la gara con {apprensione}."
+   ],
+   "sbagliate": [
+    "Era in apprensione perché tutto andava benissimo e non c'era nessun rischio.",
+    "L'apprensione è la gioia di chi non ha pensieri.",
+    "Ha dormito in apprensione, sereno come un bambino."
+   ]
+  },
+  {
+   "parola": "astio",
+   "tipo": "nome",
+   "definizione": "odio nascosto, antipatia profonda",
+   "definizione2": "rancore",
+   "sinonimi": [
+    "rancore",
+    "odio",
+    "risentimento"
+   ],
+   "contrari": [
+    "simpatia",
+    "affetto"
+   ],
+   "frasi": [
+    "Tra i due c'è dell'{astio}.",
+    "Parla dell'ex collega con {astio}.",
+    "Un {astio} che dura da anni.",
+    "Senza {astio}, gli ha stretto la mano.",
+    "Prova {astio} verso chi l'ha tradito."
+   ],
+   "sbagliate": [
+    "Prova un grande astio per la sua migliore amica, che adora e stima.",
+    "Ha salutato tutti con astio e un abbraccio affettuoso.",
+    "L'astio è il sentimento di chi vuole bene a tutti."
+   ]
+  },
+  {
+   "parola": "avversione",
+   "tipo": "nome",
+   "definizione": "forte antipatia, rifiuto",
+   "definizione2": "ripugnanza",
+   "sinonimi": [
+    "antipatia",
+    "ripugnanza",
+    "ostilità"
+   ],
+   "contrari": [
+    "attrazione",
+    "simpatia"
+   ],
+   "frasi": [
+    "Ha un'{avversione} per i ragni.",
+    "Prova {avversione} verso le ingiustizie.",
+    "Un'{avversione} al rischio.",
+    "L'{avversione} per i broccoli.",
+    "Il condizionamento può creare un'{avversione}."
+   ],
+   "sbagliate": [
+    "Ha una forte avversione per la cioccolata: ne mangia una tavoletta al giorno con piacere.",
+    "L'avversione per il mare lo porta in spiaggia ogni giorno felice.",
+    "Un'avversione affettuosa e piena d'amore."
+   ]
+  },
+  {
+   "parola": "beatitudine",
+   "tipo": "nome",
+   "definizione": "felicità calma e completa",
+   "definizione2": "pace profonda",
+   "sinonimi": [
+    "felicità",
+    "serenità",
+    "estasi"
+   ],
+   "contrari": [
+    "infelicità",
+    "tormento"
+   ],
+   "frasi": [
+    "Il gatto dorme al sole in totale {beatitudine}.",
+    "Un momento di {beatitudine}.",
+    "Sorrideva con {beatitudine}.",
+    "La {beatitudine} delle vacanze.",
+    "Uno stato di {beatitudine}."
+   ],
+   "sbagliate": [
+    "Con grande beatitudine piangeva disperato per il dolore.",
+    "La beatitudine di chi è in coda al pronto soccorso da otto ore.",
+    "Viveva nella beatitudine del terrore."
+   ]
+  },
+  {
+   "parola": "rancore",
+   "tipo": "nome",
+   "definizione": "rabbia che resta a lungo per un torto subito",
+   "definizione2": "astio",
+   "sinonimi": [
+    "astio",
+    "risentimento",
+    "odio"
+   ],
+   "contrari": [
+    "perdono",
+    "affetto"
+   ],
+   "frasi": [
+    "Non provo {rancore} per lui.",
+    "Porta {rancore} da anni.",
+    "Un {rancore} profondo.",
+    "Lasciar andare il {rancore}.",
+    "Il {rancore} fa male a chi lo prova."
+   ],
+   "sbagliate": [
+    "Prova rancore verso chi l'ha aiutato tanto, con gratitudine e affetto.",
+    "Il rancore è la gioia di perdonare.",
+    "Ha perdonato tutto: ora prova un rancore enorme."
+   ]
+  },
+  {
+   "parola": "rimorso",
+   "tipo": "nome",
+   "definizione": "dolore per aver fatto qualcosa di male",
+   "definizione2": "senso di colpa",
+   "sinonimi": [
+    "senso di colpa",
+    "pentimento",
+    "rammarico"
+   ],
+   "contrari": [
+    "soddisfazione"
+   ],
+   "frasi": [
+    "Ha il {rimorso} di averlo trattato male.",
+    "Il {rimorso} non lo fa dormire.",
+    "Senza alcun {rimorso}.",
+    "Un {rimorso} che dura una vita.",
+    "Il {rimorso} lo ha spinto a chiedere scusa."
+   ],
+   "sbagliate": [
+    "Ha il rimorso di aver aiutato un amico in difficoltà e ne è fiero.",
+    "Il rimorso per una buona azione.",
+    "Senza rimorso si è pentito amaramente."
+   ]
+  },
+  {
+   "parola": "rammarico",
+   "tipo": "nome",
+   "definizione": "dispiacere per qualcosa che è andato male",
+   "definizione2": "rimpianto",
+   "sinonimi": [
+    "dispiacere",
+    "rimpianto",
+    "rincrescimento"
+   ],
+   "contrari": [
+    "soddisfazione",
+    "piacere"
+   ],
+   "frasi": [
+    "Con {rammarico}, devo rifiutare.",
+    "L'unico {rammarico} è non averlo conosciuto prima.",
+    "Esprimiamo il nostro {rammarico}.",
+    "Un {rammarico} profondo.",
+    "Con mio grande {rammarico}, l'evento è annullato."
+   ],
+   "sbagliate": [
+    "Con grande rammarico ha festeggiato la vittoria più bella della sua vita.",
+    "Il rammarico di aver fatto la scelta perfetta.",
+    "Ha accettato con rammarico il premio che sognava, felicissimo."
+   ]
+  },
+  {
+   "parola": "risentimento",
+   "tipo": "nome",
+   "definizione": "rabbia per un'offesa ricevuta",
+   "definizione2": "rancore",
+   "sinonimi": [
+    "rancore",
+    "astio",
+    "rabbia"
+   ],
+   "contrari": [
+    "perdono",
+    "gratitudine"
+   ],
+   "frasi": [
+    "Prova {risentimento} verso il capo.",
+    "Un {risentimento} nascosto.",
+    "Parla con {risentimento}.",
+    "Il {risentimento} cresce.",
+    "Superare il {risentimento}."
+   ],
+   "sbagliate": [
+    "Prova risentimento per il regalo che desiderava da anni.",
+    "Il risentimento è la gratitudine verso chi ti aiuta.",
+    "Ha ringraziato con risentimento e grande gioia."
+   ]
+  },
+  {
+   "parola": "sconforto",
+   "tipo": "nome",
+   "definizione": "tristezza e perdita di speranza",
+   "definizione2": "scoraggiamento",
+   "sinonimi": [
+    "scoraggiamento",
+    "abbattimento",
+    "tristezza"
+   ],
+   "contrari": [
+    "conforto",
+    "speranza"
+   ],
+   "frasi": [
+    "Un momento di {sconforto}.",
+    "Dopo la bocciatura, lo {sconforto}.",
+    "Non lasciarti prendere dallo {sconforto}.",
+    "Lo {sconforto} di chi ha perso tutto.",
+    "Piangeva per lo {sconforto}."
+   ],
+   "sbagliate": [
+    "Pieno di sconforto, festeggiava ridendo e ballando.",
+    "Lo sconforto di chi ha appena vinto la gara.",
+    "Che sconforto questa splendida notizia."
+   ]
+  },
+  {
+   "parola": "smarrimento",
+   "tipo": "nome",
+   "definizione": "confusione, sentirsi perso",
+   "definizione2": "anche: perdita di un oggetto",
+   "sinonimi": [
+    "confusione",
+    "disorientamento",
+    "perdita"
+   ],
+   "contrari": [
+    "sicurezza",
+    "orientamento"
+   ],
+   "frasi": [
+    "Un senso di {smarrimento}.",
+    "Lo {smarrimento} del primo giorno di università.",
+    "La denuncia di {smarrimento} dei documenti.",
+    "Uno sguardo di {smarrimento}.",
+    "Lo {smarrimento} dopo un lutto."
+   ],
+   "sbagliate": [
+    "Con smarrimento ha trovato subito la strada giusta, sicuro di sé.",
+    "Lo smarrimento di chi sa esattamente cosa fare.",
+    "Ha denunciato lo smarrimento del portafoglio che teneva in mano."
+   ]
+  },
+  {
+   "parola": "sgomento",
+   "tipo": "nome",
+   "definizione": "paura e sorpresa che lasciano senza parole",
+   "definizione2": "turbamento",
+   "sinonimi": [
+    "sbigottimento",
+    "spavento",
+    "sconcerto"
+   ],
+   "contrari": [
+    "calma",
+    "indifferenza"
+   ],
+   "frasi": [
+    "Lo {sgomento} per la notizia dell'incidente.",
+    "Guardavano con {sgomento} le macerie.",
+    "Un attimo di {sgomento}.",
+    "Lo {sgomento} di tutta la città.",
+    "Ha suscitato {sgomento}."
+   ],
+   "sbagliate": [
+    "Con sgomento ha ricevuto un mazzo di fiori per il compleanno e ha sorriso.",
+    "Lo sgomento per una giornata tranquilla e uguale alle altre.",
+    "Che sgomento: tutto normale."
+   ]
+  },
+  {
+   "parola": "struggimento",
+   "tipo": "nome",
+   "definizione": "dolore dolce per un desiderio o un ricordo",
+   "definizione2": "nostalgia intensa",
+   "sinonimi": [
+    "nostalgia",
+    "malinconia",
+    "tormento"
+   ],
+   "contrari": [
+    "appagamento"
+   ],
+   "frasi": [
+    "Lo {struggimento} per la casa lontana.",
+    "Una canzone piena di {struggimento}.",
+    "Ricorda con {struggimento} l'infanzia.",
+    "Lo {struggimento} di un amore perduto.",
+    "Un senso di {struggimento}."
+   ],
+   "sbagliate": [
+    "Con struggimento pensava alla bolletta della luce da pagare domani.",
+    "Lo struggimento di chi non ricorda e non desidera niente.",
+    "Un amore felice e vicino gli dava tanto struggimento per la sua assenza."
+   ]
+  },
+  {
+   "parola": "euforia",
+   "tipo": "nome",
+   "definizione": "allegria molto forte e esagerata",
+   "definizione2": "eccitazione",
+   "sinonimi": [
+    "esaltazione",
+    "gioia",
+    "eccitazione"
+   ],
+   "contrari": [
+    "depressione",
+    "abbattimento"
+   ],
+   "frasi": [
+    "L'{euforia} dopo la vittoria.",
+    "Un momento di {euforia}.",
+    "L'{euforia} dei tifosi.",
+    "L'{euforia} del primo giorno di vacanza.",
+    "Un'{euforia} passeggera."
+   ],
+   "sbagliate": [
+    "L'euforia dei tifosi dopo la sconfitta più triste della storia.",
+    "In preda all'euforia, piangeva disperato.",
+    "L'euforia del lunedì mattina sotto la pioggia, stanchi e tristi."
+   ]
+  },
+  {
+   "parola": "frustrazione",
+   "tipo": "nome",
+   "definizione": "delusione e rabbia per non riuscire",
+   "definizione2": "insoddisfazione",
+   "sinonimi": [
+    "delusione",
+    "insoddisfazione",
+    "scoraggiamento"
+   ],
+   "contrari": [
+    "soddisfazione",
+    "appagamento"
+   ],
+   "frasi": [
+    "La {frustrazione} di non trovare lavoro.",
+    "Una grande {frustrazione}.",
+    "Gestire la {frustrazione}.",
+    "La {frustrazione} porta all'aggressività.",
+    "Un senso di {frustrazione}."
+   ],
+   "sbagliate": [
+    "La frustrazione di chi ha raggiunto tutti i suoi obiettivi senza fatica.",
+    "Con frustrazione ha superato l'esame con il massimo.",
+    "La frustrazione è la gioia del successo."
+   ]
+  },
+  {
+   "parola": "gratitudine",
+   "tipo": "nome",
+   "definizione": "sentimento di chi è riconoscente",
+   "definizione2": "riconoscenza",
+   "sinonimi": [
+    "riconoscenza",
+    "ringraziamento"
+   ],
+   "contrari": [
+    "ingratitudine"
+   ],
+   "frasi": [
+    "Provo {gratitudine} per i miei genitori.",
+    "Un segno di {gratitudine}.",
+    "Con {gratitudine}.",
+    "La {gratitudine} fa bene alla salute.",
+    "Esprimere {gratitudine}."
+   ],
+   "sbagliate": [
+    "Per gratitudine ha insultato chi lo ha aiutato.",
+    "Con grande gratitudine gli ha rubato il portafoglio.",
+    "La gratitudine verso chi ti ha fatto del male di proposito, odiandolo."
+   ]
+  },
+  {
+   "parola": "imbarazzo",
+   "tipo": "nome",
+   "definizione": "disagio, vergogna in una situazione",
+   "definizione2": "difficoltà",
+   "sinonimi": [
+    "disagio",
+    "vergogna",
+    "impaccio"
+   ],
+   "contrari": [
+    "disinvoltura"
+   ],
+   "frasi": [
+    "Ha sentito un forte {imbarazzo}.",
+    "Un silenzio pieno di {imbarazzo}.",
+    "L'{imbarazzo} della scelta.",
+    "Arrossire per l'{imbarazzo}.",
+    "Mettere in {imbarazzo}."
+   ],
+   "sbagliate": [
+    "Con grande imbarazzo ha parlato in pubblico, sicurissimo e a suo agio.",
+    "L'imbarazzo di chi si sente completamente a suo agio.",
+    "Per l'imbarazzo si è sentito tranquillo e disinvolto."
+   ]
+  },
+  {
+   "parola": "indignazione",
+   "tipo": "nome",
+   "definizione": "rabbia per un'ingiustizia",
+   "definizione2": "sdegno",
+   "sinonimi": [
+    "sdegno",
+    "rabbia",
+    "disapprovazione"
+   ],
+   "contrari": [
+    "approvazione"
+   ],
+   "frasi": [
+    "L'{indignazione} dei cittadini.",
+    "Ha suscitato {indignazione}.",
+    "Con {indignazione}.",
+    "Un'ondata di {indignazione}.",
+    "L'{indignazione} per la violenza."
+   ],
+   "sbagliate": [
+    "L'indignazione dei cittadini per la nuova piazza bellissima che tutti amano.",
+    "Con indignazione ha applaudito la scelta giusta.",
+    "Un'ondata di indignazione per una buona notizia."
+   ]
+  },
+  {
+   "parola": "inquietudine",
+   "tipo": "nome",
+   "definizione": "agitazione, mancanza di pace",
+   "definizione2": "preoccupazione",
+   "sinonimi": [
+    "agitazione",
+    "ansia",
+    "irrequietezza"
+   ],
+   "contrari": [
+    "serenità",
+    "pace"
+   ],
+   "frasi": [
+    "Un senso di {inquietudine}.",
+    "L'{inquietudine} dei giovani.",
+    "Provava {inquietudine} senza sapere perché.",
+    "Una musica che dà {inquietudine}.",
+    "L'{inquietudine} prima di un esame."
+   ],
+   "sbagliate": [
+    "Un'inquietudine serena e tranquilla.",
+    "L'inquietudine di chi dorme sereno in pace.",
+    "Con inquietudine si rilassava sul divano senza pensieri."
+   ]
+  },
+  {
+   "parola": "malinconia",
+   "tipo": "nome",
+   "definizione": "tristezza dolce e leggera",
+   "definizione2": "nostalgia",
+   "sinonimi": [
+    "tristezza",
+    "nostalgia",
+    "mestizia"
+   ],
+   "contrari": [
+    "allegria"
+   ],
+   "frasi": [
+    "Una giornata di pioggia mette {malinconia}.",
+    "Una canzone piena di {malinconia}.",
+    "Ricorda con {malinconia} l'estate.",
+    "Un velo di {malinconia}.",
+    "La {malinconia} della domenica sera."
+   ],
+   "sbagliate": [
+    "La malinconia della festa più allegra dell'anno, piena di risate.",
+    "Con malinconia saltava di gioia.",
+    "La malinconia del giorno più felice della vita, pieno di risate."
+   ]
+  },
+  {
+   "parola": "ostilità",
+   "tipo": "nome",
+   "definizione": "atteggiamento nemico",
+   "definizione2": "inimicizia",
+   "sinonimi": [
+    "inimicizia",
+    "avversione",
+    "rivalità"
+   ],
+   "contrari": [
+    "amicizia",
+    "cordialità"
+   ],
+   "frasi": [
+    "L'{ostilità} tra i due paesi.",
+    "Il paese ha accolto i turisti con {ostilità}.",
+    "La fine delle {ostilità}.",
+    "Un'{ostilità} nascosta.",
+    "L'{ostilità} verso gli stranieri."
+   ],
+   "sbagliate": [
+    "Ha accolto gli ospiti con ostilità, abbracci e sorrisi.",
+    "L'ostilità tra due migliori amici che si vogliono bene.",
+    "Un gesto di ostilità: un regalo affettuoso."
+   ]
+  },
+  {
+   "parola": "sollievo",
+   "tipo": "nome",
+   "definizione": "sensazione di liberazione da un peso",
+   "definizione2": "conforto",
+   "sinonimi": [
+    "conforto",
+    "consolazione",
+    "distensione"
+   ],
+   "contrari": [
+    "angoscia",
+    "preoccupazione"
+   ],
+   "frasi": [
+    "Che {sollievo}!",
+    "Un sospiro di {sollievo}.",
+    "La notizia è stata un {sollievo}.",
+    "Un {sollievo} dal dolore.",
+    "Il {sollievo} dopo l'esame."
+   ],
+   "sbagliate": [
+    "Un grande sollievo quando ha saputo della brutta notizia.",
+    "Con sollievo ha scoperto di essere bocciato.",
+    "Il sollievo di chi inizia un problema grave."
+   ]
+  },
+  {
+   "parola": "stupore",
+   "tipo": "nome",
+   "definizione": "meraviglia, grande sorpresa",
+   "definizione2": "sbalordimento",
+   "sinonimi": [
+    "meraviglia",
+    "sorpresa",
+    "sbalordimento"
+   ],
+   "contrari": [
+    "indifferenza"
+   ],
+   "frasi": [
+    "Con {stupore} ha visto la neve per la prima volta.",
+    "Lo {stupore} dei bambini.",
+    "Uno sguardo pieno di {stupore}.",
+    "Con mio grande {stupore}, ha detto sì.",
+    "Rimase senza parole per lo {stupore}."
+   ],
+   "sbagliate": [
+    "Con stupore ha visto il sole sorgere come ogni mattina, cosa che sapeva già.",
+    "Lo stupore di chi non si meraviglia di niente.",
+    "Con grande stupore non si è sorpreso per niente."
+   ]
+  },
+  {
+   "parola": "timore",
+   "tipo": "nome",
+   "definizione": "paura",
+   "definizione2": "preoccupazione",
+   "sinonimi": [
+    "paura",
+    "timore",
+    "apprensione"
+   ],
+   "contrari": [
+    "coraggio",
+    "sicurezza"
+   ],
+   "frasi": [
+    "Il {timore} di sbagliare.",
+    "Senza {timore}.",
+    "Un {timore} infondato.",
+    "Il {timore} di un nuovo terremoto.",
+    "Ha espresso i suoi {timori}."
+   ],
+   "sbagliate": [
+    "Con timore ha accolto la notizia più bella della sua vita.",
+    "Il timore di vincere il premio che desiderava.",
+    "Senza timore tremava di paura."
+   ]
+  },
+  {
+   "parola": "tormento",
+   "tipo": "nome",
+   "definizione": "sofferenza continua",
+   "definizione2": "dolore",
+   "sinonimi": [
+    "sofferenza",
+    "tortura",
+    "angoscia"
+   ],
+   "contrari": [
+    "sollievo",
+    "pace"
+   ],
+   "frasi": [
+    "Il {tormento} della gelosia.",
+    "Un mal di denti che è un {tormento}.",
+    "Il {tormento} dell'attesa.",
+    "Vivere nel {tormento}.",
+    "Quella zanzara è un {tormento}."
+   ],
+   "sbagliate": [
+    "Un tormento meraviglioso e piacevole.",
+    "Il tormento di una giornata perfetta in spiaggia.",
+    "Che tormento questo relax."
+   ]
+  },
+  {
+   "parola": "umiliazione",
+   "tipo": "nome",
+   "definizione": "sentirsi offesi nella dignità",
+   "definizione2": "vergogna",
+   "sinonimi": [
+    "mortificazione",
+    "vergogna",
+    "offesa"
+   ],
+   "contrari": [
+    "orgoglio",
+    "onore"
+   ],
+   "frasi": [
+    "Ha subito un'{umiliazione} davanti a tutti.",
+    "L'{umiliazione} della sconfitta.",
+    "Non meritava questa {umiliazione}.",
+    "Un'{umiliazione} difficile da dimenticare.",
+    "Senza {umiliazione}."
+   ],
+   "sbagliate": [
+    "Ha vissuto come un'umiliazione il premio ricevuto con gli applausi di tutti.",
+    "L'umiliazione di una vittoria meritata e festeggiata.",
+    "Un'umiliazione onorevole."
+   ]
+  },
+  {
+   "parola": "disagio",
+   "tipo": "nome",
+   "definizione": "sensazione di non stare bene",
+   "definizione2": "difficoltà, imbarazzo",
+   "sinonimi": [
+    "imbarazzo",
+    "malessere",
+    "difficoltà"
+   ],
+   "contrari": [
+    "agio",
+    "benessere"
+   ],
+   "frasi": [
+    "Mi sento a {disagio} tra sconosciuti.",
+    "Il {disagio} giovanile.",
+    "Un {disagio} economico.",
+    "Provare {disagio}.",
+    "Ci scusiamo per il {disagio}."
+   ],
+   "sbagliate": [
+    "Si sente a disagio a casa sua, tranquillo e rilassato con la sua famiglia.",
+    "Il disagio del benessere totale.",
+    "Ci scusiamo per il disagio: tutto funziona perfettamente."
+   ]
+  },
+  {
+   "parola": "empatia",
+   "tipo": "nome",
+   "definizione": "capacità di capire i sentimenti degli altri",
+   "definizione2": "mettersi nei panni altrui",
+   "sinonimi": [
+    "comprensione",
+    "sensibilità",
+    "partecipazione"
+   ],
+   "contrari": [
+    "indifferenza",
+    "freddezza"
+   ],
+   "frasi": [
+    "L'{empatia} è importante per uno psicologo.",
+    "Mostrare {empatia}.",
+    "La mancanza di {empatia}.",
+    "Un gesto di {empatia}.",
+    "L'{empatia} si sviluppa da bambini."
+   ],
+   "sbagliate": [
+    "Con grande empatia ha ignorato il dolore dell'amico.",
+    "L'empatia di chi non si accorge degli altri.",
+    "Un gesto di empatia: ridere di chi piange."
+   ]
+  },
+  {
+   "parola": "serenità",
+   "tipo": "nome",
+   "definizione": "calma e pace interiore",
+   "definizione2": "tranquillità",
+   "sinonimi": [
+    "calma",
+    "tranquillità",
+    "pace"
+   ],
+   "contrari": [
+    "agitazione",
+    "inquietudine"
+   ],
+   "frasi": [
+    "Affronta la malattia con {serenità}.",
+    "La {serenità} della campagna.",
+    "Ritrovare la {serenità}.",
+    "Una famiglia in {serenità}.",
+    "Ti auguro {serenità}."
+   ],
+   "sbagliate": [
+    "Con serenità urlava agitato e in panico.",
+    "La serenità di una giornata piena di litigi.",
+    "Ritrovare la serenità in mezzo a una rissa."
+   ]
+  },
+  {
+   "parola": "compassione",
+   "tipo": "nome",
+   "definizione": "partecipazione al dolore degli altri",
+   "definizione2": "pietà",
+   "sinonimi": [
+    "pietà",
+    "misericordia",
+    "solidarietà"
+   ],
+   "contrari": [
+    "indifferenza",
+    "crudeltà"
+   ],
+   "frasi": [
+    "Provava {compassione} per il cane abbandonato.",
+    "Uno sguardo di {compassione}.",
+    "Con {compassione}.",
+    "La {compassione} verso i più deboli.",
+    "Mostrare {compassione}."
+   ],
+   "sbagliate": [
+    "Con compassione ha preso in giro il bambino che piangeva.",
+    "La compassione di chi ride del dolore altrui.",
+    "Senza nessuna crudeltà lo ha colpito con compassione per farlo soffrire."
+   ]
+  },
+  {
+   "parola": "rassegnazione",
+   "tipo": "nome",
+   "definizione": "accettare una cosa che non si può cambiare",
+   "definizione2": "sopportazione",
+   "sinonimi": [
+    "accettazione",
+    "sopportazione",
+    "pazienza"
+   ],
+   "contrari": [
+    "ribellione",
+    "protesta"
+   ],
+   "frasi": [
+    "Ha accettato con {rassegnazione}.",
+    "Un sospiro di {rassegnazione}.",
+    "La {rassegnazione} di chi ha perso la speranza.",
+    "Non cedere alla {rassegnazione}.",
+    "Con {rassegnazione}, ha pagato la multa."
+   ],
+   "sbagliate": [
+    "Con rassegnazione ha protestato e lottato fino alla fine.",
+    "La rassegnazione di chi si ribella a tutto.",
+    "Con rassegnazione ha urlato no."
+   ]
+  },
+  {
+   "parola": "apatia",
+   "tipo": "nome",
+   "definizione": "mancanza di interesse e di emozioni",
+   "definizione2": "indifferenza",
+   "sinonimi": [
+    "indifferenza",
+    "inerzia",
+    "svogliatezza"
+   ],
+   "contrari": [
+    "entusiasmo",
+    "passione"
+   ],
+   "frasi": [
+    "L'{apatia} è un sintomo della depressione.",
+    "Un'{apatia} generale.",
+    "Uscire dall'{apatia}.",
+    "L'{apatia} degli studenti.",
+    "Uno stato di {apatia}."
+   ],
+   "sbagliate": [
+    "Con apatia saltava, cantava e si entusiasmava per tutto.",
+    "L'apatia di un tifoso che urla di gioia.",
+    "Pieno di apatia, si appassionava a ogni cosa."
+   ]
+  },
+  {
+   "parola": "irritazione",
+   "tipo": "nome",
+   "definizione": "fastidio, nervosismo",
+   "definizione2": "anche: arrossamento della pelle",
+   "sinonimi": [
+    "fastidio",
+    "nervosismo",
+    "stizza"
+   ],
+   "contrari": [
+    "calma",
+    "piacere"
+   ],
+   "frasi": [
+    "Ha risposto con {irritazione}.",
+    "Un'{irritazione} della pelle.",
+    "L'{irritazione} per il ritardo.",
+    "Non nascondeva la sua {irritazione}.",
+    "Una crema contro l'{irritazione}."
+   ],
+   "sbagliate": [
+    "Con irritazione ha accolto la bella sorpresa, felice.",
+    "L'irritazione di chi è sereno e contento.",
+    "Un'irritazione piacevole e calma."
+   ]
+  },
+  {
+   "parola": "delusione",
+   "tipo": "nome",
+   "definizione": "dispiacere quando le cose vanno peggio del previsto",
+   "definizione2": "amarezza",
+   "sinonimi": [
+    "amarezza",
+    "disillusione",
+    "dispiacere"
+   ],
+   "contrari": [
+    "soddisfazione",
+    "gioia"
+   ],
+   "frasi": [
+    "Che {delusione}!",
+    "La {delusione} per il voto.",
+    "Una {delusione} d'amore.",
+    "Nascondere la {delusione}.",
+    "Il film è stato una {delusione}."
+   ],
+   "sbagliate": [
+    "Che delusione: è andato tutto meglio di quanto sperassi!",
+    "La delusione di aver vinto.",
+    "Una delusione bellissima e piena di gioia."
+   ]
+  },
+  {
+   "parola": "disprezzo",
+   "tipo": "nome",
+   "definizione": "sentimento di chi considera qualcuno senza valore",
+   "definizione2": "sdegno",
+   "sinonimi": [
+    "disdegno",
+    "sdegno",
+    "spregio"
+   ],
+   "contrari": [
+    "stima",
+    "rispetto"
+   ],
+   "frasi": [
+    "Lo guardava con {disprezzo}.",
+    "Il {disprezzo} per le regole.",
+    "Un tono di {disprezzo}.",
+    "Provare {disprezzo}.",
+    "Il {disprezzo} per il pericolo."
+   ],
+   "sbagliate": [
+    "Con disprezzo ammirava il suo idolo.",
+    "Il disprezzo di chi ti stima tanto.",
+    "Un disprezzo pieno di rispetto e affetto."
+   ]
+  },
+  {
+   "parola": "ammirazione",
+   "tipo": "nome",
+   "definizione": "stima per qualcuno o qualcosa di bello",
+   "definizione2": "apprezzamento",
+   "sinonimi": [
+    "stima",
+    "apprezzamento",
+    "rispetto"
+   ],
+   "contrari": [
+    "disprezzo"
+   ],
+   "frasi": [
+    "Lo guarda con {ammirazione}.",
+    "Ha la mia {ammirazione}.",
+    "Un'{ammirazione} sincera.",
+    "Suscitare {ammirazione}.",
+    "L'{ammirazione} per un artista."
+   ],
+   "sbagliate": [
+    "Con ammirazione lo disprezzava e lo insultava.",
+    "L'ammirazione per chi odi.",
+    "Un'ammirazione piena di disprezzo."
+   ]
+  },
+  {
+   "parola": "sconcerto",
+   "tipo": "nome",
+   "definizione": "turbamento per qualcosa di strano",
+   "definizione2": "sorpresa negativa",
+   "sinonimi": [
+    "turbamento",
+    "smarrimento",
+    "perplessità"
+   ],
+   "contrari": [
+    "tranquillità"
+   ],
+   "frasi": [
+    "La notizia ha creato {sconcerto}.",
+    "Con {sconcerto}.",
+    "Lo {sconcerto} dei presenti.",
+    "Uno sguardo di {sconcerto}.",
+    "Le sue parole hanno suscitato {sconcerto}."
+   ],
+   "sbagliate": [
+    "Con sconcerto ha ascoltato la solita notizia di tutti i giorni.",
+    "Lo sconcerto di chi è tranquillo e non è sorpreso.",
+    "Ho comprato i biglietti per lo sconcerto di musica."
+   ]
+  },
+  {
+   "parola": "turbamento",
+   "tipo": "nome",
+   "definizione": "agitazione dell'animo",
+   "definizione2": "sconvolgimento",
+   "sinonimi": [
+    "agitazione",
+    "inquietudine",
+    "sconcerto"
+   ],
+   "contrari": [
+    "calma",
+    "serenità"
+   ],
+   "frasi": [
+    "Un profondo {turbamento}.",
+    "Il {turbamento} dopo l'incidente.",
+    "Nascondere il {turbamento}.",
+    "Un {turbamento} interiore.",
+    "Le immagini possono causare {turbamento}."
+   ],
+   "sbagliate": [
+    "Un turbamento sereno e calmo.",
+    "Il turbamento di chi è tranquillo.",
+    "Ha dormito pieno di turbamento, sereno come un sasso."
+   ]
+  },
+  {
+   "parola": "trepidazione",
+   "tipo": "nome",
+   "definizione": "ansia mista a speranza",
+   "definizione2": "attesa agitata",
+   "sinonimi": [
+    "ansia",
+    "emozione",
+    "apprensione"
+   ],
+   "contrari": [
+    "indifferenza"
+   ],
+   "frasi": [
+    "Aspetto con {trepidazione} i risultati.",
+    "La {trepidazione} prima del matrimonio.",
+    "In {trepidazione} per la nascita.",
+    "Una {trepidazione} gioiosa.",
+    "Con {trepidazione}."
+   ],
+   "sbagliate": [
+    "Aspettava con trepidazione una cosa che non gli interessava per niente.",
+    "La trepidazione dell'indifferenza totale.",
+    "Con trepidazione ignorava tutto."
+   ]
+  },
+  {
+   "parola": "letizia",
+   "tipo": "nome",
+   "definizione": "gioia serena",
+   "definizione2": "allegria",
+   "sinonimi": [
+    "gioia",
+    "allegria",
+    "contentezza"
+   ],
+   "contrari": [
+    "tristezza",
+    "dolore"
+   ],
+   "frasi": [
+    "Un giorno di {letizia}.",
+    "La {letizia} delle feste.",
+    "Con {letizia}.",
+    "Un senso di {letizia}.",
+    "Portare {letizia}."
+   ],
+   "sbagliate": [
+    "La letizia di un funerale.",
+    "Con letizia piangeva per il dolore.",
+    "Un giorno di letizia pieno di disgrazie."
+   ]
+  },
+  {
+   "parola": "mestizia",
+   "tipo": "nome",
+   "definizione": "tristezza silenziosa",
+   "definizione2": "malinconia",
+   "sinonimi": [
+    "tristezza",
+    "malinconia",
+    "afflizione"
+   ],
+   "contrari": [
+    "allegria",
+    "letizia"
+   ],
+   "frasi": [
+    "Un'aria di {mestizia}.",
+    "La {mestizia} dell'autunno.",
+    "Con {mestizia}.",
+    "Un velo di {mestizia}.",
+    "La {mestizia} degli addii."
+   ],
+   "sbagliate": [
+    "La mestizia di una festa di compleanno allegra.",
+    "Con mestizia rideva a crepapelle.",
+    "Ho messo la mestizia nella minestra."
+   ]
+  },
+  {
+   "parola": "afflizione",
+   "tipo": "nome",
+   "definizione": "dolore profondo, tristezza",
+   "definizione2": "sofferenza",
+   "sinonimi": [
+    "dolore",
+    "sofferenza",
+    "tristezza"
+   ],
+   "contrari": [
+    "gioia",
+    "consolazione"
+   ],
+   "frasi": [
+    "L'{afflizione} per la morte del nonno.",
+    "Un periodo di {afflizione}.",
+    "Con {afflizione}.",
+    "Consolare l'{afflizione}.",
+    "Una grande {afflizione}."
+   ],
+   "sbagliate": [
+    "L'afflizione di chi ha appena vinto un premio.",
+    "Con afflizione festeggiava.",
+    "Ho appeso l'afflizione al muro."
+   ]
+  },
+  {
+   "parola": "cordoglio",
+   "tipo": "nome",
+   "definizione": "dolore per la morte di qualcuno",
+   "definizione2": "partecipazione al lutto",
+   "sinonimi": [
+    "condoglianze",
+    "lutto",
+    "dolore"
+   ],
+   "contrari": [
+    "gioia"
+   ],
+   "frasi": [
+    "Le nostre espressioni di {cordoglio}.",
+    "Il {cordoglio} della città.",
+    "Un messaggio di {cordoglio}.",
+    "Un minuto di silenzio in segno di {cordoglio}.",
+    "Il {cordoglio} per le vittime."
+   ],
+   "sbagliate": [
+    "Un messaggio di cordoglio per il compleanno di un amico.",
+    "Il cordoglio per una nascita felice.",
+    "Ho fatto gli auguri di cordoglio per il matrimonio."
+   ]
+  },
+  {
+   "parola": "inibizione",
+   "tipo": "nome",
+   "definizione": "blocco che impedisce di agire",
+   "definizione2": "freno interiore",
+   "sinonimi": [
+    "blocco",
+    "freno",
+    "timidezza"
+   ],
+   "contrari": [
+    "disinibizione",
+    "spontaneità"
+   ],
+   "frasi": [
+    "Superare le {inibizioni}.",
+    "L'alcol riduce le {inibizioni}.",
+    "Un'{inibizione} nel parlare in pubblico.",
+    "Senza {inibizioni}.",
+    "L'{inibizione} della risposta."
+   ],
+   "sbagliate": [
+    "Senza nessuna inibizione restava zitto e immobile per la timidezza.",
+    "L'inibizione di chi parla e balla in libertà.",
+    "Ho bevuto un'inibizione."
+   ]
+  },
+  {
+   "parola": "sdegno",
+   "tipo": "nome",
+   "definizione": "rabbia e disprezzo per qualcosa di ingiusto",
+   "definizione2": "indignazione",
+   "sinonimi": [
+    "indignazione",
+    "disprezzo",
+    "collera"
+   ],
+   "contrari": [
+    "approvazione"
+   ],
+   "frasi": [
+    "Ha rifiutato con {sdegno}.",
+    "Lo {sdegno} dell'opinione pubblica.",
+    "Un gesto di {sdegno}.",
+    "Con {sdegno}.",
+    "Ha suscitato {sdegno}."
+   ],
+   "sbagliate": [
+    "Con sdegno ha accettato il bel regalo, ringraziando di cuore.",
+    "Lo sdegno per un gesto generoso.",
+    "Un gesto di sdegno: un sorriso affettuoso."
+   ]
+  },
+  {
+   "parola": "nostalgia",
+   "tipo": "nome",
+   "definizione": "desiderio di qualcosa di lontano o passato",
+   "definizione2": "rimpianto",
+   "sinonimi": [
+    "rimpianto",
+    "malinconia",
+    "struggimento"
+   ],
+   "contrari": [
+    "indifferenza"
+   ],
+   "frasi": [
+    "Ho {nostalgia} di casa.",
+    "La {nostalgia} dell'infanzia.",
+    "Con {nostalgia}.",
+    "Una canzone che fa venire {nostalgia}.",
+    "La {nostalgia} del mare."
+   ],
+   "sbagliate": [
+    "Ha nostalgia del posto dove si trova in questo momento.",
+    "La nostalgia di domani.",
+    "Con nostalgia ricordava una cosa mai successa e mai conosciuta."
+   ]
+  },
+  {
+   "parola": "invidia",
+   "tipo": "nome",
+   "definizione": "dispiacere per il bene degli altri",
+   "definizione2": "gelosia",
+   "sinonimi": [
+    "gelosia",
+    "livore",
+    "rivalità"
+   ],
+   "contrari": [
+    "generosità"
+   ],
+   "frasi": [
+    "Prova {invidia} per i successi degli altri.",
+    "L'{invidia} è un brutto sentimento.",
+    "Verde d'{invidia}.",
+    "Fare {invidia}.",
+    "Per {invidia}."
+   ],
+   "sbagliate": [
+    "Per invidia era felice del successo dell'amico, senza nessun dispiacere.",
+    "L'invidia di chi gioisce per gli altri.",
+    "Con invidia ha festeggiato sinceramente il collega."
+   ]
+  },
+  {
+   "parola": "entusiasmo",
+   "tipo": "nome",
+   "definizione": "grande gioia e voglia di fare",
+   "definizione2": "passione",
+   "sinonimi": [
+    "passione",
+    "euforia",
+    "slancio"
+   ],
+   "contrari": [
+    "apatia",
+    "indifferenza"
+   ],
+   "frasi": [
+    "Ha accettato con {entusiasmo}.",
+    "L'{entusiasmo} dei bambini.",
+    "Pieno di {entusiasmo}.",
+    "L'{entusiasmo} per il nuovo lavoro.",
+    "Smorzare l'{entusiasmo}."
+   ],
+   "sbagliate": [
+    "Con entusiasmo ha rifiutato tutto e si è annoiato.",
+    "L'entusiasmo di chi non ha voglia di fare niente.",
+    "Pieno di entusiasmo, sbadigliava annoiato."
+   ]
+  },
+  {
+   "parola": "vergogna",
+   "tipo": "nome",
+   "definizione": "disagio per qualcosa di cui ci si pente o si ha paura",
+   "definizione2": "pudore",
+   "sinonimi": [
+    "imbarazzo",
+    "pudore",
+    "umiliazione"
+   ],
+   "contrari": [
+    "orgoglio"
+   ],
+   "frasi": [
+    "Arrossire per la {vergogna}.",
+    "Che {vergogna}!",
+    "Senza {vergogna}.",
+    "La {vergogna} di aver mentito.",
+    "Provare {vergogna}."
+   ],
+   "sbagliate": [
+    "Con vergogna mostrava a tutti, fiero, il suo premio.",
+    "La vergogna di aver fatto la cosa giusta e onesta.",
+    "Per la vergogna si è vantato davanti a tutti."
+   ]
+  },
+  {
+   "parola": "collera",
+   "tipo": "nome",
+   "definizione": "rabbia forte",
+   "definizione2": "ira",
+   "sinonimi": [
+    "ira",
+    "rabbia",
+    "furia"
+   ],
+   "contrari": [
+    "calma",
+    "pazienza"
+   ],
+   "frasi": [
+    "Andare in {collera}.",
+    "Uno scoppio di {collera}.",
+    "La {collera} di un padre.",
+    "Trattenere la {collera}.",
+    "Con {collera}."
+   ],
+   "sbagliate": [
+    "Con collera lo ha abbracciato teneramente.",
+    "Uno scoppio di collera calmissimo.",
+    "Andare in collera per la gioia di un bel regalo."
+   ]
+  }
+ ]
+}

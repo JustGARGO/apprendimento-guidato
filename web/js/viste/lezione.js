@@ -230,7 +230,8 @@ export async function mostra(vista, { cid, lid }, query) {
       const btnAiuto = aiuto ? h('button.btn.btn-chiaro.btn-piccolo.non-leggere', { title: 'La stessa domanda detta in modo più semplice', onclick: (e) => {
         aiuto.classList.toggle('nascosto'); e.currentTarget.textContent = aiuto.classList.contains('nascosto') ? '💡 Che cosa mi chiede?' : '🙈 Nascondi l\'aiuto';
       } }, '💡 Che cosa mi chiede?') : null;
-      return h('div.domanda-item', { id: `q-${q.id}`, 'data-q': q.id },
+      return h(`div.domanda-item${q.vera ? '.domanda-vera' : ''}`, { id: `q-${q.id}`, 'data-q': q.id },
+        q.vera ? h('div.etichetta-vera.non-leggere', { title: 'Questa domanda è uscita davvero a un esame' }, '🎓 Domanda vera d’esame') : null,
         h('div.q-testo', h('span', `${k + 1}. `), h('span', { html: q.html })), btnAiuto, aiuto, w.el,
         selettoreDifficolta(cid, lid, q.id));
     });

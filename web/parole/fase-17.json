@@ -1,0 +1,1245 @@
+{
+ "fase": 17,
+ "titolo": "Parole da libro 17 – legge e società",
+ "parole": [
+  {
+   "parola": "abrogazione",
+   "tipo": "nome",
+   "definizione": "cancellazione di una legge",
+   "definizione2": "annullamento",
+   "sinonimi": [
+    "annullamento",
+    "soppressione",
+    "revoca"
+   ],
+   "contrari": [
+    "approvazione",
+    "introduzione"
+   ],
+   "frasi": [
+    "Il referendum chiede l'{abrogazione} della legge.",
+    "L'{abrogazione} di una norma vecchia.",
+    "Dopo l'{abrogazione}, la regola non vale più.",
+    "Votare per l'{abrogazione}.",
+    "Un'{abrogazione} parziale."
+   ],
+   "sbagliate": [
+    "L'abrogazione della legge l'ha resa obbligatoria per tutti.",
+    "Con l'abrogazione la norma è entrata in vigore.",
+    "Ho fatto l'abrogazione della pizza al forno."
+   ]
+  },
+  {
+   "parola": "ammenda",
+   "tipo": "nome",
+   "definizione": "multa; anche: riconoscere un errore",
+   "definizione2": "pena in soldi",
+   "sinonimi": [
+    "multa",
+    "sanzione",
+    "penale"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha pagato un'{ammenda}.",
+    "Fare {ammenda} dei propri errori.",
+    "Un'{ammenda} di cento euro.",
+    "L'{ammenda} per il ritardo.",
+    "Ha fatto pubblica {ammenda}."
+   ],
+   "sbagliate": [
+    "Ha ricevuto un'ammenda come premio per la sua bravura.",
+    "Fare ammenda vuol dire vantarsi degli errori.",
+    "L'ammenda è un tipo di mandorla."
+   ]
+  },
+  {
+   "parola": "arbitrato",
+   "tipo": "nome",
+   "definizione": "decisione di una lite affidata a un terzo",
+   "definizione2": "mediazione",
+   "sinonimi": [
+    "mediazione",
+    "giudizio",
+    "conciliazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Risolvere la lite con un {arbitrato}.",
+    "Un {arbitrato} internazionale.",
+    "La clausola di {arbitrato}.",
+    "Il lodo dell'{arbitrato}.",
+    "Ricorrere all'{arbitrato}."
+   ],
+   "sbagliate": [
+    "L'arbitrato è quando le parti litigano senza nessuno che decida.",
+    "L'arbitrato è un albero.",
+    "Ho mangiato un arbitrato."
+   ]
+  },
+  {
+   "parola": "attenuante",
+   "tipo": "nome",
+   "definizione": "circostanza che rende meno grave una colpa",
+   "definizione2": "scusante",
+   "sinonimi": [
+    "scusante",
+    "giustificazione"
+   ],
+   "contrari": [
+    "aggravante"
+   ],
+   "frasi": [
+    "Il giudice ha concesso le {attenuanti}.",
+    "La giovane età è un'{attenuante}.",
+    "Senza {attenuanti}.",
+    "Un'{attenuante} generica.",
+    "La stanchezza non è un'{attenuante}."
+   ],
+   "sbagliate": [
+    "L'attenuante ha fatto aumentare la pena.",
+    "Grazie alle attenuanti la colpa è diventata più grave.",
+    "L'attenuante è un tenente."
+   ]
+  },
+  {
+   "parola": "aggravante",
+   "tipo": "nome",
+   "definizione": "circostanza che rende più grave una colpa",
+   "definizione2": "peggioramento",
+   "sinonimi": [
+    "peggioramento",
+    "circostanza aggravante"
+   ],
+   "contrari": [
+    "attenuante"
+   ],
+   "frasi": [
+    "Con l'{aggravante} della crudeltà.",
+    "Un'{aggravante} pesante.",
+    "La premeditazione è un'{aggravante}.",
+    "Senza {aggravanti}.",
+    "Ha mentito: un'{aggravante}."
+   ],
+   "sbagliate": [
+    "L'aggravante ha ridotto la pena.",
+    "Grazie all'aggravante è stato assolto.",
+    "L'aggravante è una gravidanza."
+   ]
+  },
+  {
+   "parola": "cauzione",
+   "tipo": "nome",
+   "definizione": "somma data come garanzia",
+   "definizione2": "deposito",
+   "sinonimi": [
+    "deposito",
+    "garanzia",
+    "caparra"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Libero su {cauzione}.",
+    "La {cauzione} per l'affitto.",
+    "Restituire la {cauzione}.",
+    "Una {cauzione} di mille euro.",
+    "Pagare la {cauzione}."
+   ],
+   "sbagliate": [
+    "La cauzione è una canzone.",
+    "Ho bevuto la cauzione.",
+    "Ho dato la cauzione per buttare via la casa."
+   ]
+  },
+  {
+   "parola": "cittadinanza",
+   "tipo": "nome",
+   "definizione": "appartenenza a uno Stato con diritti e doveri",
+   "definizione2": "insieme dei cittadini",
+   "sinonimi": [
+    "nazionalità",
+    "appartenenza",
+    "popolazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha ottenuto la {cittadinanza} italiana.",
+    "La {cittadinanza} è invitata alla riunione.",
+    "Diritti di {cittadinanza}.",
+    "Una doppia {cittadinanza}.",
+    "Educazione alla {cittadinanza}."
+   ],
+   "sbagliate": [
+    "La cittadinanza è una città piccola.",
+    "Ho comprato la cittadinanza al mercato.",
+    "La cittadinanza miagola."
+   ]
+  },
+  {
+   "parola": "contenzioso",
+   "tipo": "nome",
+   "definizione": "lite legale",
+   "definizione2": "causa in tribunale",
+   "sinonimi": [
+    "lite",
+    "controversia",
+    "vertenza"
+   ],
+   "contrari": [
+    "accordo"
+   ],
+   "frasi": [
+    "Un {contenzioso} con il fisco.",
+    "L'ufficio {contenzioso}.",
+    "Il {contenzioso} è durato anni.",
+    "Risolvere un {contenzioso}.",
+    "Un {contenzioso} tra aziende."
+   ],
+   "sbagliate": [
+    "Un contenzioso è un accordo sereno senza liti.",
+    "Il contenzioso è un contenitore.",
+    "Ho bevuto un contenzioso."
+   ]
+  },
+  {
+   "parola": "decreto",
+   "tipo": "nome",
+   "definizione": "atto ufficiale del governo",
+   "definizione2": "ordine dell'autorità",
+   "sinonimi": [
+    "legge",
+    "provvedimento",
+    "ordinanza"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il governo ha approvato un {decreto}.",
+    "Un {decreto} legge.",
+    "Il {decreto} entra in vigore domani.",
+    "Un {decreto} del sindaco.",
+    "Il {decreto} sicurezza."
+   ],
+   "sbagliate": [
+    "Un decreto è un consiglio di un amico.",
+    "Il decreto è un dolce.",
+    "Ho mangiato un decreto."
+   ]
+  },
+  {
+   "parola": "delibera",
+   "tipo": "nome",
+   "definizione": "decisione presa da un organo collettivo",
+   "definizione2": "deliberazione",
+   "sinonimi": [
+    "decisione",
+    "deliberazione",
+    "provvedimento"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una {delibera} del consiglio comunale.",
+    "La {delibera} è stata approvata.",
+    "Votare una {delibera}.",
+    "Una {delibera} di giunta.",
+    "Annullare la {delibera}."
+   ],
+   "sbagliate": [
+    "La delibera è una libreria.",
+    "Ho mangiato una delibera.",
+    "La delibera abbaia."
+   ]
+  },
+  {
+   "parola": "emendamento",
+   "tipo": "nome",
+   "definizione": "modifica proposta a una legge",
+   "definizione2": "correzione",
+   "sinonimi": [
+    "modifica",
+    "correzione",
+    "rettifica"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Hanno presentato un {emendamento}.",
+    "L'{emendamento} è stato respinto.",
+    "Il primo {emendamento}.",
+    "Un {emendamento} al bilancio.",
+    "Votare gli {emendamenti}."
+   ],
+   "sbagliate": [
+    "Un emendamento è una legge che non cambia niente.",
+    "L'emendamento è una mandorla.",
+    "Ho bevuto un emendamento."
+   ]
+  },
+  {
+   "parola": "equità",
+   "tipo": "nome",
+   "definizione": "giustizia, trattare tutti in modo giusto",
+   "definizione2": "imparzialità",
+   "sinonimi": [
+    "giustizia",
+    "imparzialità",
+    "correttezza"
+   ],
+   "contrari": [
+    "iniquità",
+    "ingiustizia"
+   ],
+   "frasi": [
+    "L'{equità} fiscale.",
+    "Con {equità}.",
+    "Un principio di {equità}.",
+    "L'{equità} sociale.",
+    "Dividere con {equità}."
+   ],
+   "sbagliate": [
+    "Con equità ha dato tutto a uno e niente agli altri.",
+    "L'equità è un cavallo.",
+    "Ho mangiato l'equità."
+   ]
+  },
+  {
+   "parola": "evasione",
+   "tipo": "nome",
+   "definizione": "fuga; anche: non pagare le tasse",
+   "definizione2": "scappare",
+   "sinonimi": [
+    "fuga",
+    "scappatoia",
+    "frode fiscale"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'{evasione} fiscale.",
+    "L'{evasione} dal carcere.",
+    "Un momento di {evasione}.",
+    "Combattere l'{evasione}.",
+    "L'{evasione} di una pratica."
+   ],
+   "sbagliate": [
+    "L'evasione fiscale è pagare tutte le tasse in anticipo.",
+    "L'evasione dal carcere è entrarci.",
+    "L'evasione è un vaso."
+   ]
+  },
+  {
+   "parola": "giurisdizione",
+   "tipo": "nome",
+   "definizione": "potere di giudicare in un territorio",
+   "definizione2": "competenza",
+   "sinonimi": [
+    "competenza",
+    "autorità",
+    "potere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Sotto la {giurisdizione} italiana.",
+    "Non è di nostra {giurisdizione}.",
+    "La {giurisdizione} del tribunale.",
+    "Un conflitto di {giurisdizione}.",
+    "Fuori {giurisdizione}."
+   ],
+   "sbagliate": [
+    "La giurisdizione è una giuria di cuochi.",
+    "Ho mangiato la giurisdizione.",
+    "La giurisdizione vola."
+   ]
+  },
+  {
+   "parola": "giurisprudenza",
+   "tipo": "nome",
+   "definizione": "scienza del diritto; insieme delle sentenze",
+   "definizione2": "legge",
+   "sinonimi": [
+    "diritto",
+    "legge",
+    "sentenze"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Studia {giurisprudenza}.",
+    "La {giurisprudenza} della Cassazione.",
+    "Laurea in {giurisprudenza}.",
+    "Secondo la {giurisprudenza}.",
+    "La {giurisprudenza} è cambiata."
+   ],
+   "sbagliate": [
+    "La giurisprudenza è la prudenza dei giurati.",
+    "Ho bevuto la giurisprudenza.",
+    "La giurisprudenza miagola."
+   ]
+  },
+  {
+   "parola": "illecito",
+   "tipo": "nome",
+   "definizione": "azione contro la legge",
+   "definizione2": "violazione",
+   "sinonimi": [
+    "violazione",
+    "reato",
+    "infrazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un {illecito} amministrativo.",
+    "Commettere un {illecito}.",
+    "Un {illecito} sportivo.",
+    "Segnalare un {illecito}.",
+    "L'{illecito} è stato scoperto."
+   ],
+   "sbagliate": [
+    "Un illecito è un'azione permessa dalla legge.",
+    "L'illecito è un lecca-lecca.",
+    "Ho mangiato un illecito."
+   ]
+  },
+  {
+   "parola": "immunità",
+   "tipo": "nome",
+   "definizione": "protezione da malattie o da processi",
+   "definizione2": "esenzione",
+   "sinonimi": [
+    "protezione",
+    "esenzione",
+    "resistenza"
+   ],
+   "contrari": [
+    "vulnerabilità"
+   ],
+   "frasi": [
+    "L'{immunità} parlamentare.",
+    "L'{immunità} di gregge.",
+    "Un vaccino dà {immunità}.",
+    "L'{immunità} diplomatica.",
+    "Perdere l'{immunità}."
+   ],
+   "sbagliate": [
+    "Grazie all'immunità si ammala di tutto.",
+    "L'immunità è un'immondizia.",
+    "Ho bevuto l'immunità."
+   ]
+  },
+  {
+   "parola": "impunità",
+   "tipo": "nome",
+   "definizione": "mancanza di punizione",
+   "definizione2": "restare impuniti",
+   "sinonimi": [
+    "impunibilità",
+    "assenza di pena"
+   ],
+   "contrari": [
+    "punizione"
+   ],
+   "frasi": [
+    "Un senso di {impunità}.",
+    "L'{impunità} dei potenti.",
+    "Agire nell'{impunità}.",
+    "Combattere l'{impunità}.",
+    "Una cultura di {impunità}."
+   ],
+   "sbagliate": [
+    "L'impunità è la punizione severa di un colpevole.",
+    "L'impunità è un'unità.",
+    "Ho mangiato l'impunità."
+   ]
+  },
+  {
+   "parola": "indulto",
+   "tipo": "nome",
+   "definizione": "cancellazione di una parte della pena",
+   "definizione2": "perdono",
+   "sinonimi": [
+    "condono",
+    "amnistia",
+    "grazia"
+   ],
+   "contrari": [
+    "condanna"
+   ],
+   "frasi": [
+    "Liberato grazie all'{indulto}.",
+    "Il parlamento ha approvato l'{indulto}.",
+    "Un {indulto} di tre anni.",
+    "L'{indulto} svuota le carceri.",
+    "Escluso dall'{indulto}."
+   ],
+   "sbagliate": [
+    "Con l'indulto la pena è raddoppiata.",
+    "L'indulto è un adulto.",
+    "Ho bevuto l'indulto."
+   ]
+  },
+  {
+   "parola": "ingiunzione",
+   "tipo": "nome",
+   "definizione": "ordine formale di fare qualcosa",
+   "definizione2": "intimazione",
+   "sinonimi": [
+    "ordine",
+    "intimazione",
+    "imposizione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un'{ingiunzione} di pagamento.",
+    "Il giudice ha emesso un'{ingiunzione}.",
+    "Ricevere un'{ingiunzione}.",
+    "Ignorare l'{ingiunzione}.",
+    "Un'{ingiunzione} di sfratto."
+   ],
+   "sbagliate": [
+    "Un'ingiunzione è un consiglio gentile e facoltativo.",
+    "L'ingiunzione è un'iniezione.",
+    "Ho mangiato un'ingiunzione."
+   ]
+  },
+  {
+   "parola": "legislatura",
+   "tipo": "nome",
+   "definizione": "periodo di durata di un parlamento",
+   "definizione2": "mandato parlamentare",
+   "sinonimi": [
+    "mandato",
+    "periodo legislativo"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {legislatura} dura cinque anni.",
+    "Alla fine della {legislatura}.",
+    "In questa {legislatura}.",
+    "La nuova {legislatura}.",
+    "Una {legislatura} breve."
+   ],
+   "sbagliate": [
+    "La legislatura è una lettura di leggi in biblioteca.",
+    "Ho mangiato una legislatura.",
+    "La legislatura vola."
+   ]
+  },
+  {
+   "parola": "legittimità",
+   "tipo": "nome",
+   "definizione": "conformità alla legge",
+   "definizione2": "giustezza",
+   "sinonimi": [
+    "legalità",
+    "validità",
+    "liceità"
+   ],
+   "contrari": [
+    "illegittimità"
+   ],
+   "frasi": [
+    "La {legittimità} del governo.",
+    "Dubbi sulla {legittimità}.",
+    "Verificare la {legittimità}.",
+    "Un problema di {legittimità}.",
+    "La {legittimità} della richiesta."
+   ],
+   "sbagliate": [
+    "La legittimità è un legume.",
+    "Ho bevuto la legittimità.",
+    "La legittimità abbaia."
+   ]
+  },
+  {
+   "parola": "mandato",
+   "tipo": "nome",
+   "definizione": "incarico; anche: ordine del giudice",
+   "definizione2": "durata di una carica",
+   "sinonimi": [
+    "incarico",
+    "delega",
+    "ordine"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {mandato} del sindaco dura cinque anni.",
+    "Un {mandato} di arresto.",
+    "Ha ricevuto il {mandato}.",
+    "Un {mandato} di perquisizione.",
+    "Alla fine del {mandato}."
+   ],
+   "sbagliate": [
+    "Il mandato è un piccolo mandarino.",
+    "Ho mangiato un mandato.",
+    "Il mandato miagola."
+   ]
+  },
+  {
+   "parola": "normativa",
+   "tipo": "nome",
+   "definizione": "insieme di norme su un tema",
+   "definizione2": "regolamento",
+   "sinonimi": [
+    "regolamento",
+    "legislazione",
+    "disciplina"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {normativa} sulla privacy.",
+    "Rispettare la {normativa}.",
+    "Una nuova {normativa} europea.",
+    "La {normativa} vigente.",
+    "Secondo la {normativa}."
+   ],
+   "sbagliate": [
+    "La normativa è una cosa normale.",
+    "Ho bevuto la normativa.",
+    "La normativa vola."
+   ]
+  },
+  {
+   "parola": "ordinanza",
+   "tipo": "nome",
+   "definizione": "ordine di un'autorità",
+   "definizione2": "provvedimento",
+   "sinonimi": [
+    "provvedimento",
+    "decreto",
+    "disposizione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un'{ordinanza} del sindaco.",
+    "L'{ordinanza} vieta l'alcol in piazza.",
+    "Un'{ordinanza} del giudice.",
+    "Rispettare l'{ordinanza}.",
+    "Un'{ordinanza} anti-smog."
+   ],
+   "sbagliate": [
+    "Un'ordinanza è un desiderio personale.",
+    "L'ordinanza è un ordine al ristorante.",
+    "Ho mangiato un'ordinanza."
+   ]
+  },
+  {
+   "parola": "parità",
+   "tipo": "nome",
+   "definizione": "uguaglianza",
+   "definizione2": "stesso livello",
+   "sinonimi": [
+    "uguaglianza",
+    "equivalenza",
+    "pareggio"
+   ],
+   "contrari": [
+    "disparità"
+   ],
+   "frasi": [
+    "La {parità} di genere.",
+    "A {parità} di condizioni.",
+    "{Parità} di diritti.",
+    "La partita è finita in {parità}.",
+    "La {parità} salariale."
+   ],
+   "sbagliate": [
+    "La parità di diritti vuol dire che alcuni ne hanno di più.",
+    "La parità è un parente.",
+    "Ho bevuto la parità."
+   ]
+  },
+  {
+   "parola": "perizia",
+   "tipo": "nome",
+   "definizione": "esame di un esperto; anche: abilità",
+   "definizione2": "competenza",
+   "sinonimi": [
+    "abilità",
+    "competenza",
+    "esame tecnico"
+   ],
+   "contrari": [
+    "imperizia"
+   ],
+   "frasi": [
+    "Una {perizia} medica.",
+    "Guidava con {perizia}.",
+    "La {perizia} del tribunale.",
+    "Una {perizia} sui danni.",
+    "Con grande {perizia}."
+   ],
+   "sbagliate": [
+    "Guidava con perizia: sbagliava ogni curva.",
+    "La perizia è una pera.",
+    "Ho mangiato una perizia."
+   ]
+  },
+  {
+   "parola": "petizione",
+   "tipo": "nome",
+   "definizione": "richiesta firmata da molte persone",
+   "definizione2": "domanda formale",
+   "sinonimi": [
+    "richiesta",
+    "istanza",
+    "raccolta firme"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Firma la {petizione}.",
+    "Una {petizione} online.",
+    "La {petizione} ha raccolto mille firme.",
+    "Presentare una {petizione}.",
+    "Una {petizione} al sindaco."
+   ],
+   "sbagliate": [
+    "La petizione è una pettinatura.",
+    "Ho mangiato una petizione.",
+    "La petizione abbaia."
+   ]
+  },
+  {
+   "parola": "prescrizione",
+   "tipo": "nome",
+   "definizione": "ricetta del medico; anche: fine della possibilità di punire",
+   "definizione2": "indicazione",
+   "sinonimi": [
+    "ricetta",
+    "indicazione",
+    "estinzione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il reato è caduto in {prescrizione}.",
+    "Una {prescrizione} medica.",
+    "Seguire le {prescrizioni}.",
+    "I tempi di {prescrizione}.",
+    "Farmaci con {prescrizione}."
+   ],
+   "sbagliate": [
+    "La prescrizione è una descrizione di un paesaggio.",
+    "Ho bevuto la prescrizione.",
+    "La prescrizione miagola."
+   ]
+  },
+  {
+   "parola": "privilegio",
+   "tipo": "nome",
+   "definizione": "vantaggio riservato a pochi",
+   "definizione2": "favore",
+   "sinonimi": [
+    "vantaggio",
+    "favore",
+    "beneficio"
+   ],
+   "contrari": [
+    "svantaggio"
+   ],
+   "frasi": [
+    "È un {privilegio} lavorare con te.",
+    "I {privilegi} dei nobili.",
+    "Abolire i {privilegi}.",
+    "Un {privilegio} raro.",
+    "Il {privilegio} di scegliere."
+   ],
+   "sbagliate": [
+    "Un privilegio è uno svantaggio che hanno tutti.",
+    "Il privilegio è un tipo di legno.",
+    "Ho mangiato un privilegio."
+   ]
+  },
+  {
+   "parola": "querela",
+   "tipo": "nome",
+   "definizione": "denuncia per far punire un reato",
+   "definizione2": "accusa",
+   "sinonimi": [
+    "denuncia",
+    "accusa",
+    "azione legale"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha sporto {querela} per diffamazione.",
+    "Ritirare la {querela}.",
+    "Una {querela} contro ignoti.",
+    "La {querela} va presentata entro tre mesi.",
+    "Minacciare {querela}."
+   ],
+   "sbagliate": [
+    "La querela è una caramella.",
+    "Ho bevuto una querela.",
+    "La querela vola."
+   ]
+  },
+  {
+   "parola": "recidiva",
+   "tipo": "nome",
+   "definizione": "commettere di nuovo un reato o ammalarsi di nuovo",
+   "definizione2": "ricaduta",
+   "sinonimi": [
+    "ricaduta",
+    "ripetizione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {recidiva} è alta tra i giovani.",
+    "Una {recidiva} della malattia.",
+    "Il rischio di {recidiva}.",
+    "Con l'aggravante della {recidiva}.",
+    "Prevenire la {recidiva}."
+   ],
+   "sbagliate": [
+    "La recidiva è non commettere più nessun reato.",
+    "La recidiva è una recita.",
+    "Ho mangiato una recidiva."
+   ]
+  },
+  {
+   "parola": "sentenza",
+   "tipo": "nome",
+   "definizione": "decisione del giudice",
+   "definizione2": "giudizio",
+   "sinonimi": [
+    "verdetto",
+    "giudizio",
+    "decisione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {sentenza} è attesa per domani.",
+    "Una {sentenza} di condanna.",
+    "Impugnare la {sentenza}.",
+    "La {sentenza} della Corte.",
+    "Sputare {sentenze}."
+   ],
+   "sbagliate": [
+    "La sentenza è un sentiero.",
+    "Ho bevuto una sentenza.",
+    "La sentenza abbaia."
+   ]
+  },
+  {
+   "parola": "sfratto",
+   "tipo": "nome",
+   "definizione": "ordine di lasciare una casa",
+   "definizione2": "allontanamento",
+   "sinonimi": [
+    "sgombero",
+    "allontanamento"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Hanno ricevuto lo {sfratto}.",
+    "Uno {sfratto} per morosità.",
+    "Lo {sfratto} è stato rinviato.",
+    "Bloccare gli {sfratti}.",
+    "Un'ordinanza di {sfratto}."
+   ],
+   "sbagliate": [
+    "Con lo sfratto il proprietario lo ha invitato a restare per sempre.",
+    "Lo sfratto è un frutto.",
+    "Ho mangiato uno sfratto."
+   ]
+  },
+  {
+   "parola": "tutela",
+   "tipo": "nome",
+   "definizione": "protezione, difesa",
+   "definizione2": "custodia",
+   "sinonimi": [
+    "protezione",
+    "difesa",
+    "salvaguardia"
+   ],
+   "contrari": [
+    "abbandono"
+   ],
+   "frasi": [
+    "La {tutela} dell'ambiente.",
+    "La {tutela} dei minori.",
+    "A {tutela} dei consumatori.",
+    "La {tutela} della privacy.",
+    "La {tutela} della salute."
+   ],
+   "sbagliate": [
+    "La tutela dell'ambiente vuol dire inquinarlo.",
+    "La tutela è una tuta.",
+    "Ho bevuto la tutela."
+   ]
+  },
+  {
+   "parola": "udienza",
+   "tipo": "nome",
+   "definizione": "seduta in tribunale",
+   "definizione2": "incontro ufficiale",
+   "sinonimi": [
+    "seduta",
+    "sessione",
+    "incontro"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'{udienza} è fissata per lunedì.",
+    "Un'{udienza} dal Papa.",
+    "Rinviare l'{udienza}.",
+    "L'{udienza} preliminare.",
+    "Un'{udienza} pubblica."
+   ],
+   "sbagliate": [
+    "L'udienza è l'udito del cane.",
+    "Ho mangiato un'udienza.",
+    "L'udienza vola."
+   ]
+  },
+  {
+   "parola": "verbale",
+   "tipo": "nome",
+   "definizione": "documento scritto che riporta i fatti",
+   "definizione2": "resoconto ufficiale",
+   "sinonimi": [
+    "resoconto",
+    "rapporto",
+    "documento"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {verbale} della riunione.",
+    "Un {verbale} della polizia.",
+    "Mettere a {verbale}.",
+    "Firmare il {verbale}.",
+    "Il {verbale} di esame."
+   ],
+   "sbagliate": [
+    "Il verbale è un verbo grande.",
+    "Ho mangiato il verbale.",
+    "Il verbale miagola."
+   ]
+  },
+  {
+   "parola": "vertenza",
+   "tipo": "nome",
+   "definizione": "contrasto tra lavoratori e azienda",
+   "definizione2": "controversia",
+   "sinonimi": [
+    "controversia",
+    "disputa",
+    "lite"
+   ],
+   "contrari": [
+    "accordo"
+   ],
+   "frasi": [
+    "Una {vertenza} sindacale.",
+    "La {vertenza} si è chiusa con un accordo.",
+    "Aprire una {vertenza}.",
+    "Una {vertenza} di lavoro.",
+    "La {vertenza} dura da mesi."
+   ],
+   "sbagliate": [
+    "Una vertenza è un accordo pacifico e immediato.",
+    "La vertenza è una verdura.",
+    "Ho bevuto una vertenza."
+   ]
+  },
+  {
+   "parola": "ricorso",
+   "tipo": "nome",
+   "definizione": "richiesta di rivedere una decisione",
+   "definizione2": "uso di qualcosa",
+   "sinonimi": [
+    "appello",
+    "reclamo",
+    "impugnazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Fare {ricorso} contro la multa.",
+    "Il {ricorso} al TAR.",
+    "Il {ricorso} alla forza.",
+    "Il {ricorso} è stato accolto.",
+    "Senza {ricorso} ai farmaci."
+   ],
+   "sbagliate": [
+    "Il ricorso è una corsa all'indietro.",
+    "Ho mangiato un ricorso.",
+    "Il ricorso vola."
+   ]
+  },
+  {
+   "parola": "delega",
+   "tipo": "nome",
+   "definizione": "permesso dato a un altro di agire per noi",
+   "definizione2": "incarico",
+   "sinonimi": [
+    "procura",
+    "incarico",
+    "autorizzazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ritiro il pacco con una {delega}.",
+    "Una {delega} firmata.",
+    "La {delega} al governo.",
+    "Votare per {delega}.",
+    "Una {delega} in bianco."
+   ],
+   "sbagliate": [
+    "La delega è una lega di metallo.",
+    "Ho mangiato una delega.",
+    "La delega abbaia."
+   ]
+  },
+  {
+   "parola": "solidarietà",
+   "tipo": "nome",
+   "definizione": "aiuto reciproco tra persone",
+   "definizione2": "sostegno",
+   "sinonimi": [
+    "sostegno",
+    "aiuto",
+    "fratellanza"
+   ],
+   "contrari": [
+    "egoismo",
+    "indifferenza"
+   ],
+   "frasi": [
+    "Un gesto di {solidarietà}.",
+    "La {solidarietà} tra vicini.",
+    "Esprimere {solidarietà}.",
+    "Una catena di {solidarietà}.",
+    "La {solidarietà} sociale."
+   ],
+   "sbagliate": [
+    "Per solidarietà non ha aiutato nessuno.",
+    "La solidarietà è una suola.",
+    "Ho bevuto la solidarietà."
+   ]
+  },
+  {
+   "parola": "emarginazione",
+   "tipo": "nome",
+   "definizione": "esclusione dalla società",
+   "definizione2": "isolamento",
+   "sinonimi": [
+    "esclusione",
+    "isolamento",
+    "discriminazione"
+   ],
+   "contrari": [
+    "inclusione",
+    "integrazione"
+   ],
+   "frasi": [
+    "L'{emarginazione} sociale.",
+    "Combattere l'{emarginazione}.",
+    "Vivere nell'{emarginazione}.",
+    "L'{emarginazione} degli anziani.",
+    "Rischio di {emarginazione}."
+   ],
+   "sbagliate": [
+    "L'emarginazione vuol dire accogliere tutti al centro della comunità.",
+    "L'emarginazione è un margine del foglio.",
+    "Ho mangiato l'emarginazione."
+   ]
+  },
+  {
+   "parola": "sussidio",
+   "tipo": "nome",
+   "definizione": "aiuto economico",
+   "definizione2": "sostegno",
+   "sinonimi": [
+    "aiuto",
+    "contributo",
+    "sovvenzione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un {sussidio} di disoccupazione.",
+    "Ricevere un {sussidio}.",
+    "{Sussidi} per le famiglie.",
+    "Un {sussidio} didattico.",
+    "Chiedere il {sussidio}."
+   ],
+   "sbagliate": [
+    "Il sussidio è una tassa da pagare.",
+    "Il sussidio è un sussulto.",
+    "Ho mangiato un sussidio."
+   ]
+  },
+  {
+   "parola": "burocrazia",
+   "tipo": "nome",
+   "definizione": "insieme degli uffici e delle loro regole",
+   "definizione2": "lentezza amministrativa",
+   "sinonimi": [
+    "amministrazione",
+    "apparato",
+    "scartoffie"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {burocrazia} italiana.",
+    "Troppa {burocrazia}.",
+    "Semplificare la {burocrazia}.",
+    "Perdersi nella {burocrazia}.",
+    "La {burocrazia} rallenta tutto."
+   ],
+   "sbagliate": [
+    "La burocrazia è una buca.",
+    "Ho bevuto la burocrazia.",
+    "La burocrazia vola."
+   ]
+  },
+  {
+   "parola": "clientelismo",
+   "tipo": "nome",
+   "definizione": "dare favori in cambio di voti o sostegno",
+   "definizione2": "favoritismo",
+   "sinonimi": [
+    "favoritismo",
+    "nepotismo"
+   ],
+   "contrari": [
+    "imparzialità"
+   ],
+   "frasi": [
+    "Il {clientelismo} politico.",
+    "Combattere il {clientelismo}.",
+    "Un sistema di {clientelismo}.",
+    "Accusato di {clientelismo}.",
+    "Il {clientelismo} rovina il merito."
+   ],
+   "sbagliate": [
+    "Il clientelismo è servire bene i clienti in negozio.",
+    "Il clientelismo è un clima.",
+    "Ho mangiato il clientelismo."
+   ]
+  },
+  {
+   "parola": "nepotismo",
+   "tipo": "nome",
+   "definizione": "favorire i parenti",
+   "definizione2": "favoritismo familiare",
+   "sinonimi": [
+    "favoritismo",
+    "clientelismo"
+   ],
+   "contrari": [
+    "meritocrazia"
+   ],
+   "frasi": [
+    "Il {nepotismo} nell'università.",
+    "Accusato di {nepotismo}.",
+    "Un caso di {nepotismo}.",
+    "Contro il {nepotismo}.",
+    "Il {nepotismo} dei papi."
+   ],
+   "sbagliate": [
+    "Il nepotismo è scegliere i più bravi senza guardare la parentela.",
+    "Il nepotismo è un nipote.",
+    "Ho bevuto il nepotismo."
+   ]
+  },
+  {
+   "parola": "omertà",
+   "tipo": "nome",
+   "definizione": "silenzio per paura o complicità",
+   "definizione2": "reticenza",
+   "sinonimi": [
+    "silenzio",
+    "reticenza",
+    "complicità"
+   ],
+   "contrari": [
+    "collaborazione"
+   ],
+   "frasi": [
+    "Il muro di {omertà}.",
+    "Rompere l'{omertà}.",
+    "Una cultura dell'{omertà}.",
+    "L'{omertà} dei testimoni.",
+    "L'{omertà} protegge i criminali."
+   ],
+   "sbagliate": [
+    "L'omertà è raccontare tutto alla polizia.",
+    "L'omertà è un omino.",
+    "Ho mangiato l'omertà."
+   ]
+  },
+  {
+   "parola": "legalità",
+   "tipo": "nome",
+   "definizione": "rispetto delle leggi",
+   "definizione2": "conformità alla legge",
+   "sinonimi": [
+    "legittimità",
+    "onestà",
+    "rispetto delle regole"
+   ],
+   "contrari": [
+    "illegalità"
+   ],
+   "frasi": [
+    "Educare alla {legalità}.",
+    "La cultura della {legalità}.",
+    "Nel rispetto della {legalità}.",
+    "Una marcia per la {legalità}.",
+    "Ai limiti della {legalità}."
+   ],
+   "sbagliate": [
+    "La legalità è non rispettare nessuna legge.",
+    "La legalità è una lega.",
+    "Ho bevuto la legalità."
+   ]
+  },
+  {
+   "parola": "abusivismo",
+   "tipo": "nome",
+   "definizione": "costruire o lavorare senza permessi",
+   "definizione2": "illegalità",
+   "sinonimi": [
+    "illegalità",
+    "irregolarità"
+   ],
+   "contrari": [
+    "legalità"
+   ],
+   "frasi": [
+    "L'{abusivismo} edilizio.",
+    "Combattere l'{abusivismo}.",
+    "L'{abusivismo} commerciale.",
+    "Una casa frutto di {abusivismo}.",
+    "L'{abusivismo} rovina le coste."
+   ],
+   "sbagliate": [
+    "L'abusivismo è costruire con tutti i permessi.",
+    "L'abusivismo è un autobus.",
+    "Ho mangiato l'abusivismo."
+   ]
+  },
+  {
+   "parola": "devianza",
+   "tipo": "nome",
+   "definizione": "comportamento che si allontana dalle norme sociali",
+   "definizione2": "trasgressione",
+   "sinonimi": [
+    "trasgressione",
+    "anomalia",
+    "delinquenza"
+   ],
+   "contrari": [
+    "conformità"
+   ],
+   "frasi": [
+    "La {devianza} giovanile.",
+    "La sociologia della {devianza}.",
+    "Prevenire la {devianza}.",
+    "Forme di {devianza}.",
+    "La {devianza} non è sempre reato."
+   ],
+   "sbagliate": [
+    "La devianza è seguire in tutto le regole della società.",
+    "La devianza è una deviazione stradale.",
+    "Ho bevuto la devianza."
+   ]
+  }
+ ]
+}

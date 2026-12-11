@@ -1,0 +1,1317 @@
+{
+ "fase": 16,
+ "titolo": "Parole da libro 16 – tempo e luoghi",
+ "parole": [
+  {
+   "parola": "annoso",
+   "tipo": "aggettivo",
+   "definizione": "che dura da molti anni",
+   "definizione2": "vecchio",
+   "sinonimi": [
+    "vecchio",
+    "antico",
+    "di lunga data"
+   ],
+   "contrari": [
+    "recente",
+    "nuovo"
+   ],
+   "frasi": [
+    "Un problema {annoso}.",
+    "Una {annosa} questione.",
+    "Una lite {annosa} tra vicini.",
+    "Risolvere un {annoso} conflitto.",
+    "Una pratica {annosa}."
+   ],
+   "sbagliate": [
+    "Un problema annoso, nato stamattina alle nove.",
+    "Una questione annosa di cinque minuti.",
+    "Una lite annosa cominciata un attimo fa."
+   ]
+  },
+  {
+   "parola": "antecedente",
+   "tipo": "aggettivo",
+   "definizione": "che viene prima",
+   "definizione2": "precedente",
+   "sinonimi": [
+    "precedente",
+    "anteriore",
+    "passato"
+   ],
+   "contrari": [
+    "successivo",
+    "seguente"
+   ],
+   "frasi": [
+    "Il periodo {antecedente} alla guerra.",
+    "I fatti {antecedenti}.",
+    "Nella pagina {antecedente}.",
+    "Il giorno {antecedente} l'esame.",
+    "Una causa {antecedente}."
+   ],
+   "sbagliate": [
+    "Il giorno antecedente al lunedì è il martedì.",
+    "I fatti antecedenti sono successi dopo.",
+    "Il capitolo antecedente viene dopo questo."
+   ]
+  },
+  {
+   "parola": "concomitante",
+   "tipo": "aggettivo",
+   "definizione": "che succede nello stesso momento",
+   "definizione2": "contemporaneo",
+   "sinonimi": [
+    "contemporaneo",
+    "simultaneo",
+    "parallelo"
+   ],
+   "contrari": [
+    "successivo",
+    "separato"
+   ],
+   "frasi": [
+    "Due eventi {concomitanti}.",
+    "Una malattia {concomitante}.",
+    "Cause {concomitanti}.",
+    "Fattori {concomitanti}.",
+    "Un impegno {concomitante}."
+   ],
+   "sbagliate": [
+    "Due eventi concomitanti: uno a gennaio e l'altro a dicembre.",
+    "Un impegno concomitante, l'anno prossimo.",
+    "Due fatti concomitanti, a dieci anni di distanza."
+   ]
+  },
+  {
+   "parola": "contiguo",
+   "tipo": "aggettivo",
+   "definizione": "che sta vicino, che tocca",
+   "definizione2": "confinante",
+   "sinonimi": [
+    "attiguo",
+    "adiacente",
+    "confinante"
+   ],
+   "contrari": [
+    "lontano",
+    "distante"
+   ],
+   "frasi": [
+    "Due stanze {contigue}.",
+    "Un terreno {contiguo} al nostro.",
+    "Zone {contigue}.",
+    "Un'aula {contigua} alla biblioteca.",
+    "Paesi {contigui}."
+   ],
+   "sbagliate": [
+    "Due stanze contigue, una a Roma e una a Milano.",
+    "Un terreno contiguo, dall'altra parte del mondo.",
+    "Due case contigue a cento chilometri l'una dall'altra."
+   ]
+  },
+  {
+   "parola": "coevo",
+   "tipo": "aggettivo",
+   "definizione": "della stessa epoca",
+   "definizione2": "contemporaneo",
+   "sinonimi": [
+    "contemporaneo",
+    "coetaneo",
+    "della stessa epoca"
+   ],
+   "contrari": [
+    "posteriore"
+   ],
+   "frasi": [
+    "Due autori {coevi}.",
+    "Un documento {coevo} ai fatti.",
+    "Pittori {coevi}.",
+    "Testimonianze {coeve}.",
+    "Un'opera {coeva}."
+   ],
+   "sbagliate": [
+    "Due autori coevi: uno del Duecento e uno di oggi.",
+    "Un documento coevo scritto mille anni dopo.",
+    "Testimonianze coeve di epoche diverse."
+   ]
+  },
+  {
+   "parola": "cronico",
+   "tipo": "aggettivo",
+   "definizione": "che dura a lungo e non passa",
+   "definizione2": "che si ripete sempre",
+   "sinonimi": [
+    "persistente",
+    "permanente",
+    "abituale"
+   ],
+   "contrari": [
+    "acuto",
+    "passeggero"
+   ],
+   "frasi": [
+    "Una malattia {cronica}.",
+    "Un ritardo {cronico}.",
+    "Una stanchezza {cronica}.",
+    "Un problema {cronico}.",
+    "Una mancanza {cronica} di soldi."
+   ],
+   "sbagliate": [
+    "Una malattia cronica guarita in un giorno.",
+    "Un ritardo cronico: arriva sempre puntuale.",
+    "Un mal di testa cronico durato un secondo."
+   ]
+  },
+  {
+   "parola": "decennale",
+   "tipo": "aggettivo",
+   "definizione": "che dura o ricorre ogni dieci anni",
+   "definizione2": "di dieci anni",
+   "sinonimi": [
+    "di dieci anni",
+    "lungo"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un'esperienza {decennale}.",
+    "Una garanzia {decennale}.",
+    "Il piano {decennale}.",
+    "Un'amicizia {decennale}.",
+    "Un mutuo {decennale}."
+   ],
+   "sbagliate": [
+    "Un'esperienza decennale di due settimane.",
+    "Una garanzia decennale di un mese.",
+    "Un'amicizia decennale nata ieri."
+   ]
+  },
+  {
+   "parola": "desueto",
+   "tipo": "aggettivo",
+   "definizione": "non più usato",
+   "definizione2": "antiquato",
+   "sinonimi": [
+    "antiquato",
+    "disusato",
+    "obsoleto"
+   ],
+   "contrari": [
+    "attuale",
+    "moderno"
+   ],
+   "frasi": [
+    "Una parola {desueta}.",
+    "Un'usanza {desueta}.",
+    "Un termine {desueto}.",
+    "Un'espressione {desueta}.",
+    "Abitudini {desuete}."
+   ],
+   "sbagliate": [
+    "Una parola desueta che tutti usano ogni giorno.",
+    "Un'usanza desueta di grande moda oggi.",
+    "Un termine desueto nuovissimo."
+   ]
+  },
+  {
+   "parola": "duraturo",
+   "tipo": "aggettivo",
+   "definizione": "che dura a lungo",
+   "definizione2": "stabile",
+   "sinonimi": [
+    "durevole",
+    "stabile",
+    "persistente"
+   ],
+   "contrari": [
+    "effimero",
+    "breve"
+   ],
+   "frasi": [
+    "Una pace {duratura}.",
+    "Un effetto {duraturo}.",
+    "Un'amicizia {duratura}.",
+    "Un ricordo {duraturo}.",
+    "Un successo {duraturo}."
+   ],
+   "sbagliate": [
+    "Una pace duratura, finita dopo un'ora.",
+    "Un effetto duraturo sparito subito.",
+    "Un ricordo duraturo dimenticato in un attimo."
+   ]
+  },
+  {
+   "parola": "estemporaneo",
+   "tipo": "aggettivo",
+   "definizione": "fatto lì per lì, senza preparazione",
+   "definizione2": "improvvisato",
+   "sinonimi": [
+    "improvvisato",
+    "spontaneo",
+    "istantaneo"
+   ],
+   "contrari": [
+    "preparato",
+    "studiato"
+   ],
+   "frasi": [
+    "Un discorso {estemporaneo}.",
+    "Una battuta {estemporanea}.",
+    "Una visita {estemporanea}.",
+    "Un'esibizione {estemporanea}.",
+    "Una decisione {estemporanea}."
+   ],
+   "sbagliate": [
+    "Un discorso estemporaneo preparato per mesi parola per parola.",
+    "Una visita estemporanea programmata da un anno.",
+    "Una battuta estemporanea scritta e studiata a lungo."
+   ]
+  },
+  {
+   "parola": "imminente",
+   "tipo": "aggettivo",
+   "definizione": "che sta per succedere",
+   "definizione2": "molto vicino nel tempo",
+   "sinonimi": [
+    "prossimo",
+    "vicino",
+    "incombente"
+   ],
+   "contrari": [
+    "lontano"
+   ],
+   "frasi": [
+    "L'esame è {imminente}.",
+    "Un pericolo {imminente}.",
+    "L'arrivo {imminente} del treno.",
+    "Una partenza {imminente}.",
+    "Un temporale {imminente}."
+   ],
+   "sbagliate": [
+    "L'esame è imminente: è tra dieci anni.",
+    "Un pericolo imminente passato ieri.",
+    "L'arrivo imminente previsto per il prossimo secolo."
+   ]
+  },
+  {
+   "parola": "incipiente",
+   "tipo": "aggettivo",
+   "definizione": "che comincia",
+   "definizione2": "all'inizio",
+   "sinonimi": [
+    "iniziale",
+    "nascente",
+    "agli inizi"
+   ],
+   "contrari": [
+    "avanzato",
+    "finale"
+   ],
+   "frasi": [
+    "Una calvizie {incipiente}.",
+    "Una malattia {incipiente}.",
+    "Una crisi {incipiente}.",
+    "Un raffreddore {incipiente}.",
+    "Una carie {incipiente}."
+   ],
+   "sbagliate": [
+    "Una calvizie incipiente: è calvo da trent'anni.",
+    "Una malattia incipiente all'ultimo stadio.",
+    "Un raffreddore incipiente quasi finito."
+   ]
+  },
+  {
+   "parola": "inveterato",
+   "tipo": "aggettivo",
+   "definizione": "radicato da molto tempo",
+   "definizione2": "abituale",
+   "sinonimi": [
+    "radicato",
+    "incallito",
+    "abituale"
+   ],
+   "contrari": [
+    "recente",
+    "occasionale"
+   ],
+   "frasi": [
+    "Un fumatore {inveterato}.",
+    "Un'abitudine {inveterata}.",
+    "Un bugiardo {inveterato}.",
+    "Un vizio {inveterato}.",
+    "Un ottimista {inveterato}."
+   ],
+   "sbagliate": [
+    "Un fumatore inveterato che ha fumato la prima sigaretta oggi.",
+    "Un'abitudine inveterata cominciata stamattina.",
+    "Un vizio inveterato mai avuto."
+   ]
+  },
+  {
+   "parola": "limitrofo",
+   "tipo": "aggettivo",
+   "definizione": "che confina",
+   "definizione2": "vicino",
+   "sinonimi": [
+    "confinante",
+    "vicino",
+    "contiguo"
+   ],
+   "contrari": [
+    "lontano"
+   ],
+   "frasi": [
+    "I comuni {limitrofi}.",
+    "Le zone {limitrofe}.",
+    "Un paese {limitrofo}.",
+    "I terreni {limitrofi}.",
+    "Le regioni {limitrofe}."
+   ],
+   "sbagliate": [
+    "Comuni limitrofi a mille chilometri di distanza.",
+    "Un paese limitrofo in un altro continente.",
+    "Zone limitrofe lontanissime."
+   ]
+  },
+  {
+   "parola": "longevo",
+   "tipo": "aggettivo",
+   "definizione": "che vive a lungo",
+   "definizione2": "che dura molto",
+   "sinonimi": [
+    "duraturo",
+    "vecchio",
+    "durevole"
+   ],
+   "contrari": [
+    "effimero"
+   ],
+   "frasi": [
+    "Una persona {longeva}.",
+    "Le tartarughe sono {longeve}.",
+    "Un programma tv {longevo}.",
+    "Un'azienda {longeva}.",
+    "Una popolazione {longeva}."
+   ],
+   "sbagliate": [
+    "Un animale longevo che vive solo un giorno.",
+    "Un programma longevo chiuso dopo una puntata.",
+    "Una persona longeva morta giovanissima."
+   ]
+  },
+  {
+   "parola": "millenario",
+   "tipo": "aggettivo",
+   "definizione": "che ha mille anni o più",
+   "definizione2": "antichissimo",
+   "sinonimi": [
+    "antichissimo",
+    "secolare"
+   ],
+   "contrari": [
+    "recente",
+    "moderno"
+   ],
+   "frasi": [
+    "Una tradizione {millenaria}.",
+    "Un albero {millenario}.",
+    "Una storia {millenaria}.",
+    "Una cultura {millenaria}.",
+    "Rovine {millenarie}."
+   ],
+   "sbagliate": [
+    "Una tradizione millenaria inventata l'anno scorso.",
+    "Un albero millenario piantato ieri.",
+    "Rovine millenarie costruite il mese scorso."
+   ]
+  },
+  {
+   "parola": "odierno",
+   "tipo": "aggettivo",
+   "definizione": "di oggi",
+   "definizione2": "attuale",
+   "sinonimi": [
+    "attuale",
+    "presente",
+    "contemporaneo"
+   ],
+   "contrari": [
+    "passato"
+   ],
+   "frasi": [
+    "La data {odierna}.",
+    "La società {odierna}.",
+    "La seduta {odierna}.",
+    "La riunione {odierna}.",
+    "I giovani {odierni}."
+   ],
+   "sbagliate": [
+    "La data odierna è quella di ieri.",
+    "La riunione odierna si è svolta l'anno scorso.",
+    "La società odierna del Medioevo."
+   ]
+  },
+  {
+   "parola": "periodico",
+   "tipo": "aggettivo",
+   "definizione": "che si ripete a intervalli regolari",
+   "definizione2": "ricorrente",
+   "sinonimi": [
+    "regolare",
+    "ricorrente",
+    "ciclico"
+   ],
+   "contrari": [
+    "irregolare",
+    "occasionale"
+   ],
+   "frasi": [
+    "Controlli {periodici}.",
+    "Una rivista {periodica}.",
+    "Un dolore {periodico}.",
+    "Riunioni {periodiche}.",
+    "Pagamenti {periodici}."
+   ],
+   "sbagliate": [
+    "Controlli periodici fatti una sola volta nella vita.",
+    "Riunioni periodiche mai ripetute.",
+    "Un pagamento periodico unico e irripetibile."
+   ]
+  },
+  {
+   "parola": "perenne",
+   "tipo": "aggettivo",
+   "definizione": "che dura sempre",
+   "definizione2": "eterno",
+   "sinonimi": [
+    "eterno",
+    "perpetuo",
+    "costante"
+   ],
+   "contrari": [
+    "temporaneo"
+   ],
+   "frasi": [
+    "Un ghiacciaio {perenne}.",
+    "Una pianta {perenne}.",
+    "Un sorriso {perenne}.",
+    "Una lotta {perenne}.",
+    "Neve {perenne}."
+   ],
+   "sbagliate": [
+    "Neve perenne che si scioglie ogni primavera.",
+    "Una pianta perenne che vive un mese.",
+    "Un sorriso perenne apparso un attimo."
+   ]
+  },
+  {
+   "parola": "posteriore",
+   "tipo": "aggettivo",
+   "definizione": "che viene dopo o sta dietro",
+   "definizione2": "successivo",
+   "sinonimi": [
+    "successivo",
+    "seguente",
+    "retrostante"
+   ],
+   "contrari": [
+    "anteriore",
+    "precedente"
+   ],
+   "frasi": [
+    "Il sedile {posteriore}.",
+    "Una data {posteriore}.",
+    "Le zampe {posteriori}.",
+    "Un'epoca {posteriore}.",
+    "La parte {posteriore}."
+   ],
+   "sbagliate": [
+    "Il sedile posteriore è quello davanti del guidatore.",
+    "Una data posteriore, cioè precedente.",
+    "Le zampe posteriori sono quelle davanti."
+   ]
+  },
+  {
+   "parola": "precoce",
+   "tipo": "aggettivo",
+   "definizione": "che arriva prima del tempo",
+   "definizione2": "anticipato",
+   "sinonimi": [
+    "anticipato",
+    "prematuro",
+    "precoce"
+   ],
+   "contrari": [
+    "tardivo"
+   ],
+   "frasi": [
+    "Una diagnosi {precoce}.",
+    "Un bambino {precoce}.",
+    "Un inverno {precoce}.",
+    "Una vocazione {precoce}.",
+    "Un'uscita {precoce}."
+   ],
+   "sbagliate": [
+    "Una diagnosi precoce fatta quando era ormai troppo tardi.",
+    "Un inverno precoce arrivato a marzo.",
+    "Un bambino precoce che impara tutto in ritardo."
+   ]
+  },
+  {
+   "parola": "prematuro",
+   "tipo": "aggettivo",
+   "definizione": "che arriva troppo presto",
+   "definizione2": "anticipato",
+   "sinonimi": [
+    "precoce",
+    "anticipato",
+    "affrettato"
+   ],
+   "contrari": [
+    "tardivo",
+    "maturo"
+   ],
+   "frasi": [
+    "Un bambino nato {prematuro}.",
+    "È {prematuro} parlarne.",
+    "Una morte {prematura}.",
+    "Una decisione {prematura}.",
+    "Un giudizio {prematuro}."
+   ],
+   "sbagliate": [
+    "Un bambino nato prematuro, con un mese di ritardo.",
+    "Una decisione prematura presa troppo tardi.",
+    "È prematuro parlarne: è già tutto finito da anni."
+   ]
+  },
+  {
+   "parola": "primordiale",
+   "tipo": "aggettivo",
+   "definizione": "dei primi tempi",
+   "definizione2": "originario, istintivo",
+   "sinonimi": [
+    "originario",
+    "primitivo",
+    "ancestrale"
+   ],
+   "contrari": [
+    "moderno",
+    "evoluto"
+   ],
+   "frasi": [
+    "Il brodo {primordiale}.",
+    "Un istinto {primordiale}.",
+    "Una paura {primordiale}.",
+    "Le forme {primordiali} di vita.",
+    "Un bisogno {primordiale}."
+   ],
+   "sbagliate": [
+    "Un istinto primordiale appreso ieri a scuola.",
+    "Le forme di vita primordiali nate oggi.",
+    "Una paura primordiale inventata da un film recente."
+   ]
+  },
+  {
+   "parola": "remoto",
+   "tipo": "aggettivo",
+   "definizione": "lontano nello spazio o nel tempo",
+   "definizione2": "improbabile",
+   "sinonimi": [
+    "lontano",
+    "antico",
+    "isolato"
+   ],
+   "contrari": [
+    "vicino",
+    "recente"
+   ],
+   "frasi": [
+    "Un passato {remoto}.",
+    "Un villaggio {remoto}.",
+    "Una possibilità {remota}.",
+    "Il controllo {remoto}.",
+    "In tempi {remoti}."
+   ],
+   "sbagliate": [
+    "Un passato remoto: stamattina.",
+    "Un villaggio remoto in pieno centro città.",
+    "Una possibilità remota, praticamente sicura."
+   ]
+  },
+  {
+   "parola": "retroattivo",
+   "tipo": "aggettivo",
+   "definizione": "che vale anche per il passato",
+   "definizione2": "che ha effetto all'indietro",
+   "sinonimi": [
+    "valido per il passato",
+    "a ritroso"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una legge {retroattiva}.",
+    "Un aumento {retroattivo}.",
+    "Effetto {retroattivo}.",
+    "Un rimborso {retroattivo}.",
+    "Una norma non {retroattiva}."
+   ],
+   "sbagliate": [
+    "Un aumento retroattivo che vale solo dal prossimo anno.",
+    "Una legge retroattiva che riguarda solo il futuro.",
+    "Un effetto retroattivo verso il domani."
+   ]
+  },
+  {
+   "parola": "saltuario",
+   "tipo": "aggettivo",
+   "definizione": "che avviene ogni tanto, senza regolarità",
+   "definizione2": "occasionale",
+   "sinonimi": [
+    "occasionale",
+    "sporadico",
+    "discontinuo"
+   ],
+   "contrari": [
+    "regolare",
+    "costante"
+   ],
+   "frasi": [
+    "Un lavoro {saltuario}.",
+    "Visite {saltuarie}.",
+    "Un impegno {saltuario}.",
+    "Controlli {saltuari}.",
+    "Una presenza {saltuaria}."
+   ],
+   "sbagliate": [
+    "Un lavoro saltuario tutti i giorni da trent'anni.",
+    "Visite saltuarie regolari ogni mattina.",
+    "Una presenza saltuaria costante."
+   ]
+  },
+  {
+   "parola": "stagionale",
+   "tipo": "aggettivo",
+   "definizione": "che riguarda una stagione",
+   "definizione2": "che dura una stagione",
+   "sinonimi": [
+    "temporaneo",
+    "periodico"
+   ],
+   "contrari": [
+    "permanente"
+   ],
+   "frasi": [
+    "Un lavoro {stagionale}.",
+    "Frutta {stagionale}.",
+    "L'influenza {stagionale}.",
+    "Un'offerta {stagionale}.",
+    "I saldi {stagionali}."
+   ],
+   "sbagliate": [
+    "Un lavoro stagionale per tutto l'anno e per sempre.",
+    "Frutta stagionale disponibile in ogni mese.",
+    "Un'influenza stagionale che dura tutta la vita."
+   ]
+  },
+  {
+   "parola": "subitaneo",
+   "tipo": "aggettivo",
+   "definizione": "improvviso, immediato",
+   "definizione2": "rapido",
+   "sinonimi": [
+    "improvviso",
+    "istantaneo",
+    "repentino"
+   ],
+   "contrari": [
+    "lento",
+    "graduale"
+   ],
+   "frasi": [
+    "Un cambiamento {subitaneo}.",
+    "Una reazione {subitanea}.",
+    "Una decisione {subitanea}.",
+    "Un dolore {subitaneo}.",
+    "Una scomparsa {subitanea}."
+   ],
+   "sbagliate": [
+    "Un cambiamento subitaneo durato dieci anni.",
+    "Una reazione subitanea arrivata dopo mesi.",
+    "Un dolore subitaneo e lentissimo."
+   ]
+  },
+  {
+   "parola": "tardivo",
+   "tipo": "aggettivo",
+   "definizione": "che arriva tardi",
+   "definizione2": "in ritardo",
+   "sinonimi": [
+    "ritardato",
+    "posticipato"
+   ],
+   "contrari": [
+    "precoce",
+    "tempestivo"
+   ],
+   "frasi": [
+    "Un pentimento {tardivo}.",
+    "Una diagnosi {tardiva}.",
+    "Una risposta {tardiva}.",
+    "Frutti {tardivi}.",
+    "Un intervento {tardivo}."
+   ],
+   "sbagliate": [
+    "Un intervento tardivo arrivato prima del problema.",
+    "Una diagnosi tardiva fatta subito.",
+    "Una risposta tardiva data immediatamente."
+   ]
+  },
+  {
+   "parola": "temporaneo",
+   "tipo": "aggettivo",
+   "definizione": "che dura poco tempo",
+   "definizione2": "provvisorio",
+   "sinonimi": [
+    "provvisorio",
+    "passeggero",
+    "transitorio"
+   ],
+   "contrari": [
+    "definitivo",
+    "permanente"
+   ],
+   "frasi": [
+    "Un lavoro {temporaneo}.",
+    "Una chiusura {temporanea}.",
+    "Un problema {temporaneo}.",
+    "Un permesso {temporaneo}.",
+    "Una soluzione {temporanea}."
+   ],
+   "sbagliate": [
+    "Una chiusura temporanea definitiva e per sempre.",
+    "Un lavoro temporaneo a vita.",
+    "Un permesso temporaneo valido per sempre."
+   ]
+  },
+  {
+   "parola": "transitorio",
+   "tipo": "aggettivo",
+   "definizione": "che passa, che non dura",
+   "definizione2": "temporaneo",
+   "sinonimi": [
+    "temporaneo",
+    "passeggero",
+    "effimero"
+   ],
+   "contrari": [
+    "permanente"
+   ],
+   "frasi": [
+    "Un periodo {transitorio}.",
+    "Una fase {transitoria}.",
+    "Un disturbo {transitorio}.",
+    "Una norma {transitoria}.",
+    "Un effetto {transitorio}."
+   ],
+   "sbagliate": [
+    "Un disturbo transitorio che non passerà mai.",
+    "Una fase transitoria eterna.",
+    "Un effetto transitorio permanente."
+   ]
+  },
+  {
+   "parola": "ulteriore",
+   "tipo": "aggettivo",
+   "definizione": "in più, successivo",
+   "definizione2": "altro",
+   "sinonimi": [
+    "altro",
+    "aggiuntivo",
+    "nuovo"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Senza {ulteriori} ritardi.",
+    "Un {ulteriore} problema.",
+    "Per {ulteriori} informazioni.",
+    "Un'{ulteriore} prova.",
+    "{Ulteriori} spese."
+   ],
+   "sbagliate": [
+    "Un ulteriore problema: il primo e l'unico.",
+    "Ulteriori spese, cioè nessuna.",
+    "Per ulteriori informazioni, non c'è niente da aggiungere né da chiedere."
+   ]
+  },
+  {
+   "parola": "vetusto",
+   "tipo": "aggettivo",
+   "definizione": "molto vecchio",
+   "definizione2": "antico",
+   "sinonimi": [
+    "antico",
+    "vecchio",
+    "decrepito"
+   ],
+   "contrari": [
+    "moderno",
+    "nuovo"
+   ],
+   "frasi": [
+    "Un palazzo {vetusto}.",
+    "Una {vetusta} tradizione.",
+    "Un'auto {vetusta}.",
+    "Mura {vetuste}.",
+    "Un {vetusto} regolamento."
+   ],
+   "sbagliate": [
+    "Un palazzo vetusto costruito l'anno scorso.",
+    "Un'auto vetusta appena uscita dalla fabbrica.",
+    "Mura vetuste nuovissime."
+   ]
+  },
+  {
+   "parola": "adiacente",
+   "tipo": "aggettivo",
+   "definizione": "che sta vicino, accanto",
+   "definizione2": "confinante",
+   "sinonimi": [
+    "attiguo",
+    "contiguo",
+    "vicino"
+   ],
+   "contrari": [
+    "lontano"
+   ],
+   "frasi": [
+    "Una stanza {adiacente}.",
+    "Il parcheggio {adiacente} al negozio.",
+    "Angoli {adiacenti}.",
+    "L'edificio {adiacente}.",
+    "Una via {adiacente}."
+   ],
+   "sbagliate": [
+    "Una stanza adiacente in un'altra città.",
+    "Il parcheggio adiacente a dieci chilometri.",
+    "Due case adiacenti su continenti diversi."
+   ]
+  },
+  {
+   "parola": "circostante",
+   "tipo": "aggettivo",
+   "definizione": "che sta intorno",
+   "definizione2": "vicino",
+   "sinonimi": [
+    "vicino",
+    "limitrofo",
+    "intorno"
+   ],
+   "contrari": [
+    "lontano"
+   ],
+   "frasi": [
+    "Il paesaggio {circostante}.",
+    "Le case {circostanti}.",
+    "L'ambiente {circostante}.",
+    "Le persone {circostanti}.",
+    "Le zone {circostanti}."
+   ],
+   "sbagliate": [
+    "Il paesaggio circostante si vede solo dalla luna.",
+    "Le persone circostanti erano tutte lontanissime.",
+    "L'ambiente circostante di un altro pianeta."
+   ]
+  },
+  {
+   "parola": "periferico",
+   "tipo": "aggettivo",
+   "definizione": "che sta ai margini, lontano dal centro",
+   "definizione2": "marginale",
+   "sinonimi": [
+    "marginale",
+    "decentrato",
+    "esterno"
+   ],
+   "contrari": [
+    "centrale"
+   ],
+   "frasi": [
+    "Un quartiere {periferico}.",
+    "La visione {periferica}.",
+    "Il sistema nervoso {periferico}.",
+    "Un problema {periferico}.",
+    "Una zona {periferica}."
+   ],
+   "sbagliate": [
+    "Un quartiere periferico in piazza del Duomo, al centro esatto.",
+    "Una zona periferica nel cuore della città.",
+    "La visione periferica vede solo il centro."
+   ]
+  },
+  {
+   "parola": "ubicato",
+   "tipo": "aggettivo",
+   "definizione": "che si trova in un luogo",
+   "definizione2": "situato",
+   "sinonimi": [
+    "situato",
+    "collocato",
+    "posto"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'ufficio è {ubicato} al terzo piano.",
+    "Un negozio {ubicato} in centro.",
+    "La casa è {ubicata} vicino al mare.",
+    "Un hotel {ubicato} in collina.",
+    "La sede è {ubicata} a Roma."
+   ],
+   "sbagliate": [
+    "L'ufficio è ubicato in nessun posto.",
+    "La casa è ubicata ovunque e da nessuna parte.",
+    "Il negozio ubicato in un pensiero."
+   ]
+  },
+  {
+   "parola": "attiguo",
+   "tipo": "aggettivo",
+   "definizione": "che è accanto",
+   "definizione2": "vicino, contiguo",
+   "sinonimi": [
+    "contiguo",
+    "adiacente",
+    "vicino"
+   ],
+   "contrari": [
+    "lontano"
+   ],
+   "frasi": [
+    "Una stanza {attigua}.",
+    "Il giardino {attiguo}.",
+    "Un locale {attiguo} alla cucina.",
+    "Il bagno {attiguo} alla camera.",
+    "Un ufficio {attiguo}."
+   ],
+   "sbagliate": [
+    "Una stanza attigua in un'altra regione.",
+    "Il giardino attiguo a cento chilometri.",
+    "Il bagno attiguo in un altro palazzo lontano."
+   ]
+  },
+  {
+   "parola": "capillare",
+   "tipo": "aggettivo",
+   "definizione": "diffuso in modo molto fitto",
+   "definizione2": "dettagliato",
+   "sinonimi": [
+    "diffuso",
+    "fitto",
+    "dettagliato"
+   ],
+   "contrari": [
+    "sommario",
+    "limitato"
+   ],
+   "frasi": [
+    "Una rete {capillare}.",
+    "Una distribuzione {capillare}.",
+    "Un controllo {capillare}.",
+    "Una diffusione {capillare}.",
+    "Un'informazione {capillare}."
+   ],
+   "sbagliate": [
+    "Una rete capillare con un solo negozio in tutto il paese.",
+    "Un controllo capillare fatto a caso su una persona.",
+    "Una distribuzione capillare in un solo punto."
+   ]
+  },
+  {
+   "parola": "dislocato",
+   "tipo": "aggettivo",
+   "definizione": "posto in un luogo, distribuito",
+   "definizione2": "sparso",
+   "sinonimi": [
+    "situato",
+    "distribuito",
+    "sparso"
+   ],
+   "contrari": [
+    "concentrato"
+   ],
+   "frasi": [
+    "Uffici {dislocati} in tutta Italia.",
+    "Una sede {dislocata}.",
+    "Truppe {dislocate} al confine.",
+    "Negozi {dislocati} in varie città.",
+    "Servizi {dislocati}."
+   ],
+   "sbagliate": [
+    "Uffici dislocati tutti nella stessa stanza.",
+    "Negozi dislocati in un unico punto.",
+    "Sedi dislocate tutte nello stesso edificio."
+   ]
+  },
+  {
+   "parola": "sovrastante",
+   "tipo": "aggettivo",
+   "definizione": "che sta sopra",
+   "definizione2": "superiore",
+   "sinonimi": [
+    "superiore",
+    "soprastante"
+   ],
+   "contrari": [
+    "sottostante"
+   ],
+   "frasi": [
+    "L'appartamento {sovrastante}.",
+    "La collina {sovrastante} il paese.",
+    "Il piano {sovrastante}.",
+    "Le nuvole {sovrastanti}.",
+    "Il ponte {sovrastante} il fiume."
+   ],
+   "sbagliate": [
+    "L'appartamento sovrastante è quello sotto, al piano terra.",
+    "Il piano sovrastante è la cantina.",
+    "Le nuvole sovrastanti sotto i nostri piedi."
+   ]
+  },
+  {
+   "parola": "sottostante",
+   "tipo": "aggettivo",
+   "definizione": "che sta sotto",
+   "definizione2": "inferiore",
+   "sinonimi": [
+    "inferiore",
+    "sottoposto"
+   ],
+   "contrari": [
+    "sovrastante"
+   ],
+   "frasi": [
+    "Il piano {sottostante}.",
+    "La strada {sottostante}.",
+    "Il problema {sottostante}.",
+    "La valle {sottostante}.",
+    "Il testo {sottostante}."
+   ],
+   "sbagliate": [
+    "Il piano sottostante è l'attico, in cima.",
+    "La valle sottostante sopra la montagna.",
+    "Il testo sottostante è scritto sopra."
+   ]
+  },
+  {
+   "parola": "pregresso",
+   "tipo": "aggettivo",
+   "definizione": "avvenuto prima",
+   "definizione2": "precedente",
+   "sinonimi": [
+    "precedente",
+    "passato",
+    "anteriore"
+   ],
+   "contrari": [
+    "futuro"
+   ],
+   "frasi": [
+    "Malattie {pregresse}.",
+    "Esperienze {pregresse}.",
+    "Debiti {pregressi}.",
+    "Conoscenze {pregresse}.",
+    "Una situazione {pregressa}."
+   ],
+   "sbagliate": [
+    "Malattie pregresse che avrà in futuro.",
+    "Esperienze pregresse mai fatte.",
+    "Debiti pregressi che farà l'anno prossimo."
+   ]
+  },
+  {
+   "parola": "venturo",
+   "tipo": "aggettivo",
+   "definizione": "che verrà",
+   "definizione2": "futuro",
+   "sinonimi": [
+    "futuro",
+    "prossimo",
+    "successivo"
+   ],
+   "contrari": [
+    "passato"
+   ],
+   "frasi": [
+    "L'anno {venturo}.",
+    "Le generazioni {venture}.",
+    "Il mese {venturo}.",
+    "I tempi {venturi}.",
+    "La settimana {ventura}."
+   ],
+   "sbagliate": [
+    "L'anno venturo è quello passato.",
+    "Le generazioni venture vissute nel Medioevo.",
+    "Il mese venturo era gennaio scorso."
+   ]
+  },
+  {
+   "parola": "anacronistico",
+   "tipo": "aggettivo",
+   "definizione": "fuori dal suo tempo",
+   "definizione2": "superato",
+   "sinonimi": [
+    "superato",
+    "antiquato",
+    "fuori tempo"
+   ],
+   "contrari": [
+    "attuale",
+    "moderno"
+   ],
+   "frasi": [
+    "Un'idea {anacronistica}.",
+    "Un comportamento {anacronistico}.",
+    "Una legge {anacronistica}.",
+    "Un errore {anacronistico}.",
+    "Un abito {anacronistico}."
+   ],
+   "sbagliate": [
+    "Un'idea anacronistica, modernissima e adatta ai nostri tempi.",
+    "Una legge anacronistica scritta per il futuro.",
+    "Un abito anacronistico perfetto per oggi."
+   ]
+  },
+  {
+   "parola": "atavico",
+   "tipo": "aggettivo",
+   "definizione": "che viene da lontani antenati",
+   "definizione2": "antico, istintivo",
+   "sinonimi": [
+    "ancestrale",
+    "ereditario",
+    "primordiale"
+   ],
+   "contrari": [
+    "recente"
+   ],
+   "frasi": [
+    "Una paura {atavica}.",
+    "Un istinto {atavico}.",
+    "Un odio {atavico}.",
+    "Abitudini {ataviche}.",
+    "Una fame {atavica}."
+   ],
+   "sbagliate": [
+    "Una paura atavica nata ieri vedendo un film.",
+    "Un istinto atavico appreso a scuola.",
+    "Un odio atavico cominciato stamattina."
+   ]
+  },
+  {
+   "parola": "ciclico",
+   "tipo": "aggettivo",
+   "definizione": "che si ripete a cicli",
+   "definizione2": "periodico",
+   "sinonimi": [
+    "periodico",
+    "ricorrente",
+    "regolare"
+   ],
+   "contrari": [
+    "irregolare"
+   ],
+   "frasi": [
+    "Un fenomeno {ciclico}.",
+    "Una crisi {ciclica}.",
+    "Un andamento {ciclico}.",
+    "Le stagioni sono {cicliche}.",
+    "Un dolore {ciclico}."
+   ],
+   "sbagliate": [
+    "Un fenomeno ciclico successo una sola volta.",
+    "Le stagioni cicliche che non tornano mai.",
+    "Una crisi ciclica unica e irripetibile."
+   ]
+  },
+  {
+   "parola": "istantaneo",
+   "tipo": "aggettivo",
+   "definizione": "che avviene in un istante",
+   "definizione2": "immediato",
+   "sinonimi": [
+    "immediato",
+    "subitaneo",
+    "rapido"
+   ],
+   "contrari": [
+    "lento",
+    "graduale"
+   ],
+   "frasi": [
+    "Caffè {istantaneo}.",
+    "Un effetto {istantaneo}.",
+    "Una morte {istantanea}.",
+    "Una risposta {istantanea}.",
+    "Un messaggio {istantaneo}."
+   ],
+   "sbagliate": [
+    "Un effetto istantaneo arrivato dopo tre mesi.",
+    "Una risposta istantanea data dopo un anno.",
+    "Un caffè istantaneo che si prepara in tre ore."
+   ]
+  },
+  {
+   "parola": "puntuale",
+   "tipo": "aggettivo",
+   "definizione": "che arriva in orario; anche: preciso",
+   "definizione2": "preciso",
+   "sinonimi": [
+    "preciso",
+    "esatto",
+    "in orario"
+   ],
+   "contrari": [
+    "ritardatario",
+    "impreciso"
+   ],
+   "frasi": [
+    "Il treno è {puntuale}.",
+    "Una risposta {puntuale}.",
+    "Arriva sempre {puntuale} alle lezioni.",
+    "Un pagamento {puntuale}.",
+    "Un'analisi {puntuale}."
+   ],
+   "sbagliate": [
+    "Il treno è puntuale: arriva sempre con due ore di ritardo.",
+    "Un pagamento puntuale fatto mesi dopo la scadenza.",
+    "Un'analisi puntuale vaga e confusa."
+   ]
+  },
+  {
+   "parola": "consueto",
+   "tipo": "aggettivo",
+   "definizione": "abituale, solito",
+   "definizione2": "normale",
+   "sinonimi": [
+    "abituale",
+    "solito",
+    "usuale"
+   ],
+   "contrari": [
+    "insolito",
+    "inconsueto"
+   ],
+   "frasi": [
+    "All'ora {consueta}.",
+    "Il {consueto} giro.",
+    "Più del {consueto}.",
+    "Il {consueto} caffè.",
+    "Una cerimonia {consueta}."
+   ],
+   "sbagliate": [
+    "Il consueto giro, mai fatto prima.",
+    "All'ora consueta, cioè a un orario nuovo e mai visto.",
+    "Il consueto caffè, il primo della sua vita."
+   ]
+  }
+ ]
+}

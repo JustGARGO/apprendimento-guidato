@@ -1,0 +1,1265 @@
+{
+ "fase": 14,
+ "titolo": "Parole da libro 14 – la mente che pensa",
+ "parole": [
+  {
+   "parola": "appurare",
+   "tipo": "verbo",
+   "definizione": "scoprire con certezza, verificare",
+   "definizione2": "accertare come stanno le cose",
+   "sinonimi": [
+    "accertare",
+    "verificare",
+    "constatare"
+   ],
+   "contrari": [
+    "ignorare"
+   ],
+   "frasi": [
+    "Bisogna {appurare} la verità.",
+    "La polizia ha {appurato} che era a casa.",
+    "Vorrei {appurare} se è vero.",
+    "Dopo aver {appurato} i fatti, ha deciso.",
+    "Non è stato {appurato} chi fosse."
+   ],
+   "sbagliate": [
+    "Ha appurato la verità senza controllare niente, tirando a indovinare.",
+    "Ho appurato la pasta con il sugo.",
+    "Il cane appura la palla nel prato."
+   ]
+  },
+  {
+   "parola": "arguire",
+   "tipo": "verbo",
+   "definizione": "capire ragionando da alcuni indizi",
+   "definizione2": "dedurre",
+   "sinonimi": [
+    "dedurre",
+    "desumere",
+    "capire"
+   ],
+   "contrari": [
+    "ignorare"
+   ],
+   "frasi": [
+    "Dal suo sguardo ho {arguito} che era arrabbiato.",
+    "Da questo si può {arguire} che mentiva.",
+    "Dalle impronte, {arguì} che era passato un cane.",
+    "Non è difficile {arguire} il motivo.",
+    "{Arguisco} che tu non abbia studiato."
+   ],
+   "sbagliate": [
+    "Senza nessun indizio ha arguito tutto a caso.",
+    "Ho arguito la torta con la crema.",
+    "Il gatto arguisce sul tetto al sole."
+   ]
+  },
+  {
+   "parola": "assimilare",
+   "tipo": "verbo",
+   "definizione": "far propria una cosa, capirla a fondo",
+   "definizione2": "assorbire",
+   "sinonimi": [
+    "assorbire",
+    "apprendere",
+    "integrare"
+   ],
+   "contrari": [
+    "respingere"
+   ],
+   "frasi": [
+    "Ci vuole tempo per {assimilare} le nuove regole.",
+    "Il corpo {assimila} le vitamine.",
+    "Ha {assimilato} bene la lezione.",
+    "Secondo Piaget, i bambini {assimilano} le esperienze.",
+    "{Assimilare} una lingua."
+   ],
+   "sbagliate": [
+    "Ha assimilato la lezione dimenticando tutto un minuto dopo.",
+    "Ho assimilato il cappotto all'attaccapanni.",
+    "Il cane assimila sul divano."
+   ]
+  },
+  {
+   "parola": "cogliere",
+   "tipo": "verbo",
+   "definizione": "capire, afferrare; anche: raccogliere",
+   "definizione2": "prendere al volo",
+   "sinonimi": [
+    "afferrare",
+    "capire",
+    "raccogliere"
+   ],
+   "contrari": [
+    "perdere",
+    "sfuggire"
+   ],
+   "frasi": [
+    "Non ho {colto} il senso della battuta.",
+    "{Cogliere} l'occasione.",
+    "Ha {colto} un fiore.",
+    "{Cogliere} di sorpresa.",
+    "Il professore {coglie} subito i punti deboli."
+   ],
+   "sbagliate": [
+    "Sa cogliere il senso del discorso senza capire una parola.",
+    "Ha saputo cogliere l'occasione lasciandola scappare.",
+    "Ho dovuto cogliere la minestra nel piatto con la forchetta."
+   ]
+  },
+  {
+   "parola": "concepire",
+   "tipo": "verbo",
+   "definizione": "creare con la mente, immaginare",
+   "definizione2": "anche: dare origine a una vita",
+   "sinonimi": [
+    "ideare",
+    "immaginare",
+    "progettare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Non riesco a {concepire} tanta cattiveria.",
+    "Ha {concepito} un piano.",
+    "Un progetto {concepito} male.",
+    "{Concepire} un'idea.",
+    "È difficile {concepire} l'infinito."
+   ],
+   "sbagliate": [
+    "Ha concepito un'idea senza pensare a nulla.",
+    "Ho concepito la pasta in pentola.",
+    "Il cane concepisce la palla."
+   ]
+  },
+  {
+   "parola": "congetturare",
+   "tipo": "verbo",
+   "definizione": "fare ipotesi senza prove",
+   "definizione2": "supporre",
+   "sinonimi": [
+    "supporre",
+    "ipotizzare",
+    "immaginare"
+   ],
+   "contrari": [
+    "dimostrare"
+   ],
+   "frasi": [
+    "Possiamo solo {congetturare}.",
+    "Gli storici {congetturano} che fosse malato.",
+    "Ha {congetturato} una spiegazione.",
+    "È inutile {congetturare}.",
+    "{Congetturare} sul futuro."
+   ],
+   "sbagliate": [
+    "Ha congetturato con certezza assoluta, prove alla mano.",
+    "Ho congetturato il caffè con lo zucchero.",
+    "Il gatto congettura sul tetto."
+   ]
+  },
+  {
+   "parola": "elucubrare",
+   "tipo": "verbo",
+   "definizione": "pensare a lungo su cose complicate",
+   "definizione2": "fantasticare",
+   "sinonimi": [
+    "fantasticare",
+    "rimuginare",
+    "arzigogolare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Smetti di {elucubrare} e agisci.",
+    "Ha {elucubrato} teorie strane.",
+    "{Elucubra} piani impossibili.",
+    "Non serve {elucubrare} tanto.",
+    "Passa le notti a {elucubrare}."
+   ],
+   "sbagliate": [
+    "Ha elucubrato in un secondo, senza pensarci per niente.",
+    "Ho elucubrato la pasta.",
+    "Il cane elucubra la ciotola."
+   ]
+  },
+  {
+   "parola": "escogitare",
+   "tipo": "verbo",
+   "definizione": "inventare un modo furbo",
+   "definizione2": "trovare una soluzione",
+   "sinonimi": [
+    "inventare",
+    "ideare",
+    "architettare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha {escogitato} un piano per scappare.",
+    "Bisogna {escogitare} una soluzione.",
+    "Ha {escogitato} una scusa.",
+    "Cosa hai {escogitato} questa volta?",
+    "{Escogitare} un trucco."
+   ],
+   "sbagliate": [
+    "Ha escogitato un piano senza pensarci, a caso.",
+    "Ho escogitato il bucato.",
+    "Il gatto escogita la coda."
+   ]
+  },
+  {
+   "parola": "fraintendere",
+   "tipo": "verbo",
+   "definizione": "capire male",
+   "definizione2": "intendere una cosa diversa",
+   "sinonimi": [
+    "equivocare",
+    "travisare",
+    "sbagliare"
+   ],
+   "contrari": [
+    "capire",
+    "comprendere"
+   ],
+   "frasi": [
+    "Non {fraintendermi}.",
+    "Ha {frainteso} le mie parole.",
+    "È facile {fraintendere} un messaggio scritto.",
+    "Le sue parole sono state {fraintese}.",
+    "Ho {frainteso} la domanda."
+   ],
+   "sbagliate": [
+    "Ha frainteso tutto: ha capito perfettamente quello che volevo dire.",
+    "Ho frainteso il pane con il burro.",
+    "Il cane fraintende la palla."
+   ]
+  },
+  {
+   "parola": "intuire",
+   "tipo": "verbo",
+   "definizione": "capire subito, senza ragionare a lungo",
+   "definizione2": "percepire",
+   "sinonimi": [
+    "capire",
+    "percepire",
+    "presentire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ho {intuito} che qualcosa non andava.",
+    "{Intuire} la soluzione.",
+    "Lasciava {intuire} la sua tristezza.",
+    "Il cane {intuisce} il nostro umore.",
+    "Köhler parla di scimmie che {intuiscono}."
+   ],
+   "sbagliate": [
+    "Ha intuito la soluzione dopo anni di calcoli lenti e faticosi.",
+    "Ho intuito la pasta.",
+    "Il gatto intuisce sul tetto."
+   ]
+  },
+  {
+   "parola": "memorizzare",
+   "tipo": "verbo",
+   "definizione": "fissare nella memoria",
+   "definizione2": "salvare",
+   "sinonimi": [
+    "ricordare",
+    "imparare",
+    "registrare"
+   ],
+   "contrari": [
+    "dimenticare"
+   ],
+   "frasi": [
+    "{Memorizza} il numero di telefono.",
+    "Ho {memorizzato} la poesia.",
+    "Il telefono {memorizza} le password.",
+    "Le mappe aiutano a {memorizzare}.",
+    "{Memorizzare} le date."
+   ],
+   "sbagliate": [
+    "Ha memorizzato il numero dimenticandolo subito.",
+    "Ho memorizzato la pasta in frigo.",
+    "Il cane memorizza la palla in bocca."
+   ]
+  },
+  {
+   "parola": "meditare",
+   "tipo": "verbo",
+   "definizione": "pensare a lungo e con calma",
+   "definizione2": "riflettere",
+   "sinonimi": [
+    "riflettere",
+    "pensare",
+    "considerare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Medita} prima di decidere.",
+    "Ha {meditato} a lungo sulla proposta.",
+    "{Meditare} vendetta.",
+    "Ogni mattina {medita} per dieci minuti.",
+    "Una decisione {meditata}."
+   ],
+   "sbagliate": [
+    "Ha meditato a lungo: ha risposto in un secondo senza pensare.",
+    "Ho meditato la torta.",
+    "Il cane medita il postino."
+   ]
+  },
+  {
+   "parola": "ponderare",
+   "tipo": "verbo",
+   "definizione": "valutare con attenzione",
+   "definizione2": "pesare bene",
+   "sinonimi": [
+    "valutare",
+    "soppesare",
+    "considerare"
+   ],
+   "contrari": [
+    "improvvisare"
+   ],
+   "frasi": [
+    "Bisogna {ponderare} bene la scelta.",
+    "Una decisione {ponderata}.",
+    "Ha {ponderato} i pro e i contro.",
+    "{Pondera} le parole.",
+    "Dopo aver {ponderato}, ha accettato."
+   ],
+   "sbagliate": [
+    "Una decisione ponderata, presa senza pensarci in un attimo.",
+    "Ho ponderato il latte nel caffè.",
+    "Il gatto pondera sul tetto."
+   ]
+  },
+  {
+   "parola": "prefigurare",
+   "tipo": "verbo",
+   "definizione": "immaginare in anticipo",
+   "definizione2": "far prevedere",
+   "sinonimi": [
+    "anticipare",
+    "preannunciare",
+    "immaginare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il sondaggio {prefigura} una vittoria.",
+    "Riesce a {prefigurare} il futuro.",
+    "Un segnale che {prefigura} la crisi.",
+    "Ha {prefigurato} un nuovo scenario.",
+    "Le nuvole {prefigurano} pioggia."
+   ],
+   "sbagliate": [
+    "Ha prefigurato ciò che era già successo ieri.",
+    "Ho prefigurato la pasta.",
+    "Il cane prefigura la palla."
+   ]
+  },
+  {
+   "parola": "presagire",
+   "tipo": "verbo",
+   "definizione": "sentire o prevedere che qualcosa accadrà",
+   "definizione2": "presentire",
+   "sinonimi": [
+    "prevedere",
+    "presentire",
+    "intuire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Le nuvole {presagiscono} un temporale.",
+    "Nulla lasciava {presagire} la tragedia.",
+    "Ha {presagito} il pericolo.",
+    "Un brivido che {presagisce} la febbre.",
+    "Era difficile {presagire} un simile risultato."
+   ],
+   "sbagliate": [
+    "Ha presagito il passato con precisione.",
+    "Ho presagito la torta.",
+    "Il gatto presagisce la coda."
+   ]
+  },
+  {
+   "parola": "reputare",
+   "tipo": "verbo",
+   "definizione": "considerare, giudicare",
+   "definizione2": "ritenere",
+   "sinonimi": [
+    "ritenere",
+    "considerare",
+    "giudicare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Lo {reputo} una persona onesta.",
+    "Non {reputo} necessario rispondere.",
+    "È {reputato} un ottimo medico.",
+    "{Reputo} che sia giusto così.",
+    "Lo {reputano} colpevole."
+   ],
+   "sbagliate": [
+    "Lo reputo onesto: per me è un grande bugiardo.",
+    "Ho reputato il pane.",
+    "Il cane reputa la ciotola."
+   ]
+  },
+  {
+   "parola": "rimuginare",
+   "tipo": "verbo",
+   "definizione": "pensare e ripensare in modo ossessivo",
+   "definizione2": "rigirare un pensiero",
+   "sinonimi": [
+    "ripensare",
+    "arrovellarsi",
+    "tormentarsi"
+   ],
+   "contrari": [
+    "dimenticare"
+   ],
+   "frasi": [
+    "Continua a {rimuginare} sull'errore.",
+    "Non {rimuginare}: è passato.",
+    "{Rimugina} da giorni su quella frase.",
+    "{Rimuginare} non aiuta a dormire.",
+    "Ha {rimuginato} tutta la notte."
+   ],
+   "sbagliate": [
+    "Ha rimuginato sull'errore dimenticandolo subito.",
+    "Ho rimuginato la minestra.",
+    "Il gatto rimugina la coda."
+   ]
+  },
+  {
+   "parola": "ritenere",
+   "tipo": "verbo",
+   "definizione": "pensare, credere",
+   "definizione2": "anche: trattenere",
+   "sinonimi": [
+    "credere",
+    "reputare",
+    "considerare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Ritengo} che abbia ragione.",
+    "È {ritenuto} un esperto.",
+    "Lo {riteneva} responsabile.",
+    "{Ritieni} che sia possibile?",
+    "Non {ritengo} opportuno."
+   ],
+   "sbagliate": [
+    "Ritengo che abbia ragione: ha torto su tutto.",
+    "Ho ritenuto la pasta.",
+    "Il cane ritiene la palla nel prato."
+   ]
+  },
+  {
+   "parola": "scrutare",
+   "tipo": "verbo",
+   "definizione": "guardare con molta attenzione",
+   "definizione2": "osservare per capire",
+   "sinonimi": [
+    "osservare",
+    "esaminare",
+    "indagare"
+   ],
+   "contrari": [
+    "ignorare"
+   ],
+   "frasi": [
+    "{Scrutava} l'orizzonte.",
+    "Lo {scrutò} in silenzio.",
+    "{Scrutare} il cielo.",
+    "Il medico {scruta} la radiografia.",
+    "Il gatto {scruta} il giardino dalla finestra."
+   ],
+   "sbagliate": [
+    "Scrutava l'orizzonte a occhi chiusi, distratto.",
+    "Ho scrutato la pasta con il sugo.",
+    "Il cane scruta sul tetto."
+   ]
+  },
+  {
+   "parola": "soppesare",
+   "tipo": "verbo",
+   "definizione": "valutare attentamente",
+   "definizione2": "pesare con la mano",
+   "sinonimi": [
+    "valutare",
+    "ponderare",
+    "considerare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Soppesa} bene le parole.",
+    "Ha {soppesato} il melone.",
+    "{Soppesare} i pro e i contro.",
+    "Prima di parlare, {soppesa} le conseguenze.",
+    "{Soppesava} ogni possibilità."
+   ],
+   "sbagliate": [
+    "Ha soppesato le parole dicendo la prima cosa che gli veniva.",
+    "Ho soppesato la torta.",
+    "Il cane soppesa la ciotola sul tetto."
+   ]
+  },
+  {
+   "parola": "supporre",
+   "tipo": "verbo",
+   "definizione": "pensare che una cosa sia probabile",
+   "definizione2": "immaginare",
+   "sinonimi": [
+    "immaginare",
+    "ipotizzare",
+    "presumere"
+   ],
+   "contrari": [
+    "sapere",
+    "dimostrare"
+   ],
+   "frasi": [
+    "{Suppongo} che arriverà tardi.",
+    "{Supponiamo} che tu abbia ragione.",
+    "È lecito {supporre} che sia stanco.",
+    "Non avrei mai {supposto} una cosa simile.",
+    "{Supponevo} fosse così."
+   ],
+   "sbagliate": [
+    "Suppongo che sia vero: ne ho la prova certa e definitiva.",
+    "Ho supposto il pane.",
+    "Il cane suppone la palla."
+   ]
+  },
+  {
+   "parola": "vagliare",
+   "tipo": "verbo",
+   "definizione": "esaminare con cura per scegliere",
+   "definizione2": "valutare",
+   "sinonimi": [
+    "esaminare",
+    "valutare",
+    "selezionare"
+   ],
+   "contrari": [
+    "trascurare"
+   ],
+   "frasi": [
+    "Stiamo {vagliando} le candidature.",
+    "{Vagliare} tutte le ipotesi.",
+    "La proposta è stata {vagliata}.",
+    "Bisogna {vagliare} le fonti.",
+    "Ha {vagliato} ogni possibilità."
+   ],
+   "sbagliate": [
+    "Ha vagliato le candidature buttandole tutte senza leggerle.",
+    "Ho vagliato il caffè.",
+    "Il cane vaglia sul tetto."
+   ]
+  },
+  {
+   "parola": "presentire",
+   "tipo": "verbo",
+   "definizione": "sentire in anticipo che qualcosa succederà",
+   "definizione2": "avere un presentimento",
+   "sinonimi": [
+    "presagire",
+    "intuire",
+    "prevedere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Presentiva} che sarebbe successo qualcosa.",
+    "Ho {presentito} il pericolo.",
+    "Gli animali {presentono} il terremoto.",
+    "Come se avesse {presentito} la fine.",
+    "Il cane ha {presentito} il temporale."
+   ],
+   "sbagliate": [
+    "Ha presentito il passato.",
+    "Ho presentito la pasta con il formaggio.",
+    "Il cane presente la palla."
+   ]
+  },
+  {
+   "parola": "ravvisare",
+   "tipo": "verbo",
+   "definizione": "riconoscere, notare",
+   "definizione2": "individuare",
+   "sinonimi": [
+    "riconoscere",
+    "individuare",
+    "notare"
+   ],
+   "contrari": [
+    "ignorare"
+   ],
+   "frasi": [
+    "Il giudice non ha {ravvisato} alcun reato.",
+    "{Ravvisare} un errore.",
+    "Si {ravvisa} un miglioramento.",
+    "Ha {ravvisato} delle somiglianze.",
+    "Non {ravviso} motivi di preoccupazione."
+   ],
+   "sbagliate": [
+    "Ha ravvisato l'errore senza nemmeno guardare il foglio.",
+    "Ho ravvisato la torta.",
+    "Il cane ravvisa la coda."
+   ]
+  },
+  {
+   "parola": "afferrare",
+   "tipo": "verbo",
+   "definizione": "prendere con forza; anche: capire",
+   "definizione2": "cogliere",
+   "sinonimi": [
+    "prendere",
+    "capire",
+    "cogliere"
+   ],
+   "contrari": [
+    "lasciare",
+    "fraintendere"
+   ],
+   "frasi": [
+    "Ha {afferrato} la corda.",
+    "Non ho {afferrato} il concetto.",
+    "{Afferra} al volo!",
+    "{Afferrare} un'occasione.",
+    "Hai {afferrato} quello che intendo?"
+   ],
+   "sbagliate": [
+    "Ha afferrato il concetto: non ha capito assolutamente niente.",
+    "Ha afferrato la corda lasciandola cadere.",
+    "Ho afferrato la pasta con il pensiero."
+   ]
+  },
+  {
+   "parola": "apprendere",
+   "tipo": "verbo",
+   "definizione": "imparare; anche: venire a sapere",
+   "definizione2": "conoscere",
+   "sinonimi": [
+    "imparare",
+    "venire a sapere",
+    "scoprire"
+   ],
+   "contrari": [
+    "dimenticare",
+    "ignorare"
+   ],
+   "frasi": [
+    "Ho {appreso} la notizia dal giornale.",
+    "{Apprendere} una lingua.",
+    "I bambini {apprendono} giocando.",
+    "Ha voglia di {apprendere} cose nuove.",
+    "Ha {appreso} il mestiere dal padre."
+   ],
+   "sbagliate": [
+    "Ha appreso la lingua dimenticando ogni parola.",
+    "Ho appreso la pasta nell'acqua.",
+    "Il cane apprende la palla sul tetto."
+   ]
+  },
+  {
+   "parola": "astrarre",
+   "tipo": "verbo",
+   "definizione": "separare con il pensiero da ciò che è concreto",
+   "definizione2": "allontanarsi con la mente",
+   "sinonimi": [
+    "isolare",
+    "distrarsi",
+    "generalizzare"
+   ],
+   "contrari": [
+    "concretizzare"
+   ],
+   "frasi": [
+    "{Astrarre} un concetto.",
+    "Si {astrae} dal rumore e studia.",
+    "La matematica {astrae} dai casi concreti.",
+    "Riuscire ad {astrarre}.",
+    "{Astraendo} dai dettagli, il senso è chiaro."
+   ],
+   "sbagliate": [
+    "Ha astratto il concetto toccandolo con le mani.",
+    "Ho astratto la pasta.",
+    "Il cane astrae la ciotola."
+   ]
+  },
+  {
+   "parola": "captare",
+   "tipo": "verbo",
+   "definizione": "ricevere un segnale; anche: capire",
+   "definizione2": "cogliere",
+   "sinonimi": [
+    "ricevere",
+    "cogliere",
+    "percepire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La radio {capta} il segnale.",
+    "Ha {captato} il messaggio nascosto.",
+    "{Captare} una conversazione.",
+    "L'antenna {capta} i canali.",
+    "Il cane {capta} rumori lontani."
+   ],
+   "sbagliate": [
+    "La radio capta il segnale: non si sente niente.",
+    "Ho captato la pasta.",
+    "Il gatto capta sul tetto."
+   ]
+  },
+  {
+   "parola": "decifrare",
+   "tipo": "verbo",
+   "definizione": "capire una cosa difficile da leggere o capire",
+   "definizione2": "interpretare",
+   "sinonimi": [
+    "interpretare",
+    "tradurre",
+    "decodificare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Non riesco a {decifrare} la sua scrittura.",
+    "{Decifrare} un codice segreto.",
+    "Ha {decifrato} il messaggio.",
+    "È difficile {decifrare} le sue emozioni.",
+    "{Decifrare} un'antica scrittura."
+   ],
+   "sbagliate": [
+    "Ha decifrato il codice senza leggerlo e senza capirlo.",
+    "Ho decifrato la pasta.",
+    "Il cane decifra la ciotola."
+   ]
+  },
+  {
+   "parola": "discriminare",
+   "tipo": "verbo",
+   "definizione": "trattare in modo ingiusto; anche: distinguere",
+   "definizione2": "separare",
+   "sinonimi": [
+    "distinguere",
+    "emarginare",
+    "escludere"
+   ],
+   "contrari": [
+    "includere",
+    "uguagliare"
+   ],
+   "frasi": [
+    "Non si deve {discriminare} nessuno.",
+    "Il cane impara a {discriminare} due suoni.",
+    "Ha {discriminato} i candidati.",
+    "{Discriminare} per il colore della pelle è reato.",
+    "Saper {discriminare} il vero dal falso."
+   ],
+   "sbagliate": [
+    "Ha discriminato tutti trattandoli in modo uguale e giusto.",
+    "Ho discriminato la torta.",
+    "Il cane discrimina la ciotola sul tetto."
+   ]
+  },
+  {
+   "parola": "focalizzare",
+   "tipo": "verbo",
+   "definizione": "concentrare l'attenzione su un punto",
+   "definizione2": "mettere a fuoco",
+   "sinonimi": [
+    "concentrare",
+    "mettere a fuoco",
+    "centrare"
+   ],
+   "contrari": [
+    "disperdere"
+   ],
+   "frasi": [
+    "{Focalizza} l'attenzione sul problema.",
+    "Ha {focalizzato} il punto chiave.",
+    "{Focalizzare} un obiettivo.",
+    "La lezione si {focalizza} sul cognitivismo.",
+    "{Focalizzarsi} sugli esami."
+   ],
+   "sbagliate": [
+    "Ha focalizzato l'attenzione pensando a mille cose diverse.",
+    "Ho focalizzato la pasta.",
+    "Il cane focalizza la coda."
+   ]
+  },
+  {
+   "parola": "interiorizzare",
+   "tipo": "verbo",
+   "definizione": "fare proprie regole o valori",
+   "definizione2": "assorbire dentro di sé",
+   "sinonimi": [
+    "assimilare",
+    "fare proprio"
+   ],
+   "contrari": [
+    "rifiutare"
+   ],
+   "frasi": [
+    "I bambini {interiorizzano} le regole.",
+    "Ha {interiorizzato} la paura.",
+    "{Interiorizzare} i valori.",
+    "Le norme vengono {interiorizzate}.",
+    "Ha {interiorizzato} la critica."
+   ],
+   "sbagliate": [
+    "Ha interiorizzato le regole ignorandole tutte.",
+    "Ho interiorizzato la torta nel frigo.",
+    "Il cane interiorizza la palla."
+   ]
+  },
+  {
+   "parola": "metabolizzare",
+   "tipo": "verbo",
+   "definizione": "digerire; anche: accettare un fatto",
+   "definizione2": "elaborare",
+   "sinonimi": [
+    "digerire",
+    "elaborare",
+    "accettare"
+   ],
+   "contrari": [
+    "rifiutare"
+   ],
+   "frasi": [
+    "Ci vuole tempo per {metabolizzare} un lutto.",
+    "Il corpo {metabolizza} gli zuccheri.",
+    "Non ha ancora {metabolizzato} la notizia.",
+    "{Metabolizzare} un dolore.",
+    "Il fegato {metabolizza} l'alcol."
+   ],
+   "sbagliate": [
+    "Ha metabolizzato la notizia: non riesce ad accettarla per niente.",
+    "Ho metabolizzato il quadro alla parete.",
+    "Il cane metabolizza la cuccia."
+   ]
+  },
+  {
+   "parola": "rievocare",
+   "tipo": "verbo",
+   "definizione": "ricordare, far tornare alla memoria",
+   "definizione2": "richiamare",
+   "sinonimi": [
+    "ricordare",
+    "richiamare",
+    "rammentare"
+   ],
+   "contrari": [
+    "dimenticare"
+   ],
+   "frasi": [
+    "{Rievocare} i vecchi tempi.",
+    "Una canzone che {rievoca} l'estate.",
+    "Ha {rievocato} la sua infanzia.",
+    "{Rievocare} un evento storico.",
+    "Quel profumo mi {rievoca} la nonna."
+   ],
+   "sbagliate": [
+    "Ha rievocato i vecchi tempi senza ricordare niente.",
+    "Ho rievocato la pasta.",
+    "Il cane rievoca la palla sul tetto."
+   ]
+  },
+  {
+   "parola": "sondare",
+   "tipo": "verbo",
+   "definizione": "esplorare, cercare di capire",
+   "definizione2": "indagare",
+   "sinonimi": [
+    "esplorare",
+    "indagare",
+    "esaminare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Sondare} il terreno.",
+    "Ha {sondato} le sue intenzioni.",
+    "{Sondare} l'opinione pubblica.",
+    "Un sottomarino {sonda} gli abissi.",
+    "{Sondare} l'animo umano."
+   ],
+   "sbagliate": [
+    "Ha sondato le sue intenzioni senza chiedere né osservare niente.",
+    "Ho sondato la pasta.",
+    "Il cane sonda la coda."
+   ]
+  },
+  {
+   "parola": "teorizzare",
+   "tipo": "verbo",
+   "definizione": "formulare una teoria",
+   "definizione2": "spiegare con una teoria",
+   "sinonimi": [
+    "formulare",
+    "ipotizzare",
+    "elaborare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Freud {teorizzò} l'inconscio.",
+    "Ha {teorizzato} un nuovo modello.",
+    "{Teorizzare} una legge.",
+    "Piaget ha {teorizzato} gli stadi dello sviluppo.",
+    "È facile {teorizzare}, difficile fare."
+   ],
+   "sbagliate": [
+    "Ha teorizzato la legge senza pensare ad alcuna idea.",
+    "Ho teorizzato la pasta.",
+    "Il cane teorizza la ciotola."
+   ]
+  },
+  {
+   "parola": "reprimere",
+   "tipo": "verbo",
+   "definizione": "soffocare, fermare con la forza",
+   "definizione2": "trattenere",
+   "sinonimi": [
+    "soffocare",
+    "trattenere",
+    "sedare"
+   ],
+   "contrari": [
+    "liberare",
+    "esprimere"
+   ],
+   "frasi": [
+    "{Reprimere} la rabbia.",
+    "La polizia ha {represso} la protesta.",
+    "Non {reprimere} le emozioni.",
+    "Ha {represso} un sorriso.",
+    "Un desiderio {represso}."
+   ],
+   "sbagliate": [
+    "Ha represso la rabbia urlando e sfogandosi con tutti.",
+    "Ho represso la pasta.",
+    "Il cane reprime la palla."
+   ]
+  },
+  {
+   "parola": "rimuovere",
+   "tipo": "verbo",
+   "definizione": "togliere; in psicologia: spingere un ricordo nell'inconscio",
+   "definizione2": "dimenticare",
+   "sinonimi": [
+    "togliere",
+    "eliminare",
+    "dimenticare"
+   ],
+   "contrari": [
+    "ricordare",
+    "rimettere"
+   ],
+   "frasi": [
+    "{Rimuovere} un ostacolo.",
+    "Ha {rimosso} quel ricordo doloroso.",
+    "{Rimuovi} il file.",
+    "L'auto è stata {rimossa}.",
+    "Freud: si {rimuove} ciò che fa soffrire."
+   ],
+   "sbagliate": [
+    "Ha rimosso il ricordo: lo ricorda in ogni dettaglio ogni giorno.",
+    "Ho rimosso la pasta nel piatto per mangiarla.",
+    "Il cane rimuove sul tetto."
+   ]
+  },
+  {
+   "parola": "sublimare",
+   "tipo": "verbo",
+   "definizione": "trasformare un impulso in un'attività nobile",
+   "definizione2": "rendere più elevato",
+   "sinonimi": [
+    "nobilitare",
+    "elevare",
+    "trasformare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Secondo Freud, l'artista {sublima} le pulsioni.",
+    "{Sublimare} la rabbia nello sport.",
+    "Ha {sublimato} il dolore in poesia.",
+    "{Sublimare} un desiderio.",
+    "Il ghiaccio secco {sublima}."
+   ],
+   "sbagliate": [
+    "Ha sublimato la rabbia picchiando tutti.",
+    "Ho sublimato la pasta.",
+    "Il cane sublima la palla."
+   ]
+  },
+  {
+   "parola": "razionalizzare",
+   "tipo": "verbo",
+   "definizione": "trovare scuse logiche; anche: organizzare meglio",
+   "definizione2": "rendere razionale",
+   "sinonimi": [
+    "giustificare",
+    "organizzare",
+    "ottimizzare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Razionalizzare} le spese.",
+    "Ha {razionalizzato} il suo fallimento.",
+    "{Razionalizzare} il lavoro.",
+    "Cerca di {razionalizzare} la paura.",
+    "Un sistema {razionalizzato}."
+   ],
+   "sbagliate": [
+    "Ha razionalizzato le spese sprecando tutto senza ordine.",
+    "Ho razionalizzato la pasta.",
+    "Il cane razionalizza la palla."
+   ]
+  },
+  {
+   "parola": "proiettare",
+   "tipo": "verbo",
+   "definizione": "mandare un'immagine su uno schermo; in psicologia: attribuire agli altri i propri sentimenti",
+   "definizione2": "lanciare",
+   "sinonimi": [
+    "lanciare",
+    "attribuire",
+    "trasmettere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Proiettare} un film.",
+    "{Proietta} sugli altri le sue paure.",
+    "La lampada {proietta} un'ombra.",
+    "{Proiettare} le slide.",
+    "Un sogno {proiettato} nel futuro."
+   ],
+   "sbagliate": [
+    "Ha proiettato il film spegnendo il proiettore.",
+    "Ho proiettato la pasta.",
+    "Il cane proietta sul tetto la ciotola dal giardino a occhi chiusi."
+   ]
+  },
+  {
+   "parola": "contestualizzare",
+   "tipo": "verbo",
+   "definizione": "mettere un fatto nel suo contesto",
+   "definizione2": "collocare",
+   "sinonimi": [
+    "inquadrare",
+    "collocare",
+    "situare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Bisogna {contestualizzare} la frase.",
+    "{Contestualizzare} un evento storico.",
+    "Ha {contestualizzato} le sue parole.",
+    "Senza {contestualizzare} non si capisce.",
+    "{Contestualizzare} la scoperta."
+   ],
+   "sbagliate": [
+    "Ha contestualizzato la frase togliendola dal suo contesto.",
+    "Ho contestualizzato la pasta.",
+    "Il cane contestualizza la ciotola."
+   ]
+  },
+  {
+   "parola": "categorizzare",
+   "tipo": "verbo",
+   "definizione": "mettere in categorie",
+   "definizione2": "classificare",
+   "sinonimi": [
+    "classificare",
+    "ordinare",
+    "catalogare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La mente tende a {categorizzare}.",
+    "{Categorizzare} i dati.",
+    "Ha {categorizzato} i libri.",
+    "I bambini imparano a {categorizzare}.",
+    "{Categorizzare} le persone è rischioso."
+   ],
+   "sbagliate": [
+    "Ha categorizzato i libri mettendoli a caso, senza nessun ordine.",
+    "Ho categorizzato la pasta.",
+    "Il cane categorizza la palla."
+   ]
+  },
+  {
+   "parola": "rielaborare",
+   "tipo": "verbo",
+   "definizione": "elaborare di nuovo, trasformare",
+   "definizione2": "ripensare",
+   "sinonimi": [
+    "rifare",
+    "rivedere",
+    "trasformare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Rielabora} gli appunti con parole tue.",
+    "Ha {rielaborato} il dolore.",
+    "{Rielaborare} un testo.",
+    "Il sogno {rielabora} le esperienze.",
+    "Una canzone {rielaborata}."
+   ],
+   "sbagliate": [
+    "Ha rielaborato gli appunti copiandoli identici.",
+    "Ho rielaborato la pasta.",
+    "Il cane rielabora sul tetto."
+   ]
+  },
+  {
+   "parola": "codificare",
+   "tipo": "verbo",
+   "definizione": "trasformare informazioni in un codice",
+   "definizione2": "registrare in memoria",
+   "sinonimi": [
+    "cifrare",
+    "trasformare",
+    "registrare"
+   ],
+   "contrari": [
+    "decifrare"
+   ],
+   "frasi": [
+    "Il cervello {codifica} le informazioni.",
+    "{Codificare} un messaggio.",
+    "Le regole sono {codificate} nella legge.",
+    "{Codificare} in memoria.",
+    "Un messaggio {codificato}."
+   ],
+   "sbagliate": [
+    "Ha codificato il messaggio lasciandolo in chiaro, leggibile da tutti.",
+    "Ho codificato la pasta.",
+    "Il cane codifica la coda."
+   ]
+  },
+  {
+   "parola": "immagazzinare",
+   "tipo": "verbo",
+   "definizione": "mettere in magazzino; anche: conservare in memoria",
+   "definizione2": "accumulare",
+   "sinonimi": [
+    "conservare",
+    "accumulare",
+    "depositare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La memoria {immagazzina} i ricordi.",
+    "{Immagazzinare} il grano.",
+    "Ha {immagazzinato} molte informazioni.",
+    "Il corpo {immagazzina} grasso.",
+    "{Immagazzinare} energia."
+   ],
+   "sbagliate": [
+    "Ha immagazzinato il grano buttandolo via tutto.",
+    "Ho immagazzinato un'idea in tasca.",
+    "Il cane immagazzina la coda."
+   ]
+  },
+  {
+   "parola": "recuperare",
+   "tipo": "verbo",
+   "definizione": "riprendere ciò che si era perso",
+   "definizione2": "recuperare dalla memoria",
+   "sinonimi": [
+    "riprendere",
+    "ritrovare",
+    "ricuperare"
+   ],
+   "contrari": [
+    "perdere"
+   ],
+   "frasi": [
+    "{Recuperare} un ricordo.",
+    "Ha {recuperato} le forze.",
+    "{Recupera} l'esame a settembre.",
+    "Hanno {recuperato} il portafoglio.",
+    "{Recuperare} il tempo perduto."
+   ],
+   "sbagliate": [
+    "Ha recuperato il portafoglio perdendolo per sempre.",
+    "Ho recuperato la pasta.",
+    "Il cane recupera sul tetto."
+   ]
+  },
+  {
+   "parola": "distogliere",
+   "tipo": "verbo",
+   "definizione": "allontanare, deviare",
+   "definizione2": "far cambiare direzione",
+   "sinonimi": [
+    "allontanare",
+    "deviare",
+    "distrarre"
+   ],
+   "contrari": [
+    "concentrare"
+   ],
+   "frasi": [
+    "{Distogliere} lo sguardo.",
+    "Niente può {distoglierlo} dallo studio.",
+    "Ha {distolto} l'attenzione.",
+    "{Distogliere} qualcuno da un'idea.",
+    "Non {distogliere} gli occhi dalla strada."
+   ],
+   "sbagliate": [
+    "Ha distolto lo sguardo fissandolo intensamente.",
+    "Ho distolto la pasta.",
+    "Il cane distoglie la palla."
+   ]
+  },
+  {
+   "parola": "estrapolare",
+   "tipo": "verbo",
+   "definizione": "tirare fuori da un contesto",
+   "definizione2": "prevedere da dati noti",
+   "sinonimi": [
+    "ricavare",
+    "estrarre",
+    "dedurre"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Hanno {estrapolato} una frase dal discorso.",
+    "{Estrapolare} i dati.",
+    "Non si può {estrapolare} una regola da un solo caso.",
+    "Una citazione {estrapolata}.",
+    "{Estrapolare} un trend."
+   ],
+   "sbagliate": [
+    "Ha estrapolato la frase lasciandola esattamente dov'era nel testo.",
+    "Ho estrapolato la pasta.",
+    "Il cane estrapola la ciotola."
+   ]
+  },
+  {
+   "parola": "inquadrare",
+   "tipo": "verbo",
+   "definizione": "mettere in un quadro; anche: capire e collocare",
+   "definizione2": "definire",
+   "sinonimi": [
+    "collocare",
+    "inserire",
+    "definire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Inquadrare} il problema.",
+    "La telecamera lo {inquadra}.",
+    "È difficile {inquadrarlo}.",
+    "{Inquadrare} storicamente un autore.",
+    "Ha {inquadrato} bene la situazione."
+   ],
+   "sbagliate": [
+    "Ha inquadrato bene il problema senza capirne niente.",
+    "Ho inquadrato la pasta.",
+    "Il cane inquadra la palla."
+   ]
+  }
+ ]
+}

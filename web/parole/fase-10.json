@@ -1,0 +1,1254 @@
+{
+ "fase": 10,
+ "titolo": "Parole da libro 10 – ricerca e scienza",
+ "parole": [
+  {
+   "parola": "anomalia",
+   "tipo": "nome",
+   "definizione": "cosa che non è normale",
+   "definizione2": "eccezione rispetto alla regola",
+   "sinonimi": [
+    "irregolarità",
+    "stranezza",
+    "eccezione"
+   ],
+   "contrari": [
+    "normalità",
+    "regolarità"
+   ],
+   "frasi": [
+    "Il medico ha trovato un'{anomalia} nel sangue.",
+    "C'è un'{anomalia} nei dati.",
+    "Un'{anomalia} del motore.",
+    "Le {anomalie} vanno spiegate.",
+    "Un caldo così a dicembre è un'{anomalia}."
+   ],
+   "sbagliate": [
+    "È un'anomalia: succede ogni giorno a tutti, è normalissimo.",
+    "Ho mangiato un'anomalia al forno.",
+    "L'anomalia è il nome di un fiore."
+   ]
+  },
+  {
+   "parola": "approccio",
+   "tipo": "nome",
+   "definizione": "modo di affrontare un problema",
+   "definizione2": "punto di partenza per studiare qualcosa",
+   "sinonimi": [
+    "metodo",
+    "impostazione",
+    "prospettiva"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'{approccio} comportamentista studia solo ciò che si vede.",
+    "Serve un {approccio} diverso.",
+    "Ha un {approccio} pratico allo studio.",
+    "L'{approccio} bio-psico-sociale.",
+    "Ogni scuola ha il suo {approccio}."
+   ],
+   "sbagliate": [
+    "L'approccio è un tipo di barca.",
+    "Ho bevuto un approccio caldo.",
+    "L'approccio vola sul tetto."
+   ]
+  },
+  {
+   "parola": "assunto",
+   "tipo": "nome",
+   "definizione": "idea di partenza data per vera",
+   "definizione2": "tesi che si vuole dimostrare",
+   "sinonimi": [
+    "premessa",
+    "presupposto",
+    "tesi"
+   ],
+   "contrari": [
+    "conclusione"
+   ],
+   "frasi": [
+    "L'{assunto} di base è che la mente funzioni come un computer.",
+    "Partiamo da un {assunto} sbagliato.",
+    "Il suo {assunto} non è dimostrato.",
+    "Gli {assunti} del comportamentismo.",
+    "Questo {assunto} va verificato."
+   ],
+   "sbagliate": [
+    "L'assunto è il nuovo dipendente che ha firmato ieri, e basta.",
+    "Ho mangiato un assunto.",
+    "L'assunto miagola."
+   ]
+  },
+  {
+   "parola": "attendibilità",
+   "tipo": "nome",
+   "definizione": "quanto una cosa è credibile",
+   "definizione2": "affidabilità di una fonte o di una misura",
+   "sinonimi": [
+    "credibilità",
+    "affidabilità"
+   ],
+   "contrari": [
+    "inattendibilità"
+   ],
+   "frasi": [
+    "Verifica l'{attendibilità} della fonte.",
+    "L'{attendibilità} del test è alta.",
+    "Dubito dell'{attendibilità} del testimone.",
+    "L'{attendibilità} dei dati.",
+    "Un sito senza {attendibilità}."
+   ],
+   "sbagliate": [
+    "La notizia ha grande attendibilità: l'ha inventata uno sconosciuto per scherzo.",
+    "L'attendibilità è una tenda.",
+    "Ho cucinato l'attendibilità."
+   ]
+  },
+  {
+   "parola": "campione",
+   "tipo": "nome",
+   "definizione": "gruppo scelto per rappresentarne uno più grande",
+   "definizione2": "anche: chi vince una gara",
+   "sinonimi": [
+    "esempio",
+    "gruppo",
+    "vincitore"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {campione} era di cento studenti.",
+    "Un {campione} rappresentativo.",
+    "Ho fatto l'analisi su un {campione} di sangue.",
+    "È {campione} del mondo di nuoto.",
+    "Il {campione} è troppo piccolo."
+   ],
+   "sbagliate": [
+    "Il campione è il campo dove crescono le patate.",
+    "Ho bevuto un campione di gomma.",
+    "Il campione è una campana grande."
+   ]
+  },
+  {
+   "parola": "casistica",
+   "tipo": "nome",
+   "definizione": "insieme di casi studiati",
+   "definizione2": "elenco di esempi possibili",
+   "sinonimi": [
+    "casi",
+    "esempi",
+    "raccolta"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {casistica} clinica è ampia.",
+    "Su una {casistica} di mille pazienti.",
+    "La {casistica} mostra pochi errori.",
+    "Una {casistica} di incidenti.",
+    "Studiare la {casistica}."
+   ],
+   "sbagliate": [
+    "La casistica è una piccola casa.",
+    "Ho mangiato una casistica.",
+    "La casistica vola."
+   ]
+  },
+  {
+   "parola": "causalità",
+   "tipo": "nome",
+   "definizione": "rapporto di causa ed effetto",
+   "definizione2": "legame per cui una cosa provoca l'altra",
+   "sinonimi": [
+    "causa",
+    "nesso causale"
+   ],
+   "contrari": [
+    "casualità"
+   ],
+   "frasi": [
+    "Correlazione non vuol dire {causalità}.",
+    "Dimostrare la {causalità} è difficile.",
+    "La {causalità} tra fumo e tumore.",
+    "Un rapporto di {causalità}.",
+    "L'esperimento serve a provare la {causalità}."
+   ],
+   "sbagliate": [
+    "L'ho incontrato per causalità, per puro caso.",
+    "La causalità è una casa.",
+    "Ho mangiato la causalità."
+   ]
+  },
+  {
+   "parola": "classificazione",
+   "tipo": "nome",
+   "definizione": "divisione in gruppi",
+   "definizione2": "ordine per categorie",
+   "sinonimi": [
+    "suddivisione",
+    "ordinamento",
+    "catalogazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {classificazione} degli animali.",
+    "Una {classificazione} dei disturbi mentali.",
+    "La {classificazione} finale della gara.",
+    "Fare una {classificazione}.",
+    "La {classificazione} dei libri in biblioteca."
+   ],
+   "sbagliate": [
+    "La classificazione è una classe di scuola.",
+    "Ho bevuto una classificazione.",
+    "La classificazione abbaia."
+   ]
+  },
+  {
+   "parola": "confutazione",
+   "tipo": "nome",
+   "definizione": "dimostrazione che un'idea è falsa",
+   "definizione2": "risposta che smonta una tesi",
+   "sinonimi": [
+    "smentita",
+    "obiezione"
+   ],
+   "contrari": [
+    "conferma",
+    "dimostrazione"
+   ],
+   "frasi": [
+    "La {confutazione} della teoria.",
+    "Una {confutazione} convincente.",
+    "Chomsky scrisse una {confutazione} di Skinner.",
+    "Non c'è {confutazione} possibile.",
+    "La {confutazione} arriva dai dati."
+   ],
+   "sbagliate": [
+    "La confutazione ha confermato che la teoria era vera.",
+    "La confutazione è una confezione regalo.",
+    "Ho mangiato la confutazione."
+   ]
+  },
+  {
+   "parola": "congettura",
+   "tipo": "nome",
+   "definizione": "idea non ancora provata",
+   "definizione2": "supposizione",
+   "sinonimi": [
+    "supposizione",
+    "ipotesi",
+    "presunzione"
+   ],
+   "contrari": [
+    "certezza",
+    "prova"
+   ],
+   "frasi": [
+    "È solo una {congettura}.",
+    "Facciamo una {congettura}.",
+    "Le {congetture} vanno verificate.",
+    "Una {congettura} matematica.",
+    "Senza prove restano {congetture}."
+   ],
+   "sbagliate": [
+    "È una congettura: è stata provata da mille esperimenti.",
+    "La congettura è una cintura.",
+    "Ho comprato una congettura."
+   ]
+  },
+  {
+   "parola": "costrutto",
+   "tipo": "nome",
+   "definizione": "concetto creato per spiegare qualcosa che non si vede",
+   "definizione2": "idea teorica",
+   "sinonimi": [
+    "concetto",
+    "costruzione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'intelligenza è un {costrutto}.",
+    "Misurare un {costrutto} è difficile.",
+    "Il {costrutto} di personalità.",
+    "Un {costrutto} teorico.",
+    "I {costrutti} della psicologia."
+   ],
+   "sbagliate": [
+    "Il costrutto è un palazzo costruito ieri.",
+    "Ho mangiato un costrutto.",
+    "Il costrutto vola."
+   ]
+  },
+  {
+   "parola": "corollario",
+   "tipo": "nome",
+   "definizione": "conseguenza che deriva da un'altra affermazione",
+   "definizione2": "cosa che segue naturalmente da un'altra",
+   "sinonimi": [
+    "conseguenza",
+    "deduzione",
+    "appendice"
+   ],
+   "contrari": [
+    "premessa"
+   ],
+   "frasi": [
+    "Questo è un {corollario} del teorema.",
+    "Il traffico è il {corollario} delle vacanze.",
+    "Come {corollario}, bisogna cambiare le regole.",
+    "Le polemiche sono un {corollario} inevitabile.",
+    "Un {corollario} della teoria di Darwin."
+   ],
+   "sbagliate": [
+    "Il corollario è la premessa da cui parte tutto il ragionamento.",
+    "Il corollario è una collana di corallo.",
+    "Ho mangiato un corollario."
+   ]
+  },
+  {
+   "parola": "deduzione",
+   "tipo": "nome",
+   "definizione": "conclusione ricavata da regole generali",
+   "definizione2": "ragionamento dal generale al particolare",
+   "sinonimi": [
+    "conclusione",
+    "inferenza"
+   ],
+   "contrari": [
+    "induzione"
+   ],
+   "frasi": [
+    "Una {deduzione} logica.",
+    "Sherlock Holmes è famoso per le sue {deduzioni}.",
+    "Per {deduzione} capisco che è uscito.",
+    "Una {deduzione} sbagliata.",
+    "La {deduzione} parte da una regola."
+   ],
+   "sbagliate": [
+    "La deduzione è un'azione da duchi.",
+    "Ho comprato una deduzione.",
+    "La deduzione abbaia."
+   ]
+  },
+  {
+   "parola": "dicotomia",
+   "tipo": "nome",
+   "definizione": "divisione in due parti opposte",
+   "definizione2": "contrapposizione netta",
+   "sinonimi": [
+    "divisione",
+    "contrapposizione",
+    "dualismo"
+   ],
+   "contrari": [
+    "unità"
+   ],
+   "frasi": [
+    "La {dicotomia} mente-corpo.",
+    "La {dicotomia} natura-cultura.",
+    "Una {dicotomia} troppo semplice.",
+    "Superare la {dicotomia}.",
+    "La {dicotomia} tra bene e male."
+   ],
+   "sbagliate": [
+    "La dicotomia è un'operazione al dito.",
+    "Ho mangiato una dicotomia.",
+    "La dicotomia vola."
+   ]
+  },
+  {
+   "parola": "empirico",
+   "tipo": "aggettivo",
+   "definizione": "basato sull'esperienza e sull'osservazione",
+   "definizione2": "pratico, non teorico",
+   "sinonimi": [
+    "sperimentale",
+    "pratico"
+   ],
+   "contrari": [
+    "teorico",
+    "astratto"
+   ],
+   "frasi": [
+    "Un metodo {empirico}.",
+    "Servono prove {empiriche}.",
+    "La psicologia è una scienza {empirica}.",
+    "Un approccio {empirico}.",
+    "I dati {empirici}."
+   ],
+   "sbagliate": [
+    "È una prova empirica: nessuno l'ha mai osservata né misurata.",
+    "Ho bevuto un tè empirico.",
+    "Il cane empirico vola."
+   ]
+  },
+  {
+   "parola": "euristica",
+   "tipo": "nome",
+   "definizione": "scorciatoia mentale per decidere in fretta",
+   "definizione2": "metodo pratico per trovare soluzioni",
+   "sinonimi": [
+    "scorciatoia",
+    "strategia"
+   ],
+   "contrari": [
+    "algoritmo"
+   ],
+   "frasi": [
+    "Usiamo {euristiche} ogni giorno.",
+    "L'{euristica} della disponibilità.",
+    "Un'{euristica} veloce ma imprecisa.",
+    "Le {euristiche} portano a errori.",
+    "Una regola {euristica}."
+   ],
+   "sbagliate": [
+    "L'euristica è un tipo di moneta europea.",
+    "Ho mangiato un'euristica.",
+    "L'euristica abbaia."
+   ]
+  },
+  {
+   "parola": "evidenza",
+   "tipo": "nome",
+   "definizione": "cosa chiara; anche: prova",
+   "definizione2": "dato che dimostra qualcosa",
+   "sinonimi": [
+    "prova",
+    "chiarezza",
+    "dato"
+   ],
+   "contrari": [
+    "dubbio"
+   ],
+   "frasi": [
+    "Le {evidenze} scientifiche.",
+    "Mettere in {evidenza}.",
+    "Contro ogni {evidenza}.",
+    "Un'{evidenza} chiara.",
+    "Una medicina basata sulle {evidenze}."
+   ],
+   "sbagliate": [
+    "Mettere in evidenza vuol dire nascondere.",
+    "L'evidenza è una veste.",
+    "Ho cucinato l'evidenza."
+   ]
+  },
+  {
+   "parola": "fenomeno",
+   "tipo": "nome",
+   "definizione": "fatto che si può osservare",
+   "definizione2": "anche: persona eccezionale",
+   "sinonimi": [
+    "fatto",
+    "evento",
+    "manifestazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {fenomeno} phi.",
+    "Un {fenomeno} naturale.",
+    "Il {fenomeno} della migrazione.",
+    "Studiare un {fenomeno}.",
+    "È un {fenomeno} nel calcio."
+   ],
+   "sbagliate": [
+    "Il fenomeno è un tipo di fieno.",
+    "Ho mangiato un fenomeno.",
+    "Il fenomeno è una nave."
+   ]
+  },
+  {
+   "parola": "generalizzazione",
+   "tipo": "nome",
+   "definizione": "estendere a tutti quello che vale per alcuni",
+   "definizione2": "conclusione generale",
+   "sinonimi": [
+    "estensione",
+    "astrazione"
+   ],
+   "contrari": [
+    "particolare"
+   ],
+   "frasi": [
+    "Attento alle {generalizzazioni}.",
+    "Una {generalizzazione} sbagliata.",
+    "La {generalizzazione} dello stimolo.",
+    "Dai dati non si può fare una {generalizzazione}.",
+    "Una {generalizzazione} affrettata."
+   ],
+   "sbagliate": [
+    "La generalizzazione è un generale dell'esercito.",
+    "Ho bevuto una generalizzazione.",
+    "La generalizzazione vola."
+   ]
+  },
+  {
+   "parola": "induzione",
+   "tipo": "nome",
+   "definizione": "ragionamento dai casi particolari alla regola",
+   "definizione2": "conclusione generale da esempi",
+   "sinonimi": [
+    "generalizzazione",
+    "inferenza"
+   ],
+   "contrari": [
+    "deduzione"
+   ],
+   "frasi": [
+    "Per {induzione} si arriva a una regola.",
+    "L'{induzione} parte dai fatti.",
+    "Il metodo dell'{induzione}.",
+    "Un ragionamento per {induzione}.",
+    "L'{induzione} non è sempre sicura."
+   ],
+   "sbagliate": [
+    "L'induzione è un tipo di indumento.",
+    "Ho mangiato un'induzione.",
+    "L'induzione abbaia."
+   ]
+  },
+  {
+   "parola": "inferenza",
+   "tipo": "nome",
+   "definizione": "conclusione ricavata da informazioni",
+   "definizione2": "ragionamento",
+   "sinonimi": [
+    "deduzione",
+    "conclusione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un'{inferenza} logica.",
+    "Dai dati si fa un'{inferenza}.",
+    "L'{inferenza} statistica.",
+    "Le {inferenze} inconsce della percezione.",
+    "Un'{inferenza} sbagliata."
+   ],
+   "sbagliate": [
+    "L'inferenza è un'interferenza della radio.",
+    "Ho bevuto un'inferenza.",
+    "L'inferenza miagola."
+   ]
+  },
+  {
+   "parola": "metodologia",
+   "tipo": "nome",
+   "definizione": "insieme dei metodi usati",
+   "definizione2": "studio dei metodi",
+   "sinonimi": [
+    "metodo",
+    "procedura"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {metodologia} della ricerca.",
+    "Una {metodologia} rigorosa.",
+    "Cambiare {metodologia}.",
+    "La {metodologia} sperimentale.",
+    "Un corso di {metodologia}."
+   ],
+   "sbagliate": [
+    "La metodologia è lo studio dei metalli.",
+    "Ho mangiato una metodologia.",
+    "La metodologia vola."
+   ]
+  },
+  {
+   "parola": "nozione",
+   "tipo": "nome",
+   "definizione": "conoscenza di base",
+   "definizione2": "concetto",
+   "sinonimi": [
+    "conoscenza",
+    "concetto",
+    "idea"
+   ],
+   "contrari": [
+    "ignoranza"
+   ],
+   "frasi": [
+    "Ho qualche {nozione} di inglese.",
+    "Le {nozioni} di base.",
+    "Perdere la {nozione} del tempo.",
+    "Una {nozione} importante.",
+    "Imparare {nozioni} a memoria non basta."
+   ],
+   "sbagliate": [
+    "La nozione è una nazione.",
+    "Ho comprato una nozione.",
+    "La nozione vola."
+   ]
+  },
+  {
+   "parola": "oggettività",
+   "tipo": "nome",
+   "definizione": "giudicare senza farsi influenzare",
+   "definizione2": "qualità di ciò che è uguale per tutti",
+   "sinonimi": [
+    "imparzialità",
+    "neutralità"
+   ],
+   "contrari": [
+    "soggettività"
+   ],
+   "frasi": [
+    "La scienza cerca l'{oggettività}.",
+    "Giudicare con {oggettività}.",
+    "L'{oggettività} dei dati.",
+    "Manca di {oggettività}.",
+    "L'{oggettività} è difficile."
+   ],
+   "sbagliate": [
+    "Ha giudicato con oggettività, favorendo il suo amico.",
+    "L'oggettività è un oggetto.",
+    "Ho mangiato l'oggettività."
+   ]
+  },
+  {
+   "parola": "postulato",
+   "tipo": "nome",
+   "definizione": "affermazione accettata senza dimostrazione",
+   "definizione2": "principio di partenza",
+   "sinonimi": [
+    "assioma",
+    "principio",
+    "presupposto"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {postulato} di Euclide.",
+    "Un {postulato} della teoria.",
+    "Partiamo da un {postulato}.",
+    "I {postulati} della Gestalt.",
+    "Un {postulato} non si dimostra."
+   ],
+   "sbagliate": [
+    "Il postulato è un posto auto.",
+    "Ho bevuto un postulato.",
+    "Il postulato abbaia."
+   ]
+  },
+  {
+   "parola": "parsimonia",
+   "tipo": "nome",
+   "definizione": "usare il minimo necessario",
+   "definizione2": "in scienza: preferire la spiegazione più semplice",
+   "sinonimi": [
+    "risparmio",
+    "economia",
+    "moderazione"
+   ],
+   "contrari": [
+    "spreco",
+    "prodigalità"
+   ],
+   "frasi": [
+    "Usa il sale con {parsimonia}.",
+    "Il principio di {parsimonia} chiede spiegazioni semplici.",
+    "Spende con {parsimonia}.",
+    "Parla con {parsimonia}.",
+    "La {parsimonia} della nonna."
+   ],
+   "sbagliate": [
+    "Con parsimonia ha speso tutto lo stipendio in un giorno.",
+    "La parsimonia è un tipo di parmigiano.",
+    "Ho bevuto una parsimonia."
+   ]
+  },
+  {
+   "parola": "protocollo",
+   "tipo": "nome",
+   "definizione": "insieme di regole precise da seguire",
+   "definizione2": "anche: registro ufficiale dei documenti",
+   "sinonimi": [
+    "regolamento",
+    "procedura",
+    "registro"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {protocollo} sperimentale va rispettato.",
+    "Il {protocollo} di sicurezza.",
+    "La lettera ha un numero di {protocollo}.",
+    "Un {protocollo} per le cure.",
+    "Il {protocollo} di Kyoto."
+   ],
+   "sbagliate": [
+    "Il protocollo è un collo lungo.",
+    "Ho mangiato un protocollo.",
+    "Il protocollo abbaia."
+   ]
+  },
+  {
+   "parola": "quantitativo",
+   "tipo": "aggettivo",
+   "definizione": "che riguarda la quantità, i numeri",
+   "definizione2": "misurabile in numeri",
+   "sinonimi": [
+    "numerico",
+    "misurabile"
+   ],
+   "contrari": [
+    "qualitativo"
+   ],
+   "frasi": [
+    "Un'analisi {quantitativa}.",
+    "Dati {quantitativi}.",
+    "Una ricerca {quantitativa}.",
+    "Un metodo {quantitativo}.",
+    "Un aumento {quantitativo}."
+   ],
+   "sbagliate": [
+    "Ho fatto un'analisi quantitativa senza usare nessun numero, solo impressioni.",
+    "Il quantitativo cane abbaia.",
+    "Ho mangiato un piatto quantitativo di dolore."
+   ]
+  },
+  {
+   "parola": "qualitativo",
+   "tipo": "aggettivo",
+   "definizione": "che riguarda la qualità, non i numeri",
+   "definizione2": "descrittivo",
+   "sinonimi": [
+    "descrittivo",
+    "interpretativo"
+   ],
+   "contrari": [
+    "quantitativo"
+   ],
+   "frasi": [
+    "Un'analisi {qualitativa}.",
+    "Una ricerca {qualitativa} con interviste.",
+    "Un salto {qualitativo}.",
+    "Dati {qualitativi}.",
+    "Un giudizio {qualitativo}."
+   ],
+   "sbagliate": [
+    "La ricerca qualitativa si basa solo su calcoli e numeri.",
+    "Ho comprato un qualitativo.",
+    "Il qualitativo vola."
+   ]
+  },
+  {
+   "parola": "replicabilità",
+   "tipo": "nome",
+   "definizione": "possibilità di ripetere un esperimento con gli stessi risultati",
+   "definizione2": "riproducibilità",
+   "sinonimi": [
+    "riproducibilità",
+    "ripetibilità"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {replicabilità} è fondamentale in scienza.",
+    "Una crisi di {replicabilità}.",
+    "Garantire la {replicabilità}.",
+    "Senza {replicabilità} i risultati non valgono.",
+    "La {replicabilità} degli studi."
+   ],
+   "sbagliate": [
+    "La replicabilità è la capacità di rispondere male.",
+    "Ho mangiato la replicabilità.",
+    "La replicabilità vola."
+   ]
+  },
+  {
+   "parola": "riduzionismo",
+   "tipo": "nome",
+   "definizione": "spiegare una cosa complessa riducendola alle sue parti",
+   "definizione2": "semplificazione eccessiva",
+   "sinonimi": [
+    "semplificazione",
+    "schematismo"
+   ],
+   "contrari": [
+    "olismo"
+   ],
+   "frasi": [
+    "Il {riduzionismo} biologico.",
+    "La Gestalt critica il {riduzionismo}.",
+    "Il {riduzionismo} spiega la mente solo con il cervello.",
+    "Accusato di {riduzionismo}.",
+    "Il {riduzionismo} è utile ma limitato."
+   ],
+   "sbagliate": [
+    "Il riduzionismo è un modo per ridurre i prezzi.",
+    "Ho comprato un riduzionismo.",
+    "Il riduzionismo abbaia."
+   ]
+  },
+  {
+   "parola": "soggettività",
+   "tipo": "nome",
+   "definizione": "punto di vista personale",
+   "definizione2": "quello che dipende dalla persona",
+   "sinonimi": [
+    "personalità",
+    "parzialità"
+   ],
+   "contrari": [
+    "oggettività"
+   ],
+   "frasi": [
+    "La {soggettività} dell'esperienza.",
+    "Il dolore ha una forte {soggettività}.",
+    "Evitare la {soggettività}.",
+    "La {soggettività} del giudizio.",
+    "Rispettare la {soggettività} di ognuno."
+   ],
+   "sbagliate": [
+    "La soggettività è un soggiorno.",
+    "Ho mangiato la soggettività.",
+    "La soggettività vola."
+   ]
+  },
+  {
+   "parola": "tassonomia",
+   "tipo": "nome",
+   "definizione": "sistema di classificazione",
+   "definizione2": "ordine di categorie",
+   "sinonimi": [
+    "classificazione",
+    "catalogazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La {tassonomia} delle piante.",
+    "Una {tassonomia} delle emozioni.",
+    "La {tassonomia} di Bloom.",
+    "Una nuova {tassonomia}.",
+    "La {tassonomia} animale."
+   ],
+   "sbagliate": [
+    "La tassonomia è lo studio delle tasse.",
+    "Ho bevuto una tassonomia.",
+    "La tassonomia abbaia."
+   ]
+  },
+  {
+   "parola": "tesi",
+   "tipo": "nome",
+   "definizione": "idea che si vuole dimostrare",
+   "definizione2": "lavoro scritto per la laurea",
+   "sinonimi": [
+    "teoria",
+    "idea",
+    "argomento"
+   ],
+   "contrari": [
+    "antitesi"
+   ],
+   "frasi": [
+    "Sostenere una {tesi}.",
+    "Scrivo la {tesi} di laurea.",
+    "La {tesi} è debole.",
+    "Una {tesi} originale.",
+    "La {tesi} di Watson."
+   ],
+   "sbagliate": [
+    "La tesi è una tazza da tè.",
+    "Ho mangiato una tesi.",
+    "La tesi vola."
+   ]
+  },
+  {
+   "parola": "validità",
+   "tipo": "nome",
+   "definizione": "il valere, l'essere corretto",
+   "definizione2": "anche: quanto un test misura davvero ciò che deve",
+   "sinonimi": [
+    "valore",
+    "fondatezza",
+    "correttezza"
+   ],
+   "contrari": [
+    "invalidità"
+   ],
+   "frasi": [
+    "La {validità} del test.",
+    "La {validità} del biglietto è di un'ora.",
+    "La {validità} di una teoria.",
+    "Dubito della {validità} dell'argomento.",
+    "Un documento in {validità}."
+   ],
+   "sbagliate": [
+    "Il biglietto ha validità di un'ora: è scaduto prima di comprarlo.",
+    "La validità è una valigia.",
+    "Ho mangiato la validità."
+   ]
+  },
+  {
+   "parola": "variabile",
+   "tipo": "nome",
+   "definizione": "elemento che può cambiare",
+   "definizione2": "fattore studiato in un esperimento",
+   "sinonimi": [
+    "fattore",
+    "elemento"
+   ],
+   "contrari": [
+    "costante"
+   ],
+   "frasi": [
+    "La {variabile} indipendente.",
+    "Ci sono troppe {variabili}.",
+    "Una {variabile} interveniente.",
+    "Controllare le {variabili}.",
+    "La {variabile} dipendente si misura."
+   ],
+   "sbagliate": [
+    "La variabile non cambia mai: è sempre identica.",
+    "La variabile è una varicella.",
+    "Ho mangiato una variabile."
+   ]
+  },
+  {
+   "parola": "verifica",
+   "tipo": "nome",
+   "definizione": "controllo",
+   "definizione2": "anche: compito in classe",
+   "sinonimi": [
+    "controllo",
+    "prova",
+    "esame"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Domani c'è la {verifica} di matematica.",
+    "Una {verifica} dei dati.",
+    "La {verifica} delle ipotesi.",
+    "Fare una {verifica}.",
+    "La {verifica} è positiva."
+   ],
+   "sbagliate": [
+    "La verifica è una verdura.",
+    "Ho bevuto una verifica.",
+    "La verifica vola."
+   ]
+  },
+  {
+   "parola": "assioma",
+   "tipo": "nome",
+   "definizione": "verità accettata senza dimostrazione",
+   "definizione2": "principio evidente",
+   "sinonimi": [
+    "postulato",
+    "principio"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un {assioma} matematico.",
+    "Lo diceva come se fosse un {assioma}.",
+    "Gli {assiomi} della geometria.",
+    "Un {assioma} indiscutibile.",
+    "Partire da un {assioma}."
+   ],
+   "sbagliate": [
+    "L'assioma è un asino.",
+    "Ho mangiato un assioma.",
+    "L'assioma miagola."
+   ]
+  },
+  {
+   "parola": "analogia",
+   "tipo": "nome",
+   "definizione": "somiglianza tra due cose",
+   "definizione2": "confronto",
+   "sinonimi": [
+    "somiglianza",
+    "affinità",
+    "paragone"
+   ],
+   "contrari": [
+    "differenza"
+   ],
+   "frasi": [
+    "L'{analogia} mente-computer.",
+    "Per {analogia}.",
+    "Un'{analogia} utile.",
+    "Le {analogie} aiutano a capire.",
+    "Un'{analogia} tra due casi."
+   ],
+   "sbagliate": [
+    "Tra un cane e un gatto c'è analogia: non hanno niente in comune.",
+    "L'analogia è un'analisi.",
+    "Ho bevuto un'analogia."
+   ]
+  },
+  {
+   "parola": "astrazione",
+   "tipo": "nome",
+   "definizione": "pensiero lontano dalle cose concrete",
+   "definizione2": "idea generale",
+   "sinonimi": [
+    "concetto",
+    "generalizzazione"
+   ],
+   "contrari": [
+    "concretezza"
+   ],
+   "frasi": [
+    "La matematica richiede {astrazione}.",
+    "Un'{astrazione} difficile.",
+    "La capacità di {astrazione}.",
+    "I bambini piccoli hanno poca {astrazione}.",
+    "Un'{astrazione} filosofica."
+   ],
+   "sbagliate": [
+    "L'astrazione è un'attrazione del luna park.",
+    "Ho mangiato un'astrazione.",
+    "L'astrazione vola."
+   ]
+  },
+  {
+   "parola": "sperimentale",
+   "tipo": "aggettivo",
+   "definizione": "basato sugli esperimenti",
+   "definizione2": "in prova, nuovo",
+   "sinonimi": [
+    "empirico",
+    "di prova"
+   ],
+   "contrari": [
+    "teorico"
+   ],
+   "frasi": [
+    "Un metodo {sperimentale}.",
+    "La psicologia {sperimentale}.",
+    "Un farmaco {sperimentale}.",
+    "Il gruppo {sperimentale}.",
+    "Una fase {sperimentale}."
+   ],
+   "sbagliate": [
+    "Un metodo sperimentale non fa mai nessun esperimento.",
+    "Ho mangiato una sperimentale.",
+    "Il cane sperimentale vola."
+   ]
+  },
+  {
+   "parola": "statistica",
+   "tipo": "nome",
+   "definizione": "scienza che studia i dati con i numeri",
+   "definizione2": "dato numerico",
+   "sinonimi": [
+    "calcolo",
+    "dato"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'esame di {statistica}.",
+    "Le {statistiche} dicono che gli incidenti sono in calo.",
+    "Una {statistica} sugli incidenti.",
+    "La {statistica} in psicologia.",
+    "Secondo le {statistiche}."
+   ],
+   "sbagliate": [
+    "La statistica è una statua.",
+    "Ho bevuto una statistica.",
+    "La statistica abbaia."
+   ]
+  },
+  {
+   "parola": "fallacia",
+   "tipo": "nome",
+   "definizione": "errore di ragionamento",
+   "definizione2": "ragionamento ingannevole",
+   "sinonimi": [
+    "errore",
+    "sofisma",
+    "inganno"
+   ],
+   "contrari": [
+    "verità"
+   ],
+   "frasi": [
+    "Una {fallacia} logica.",
+    "La {fallacia} dello scommettitore.",
+    "Evitare le {fallacie}.",
+    "La {fallacia} della memoria.",
+    "Una {fallacia} comune."
+   ],
+   "sbagliate": [
+    "La fallacia è un fallo nel calcio.",
+    "Ho mangiato una fallacia.",
+    "La fallacia vola."
+   ]
+  },
+  {
+   "parola": "paradosso",
+   "tipo": "nome",
+   "definizione": "cosa che sembra assurda o contraddittoria",
+   "definizione2": "affermazione contro il senso comune",
+   "sinonimi": [
+    "assurdità",
+    "contraddizione"
+   ],
+   "contrari": [
+    "ovvietà"
+   ],
+   "frasi": [
+    "È un {paradosso}.",
+    "Il {paradosso} del mentitore.",
+    "Per {paradosso}.",
+    "Un {paradosso} della scienza.",
+    "Il {paradosso} è che più studia meno sa."
+   ],
+   "sbagliate": [
+    "Il paradosso è un tipo di parapioggia.",
+    "Ho mangiato un paradosso.",
+    "Il paradosso abbaia."
+   ]
+  },
+  {
+   "parola": "tautologia",
+   "tipo": "nome",
+   "definizione": "frase che ripete la stessa cosa con parole diverse",
+   "definizione2": "affermazione sempre vera ma inutile",
+   "sinonimi": [
+    "ripetizione",
+    "ridondanza"
+   ],
+   "contrari": [],
+   "frasi": [
+    "\"Un gatto è un gatto\" è una {tautologia}.",
+    "Una {tautologia} non spiega niente.",
+    "La {tautologia} è un errore di stile.",
+    "Evita le {tautologie}.",
+    "Una {tautologia} logica."
+   ],
+   "sbagliate": [
+    "La tautologia è lo studio dei tatuaggi.",
+    "Ho bevuto una tautologia.",
+    "La tautologia vola."
+   ]
+  },
+  {
+   "parola": "falsificabile",
+   "tipo": "aggettivo",
+   "definizione": "che si può dimostrare falso con un esperimento",
+   "definizione2": "verificabile con i fatti",
+   "sinonimi": [
+    "confutabile",
+    "controllabile"
+   ],
+   "contrari": [
+    "infalsificabile"
+   ],
+   "frasi": [
+    "Una teoria scientifica deve essere {falsificabile}.",
+    "Un'ipotesi {falsificabile}.",
+    "Popper parlava di teorie {falsificabili}.",
+    "Non è {falsificabile}: quindi non è scienza.",
+    "Un'affermazione {falsificabile}."
+   ],
+   "sbagliate": [
+    "Una banconota falsificabile è quella stampata dalla banca.",
+    "Ho mangiato un falsificabile.",
+    "Il falsificabile vola."
+   ]
+  },
+  {
+   "parola": "sintesi",
+   "tipo": "nome",
+   "definizione": "riassunto; unione di parti",
+   "definizione2": "unire elementi in un tutto",
+   "sinonimi": [
+    "riassunto",
+    "unione",
+    "compendio"
+   ],
+   "contrari": [
+    "analisi"
+   ],
+   "frasi": [
+    "Fai una {sintesi} del capitolo.",
+    "In {sintesi}.",
+    "La {sintesi} delle idee.",
+    "La fotosintesi è una {sintesi}.",
+    "Una {sintesi} chiara."
+   ],
+   "sbagliate": [
+    "Ho fatto una sintesi di trenta pagine per un testo di una pagina.",
+    "La sintesi è un sintetizzatore.",
+    "Ho bevuto una sintesi."
+   ]
+  },
+  {
+   "parola": "analisi",
+   "tipo": "nome",
+   "definizione": "studio delle parti di qualcosa",
+   "definizione2": "esame accurato",
+   "sinonimi": [
+    "esame",
+    "studio",
+    "indagine"
+   ],
+   "contrari": [
+    "sintesi"
+   ],
+   "frasi": [
+    "Le {analisi} del sangue.",
+    "Un'{analisi} del testo.",
+    "L'{analisi} dei dati.",
+    "Un'{analisi} accurata.",
+    "Ho fatto le {analisi} delle urine."
+   ],
+   "sbagliate": [
+    "L'analisi è un'isola.",
+    "Ho mangiato un'analisi.",
+    "L'analisi vola."
+   ]
+  },
+  {
+   "parola": "osservabile",
+   "tipo": "aggettivo",
+   "definizione": "che si può vedere e misurare",
+   "definizione2": "visibile",
+   "sinonimi": [
+    "visibile",
+    "percepibile",
+    "misurabile"
+   ],
+   "contrari": [
+    "invisibile",
+    "nascosto"
+   ],
+   "frasi": [
+    "Il comportamento {osservabile}.",
+    "Un fenomeno {osservabile}.",
+    "Il comportamentismo studia solo l'{osservabile}.",
+    "Un effetto {osservabile}.",
+    "Dati {osservabili}."
+   ],
+   "sbagliate": [
+    "Il pensiero è osservabile: si vede a occhio nudo dentro la testa.",
+    "Ho bevuto un osservabile.",
+    "L'osservabile vola."
+   ]
+  },
+  {
+   "parola": "teorico",
+   "tipo": "aggettivo",
+   "definizione": "che riguarda la teoria, non la pratica",
+   "definizione2": "astratto",
+   "sinonimi": [
+    "astratto",
+    "concettuale"
+   ],
+   "contrari": [
+    "pratico",
+    "empirico"
+   ],
+   "frasi": [
+    "Un esame {teorico}.",
+    "Un modello {teorico}.",
+    "È solo un discorso {teorico}.",
+    "La parte {teorica} del corso.",
+    "Un problema {teorico}."
+   ],
+   "sbagliate": [
+    "L'esame teorico è guidare la macchina per strada.",
+    "Ho bevuto un tè teorico.",
+    "Il cane teorico vola."
+   ]
+  }
+ ]
+}

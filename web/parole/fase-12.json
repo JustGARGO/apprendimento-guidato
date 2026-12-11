@@ -1,0 +1,1343 @@
+{
+ "fase": 12,
+ "titolo": "Parole da libro 12 – giudicare le cose",
+ "parole": [
+  {
+   "parola": "apprezzabile",
+   "tipo": "aggettivo",
+   "definizione": "che merita stima",
+   "definizione2": "abbastanza grande da notarsi",
+   "sinonimi": [
+    "lodevole",
+    "notevole",
+    "pregevole"
+   ],
+   "contrari": [
+    "trascurabile",
+    "disprezzabile"
+   ],
+   "frasi": [
+    "Ha fatto uno sforzo {apprezzabile}.",
+    "Un miglioramento {apprezzabile}.",
+    "Il risultato è {apprezzabile}.",
+    "Una differenza {apprezzabile}.",
+    "Un gesto {apprezzabile}."
+   ],
+   "sbagliate": [
+    "La differenza è apprezzabile: non si vede nemmeno con il microscopio.",
+    "Ha un tono apprezzabile di blu cielo che puzza di pesce.",
+    "Il treno apprezzabile parte domani da solo senza binari."
+   ]
+  },
+  {
+   "parola": "approssimativo",
+   "tipo": "aggettivo",
+   "definizione": "non preciso, fatto all'incirca",
+   "definizione2": "superficiale",
+   "sinonimi": [
+    "impreciso",
+    "vago",
+    "sommario"
+   ],
+   "contrari": [
+    "preciso",
+    "esatto"
+   ],
+   "frasi": [
+    "Un calcolo {approssimativo}.",
+    "Ha una conoscenza {approssimativa} dell'inglese.",
+    "Una stima {approssimativa}.",
+    "Un lavoro {approssimativo}.",
+    "Il prezzo {approssimativo} è di cento euro."
+   ],
+   "sbagliate": [
+    "Il calcolo è approssimativo: è esatto fino al millesimo.",
+    "Ha cucinato una minestra approssimativa di grande precisione, al grammo.",
+    "Il gatto approssimativo dorme su un tetto preciso al millimetro."
+   ]
+  },
+  {
+   "parola": "auspicabile",
+   "tipo": "aggettivo",
+   "definizione": "che si spera accada",
+   "definizione2": "desiderabile",
+   "sinonimi": [
+    "desiderabile",
+    "augurabile",
+    "opportuno"
+   ],
+   "contrari": [
+    "indesiderabile"
+   ],
+   "frasi": [
+    "È {auspicabile} un accordo.",
+    "Una soluzione {auspicabile}.",
+    "Sarebbe {auspicabile} più chiarezza.",
+    "Un cambiamento {auspicabile}.",
+    "Non è {auspicabile} rimandare."
+   ],
+   "sbagliate": [
+    "Una guerra è auspicabile: tutti sperano che scoppi presto.",
+    "La malattia auspicabile ha fatto soffrire tutti.",
+    "L'incidente auspicabile è il sogno di ogni automobilista."
+   ]
+  },
+  {
+   "parola": "banale",
+   "tipo": "aggettivo",
+   "definizione": "comune, senza originalità",
+   "definizione2": "facile, semplice",
+   "sinonimi": [
+    "ovvio",
+    "scontato",
+    "comune"
+   ],
+   "contrari": [
+    "originale",
+    "insolito"
+   ],
+   "frasi": [
+    "Una domanda {banale}.",
+    "Un errore {banale}.",
+    "Il film ha una trama {banale}.",
+    "Non è un problema {banale}.",
+    "Una frase {banale}."
+   ],
+   "sbagliate": [
+    "È una domanda banale: nessuno al mondo sa rispondere.",
+    "Ha scritto una trama banale che nessuno aveva mai immaginato prima.",
+    "L'errore banale è stato il più raro e geniale di tutti."
+   ]
+  },
+  {
+   "parola": "deludente",
+   "tipo": "aggettivo",
+   "definizione": "che non soddisfa le aspettative",
+   "definizione2": "che delude",
+   "sinonimi": [
+    "insoddisfacente",
+    "scadente",
+    "mediocre"
+   ],
+   "contrari": [
+    "soddisfacente",
+    "sorprendente"
+   ],
+   "frasi": [
+    "Un risultato {deludente}.",
+    "Il film è stato {deludente}.",
+    "Una prestazione {deludente}.",
+    "Un voto {deludente}.",
+    "La cena è stata {deludente}."
+   ],
+   "sbagliate": [
+    "Il concerto è stato deludente: il più bello della mia vita.",
+    "Un risultato deludente che ha superato tutte le speranze.",
+    "La vacanza deludente è stata perfetta in ogni momento."
+   ]
+  },
+  {
+   "parola": "discutibile",
+   "tipo": "aggettivo",
+   "definizione": "non convincente, che lascia dubbi",
+   "definizione2": "criticabile",
+   "sinonimi": [
+    "dubbio",
+    "opinabile",
+    "criticabile"
+   ],
+   "contrari": [
+    "indiscutibile",
+    "certo"
+   ],
+   "frasi": [
+    "Una scelta {discutibile}.",
+    "Ha un gusto {discutibile}.",
+    "Un comportamento {discutibile}.",
+    "Una teoria {discutibile}.",
+    "Un arbitraggio {discutibile}."
+   ],
+   "sbagliate": [
+    "È una scelta discutibile: tutti sono d'accordo che sia perfetta.",
+    "Ha un gusto discutibile che tutti ammirano senza dubbi.",
+    "Il gol discutibile era chiarissimo per tutti."
+   ]
+  },
+  {
+   "parola": "efficace",
+   "tipo": "aggettivo",
+   "definizione": "che funziona, che dà il risultato voluto",
+   "definizione2": "utile",
+   "sinonimi": [
+    "valido",
+    "utile",
+    "incisivo"
+   ],
+   "contrari": [
+    "inefficace",
+    "inutile"
+   ],
+   "frasi": [
+    "Un farmaco {efficace}.",
+    "Un metodo di studio {efficace}.",
+    "Una pubblicità {efficace}.",
+    "Un discorso {efficace}.",
+    "Le mappe sono {efficaci} per ripassare."
+   ],
+   "sbagliate": [
+    "Il farmaco è efficace: non fa nessun effetto.",
+    "Un metodo efficace che non ha mai funzionato con nessuno.",
+    "La cura efficace ha peggiorato tutti i malati."
+   ]
+  },
+  {
+   "parola": "encomiabile",
+   "tipo": "aggettivo",
+   "definizione": "che merita lode",
+   "definizione2": "lodevole",
+   "sinonimi": [
+    "lodevole",
+    "ammirevole",
+    "esemplare"
+   ],
+   "contrari": [
+    "riprovevole"
+   ],
+   "frasi": [
+    "Un comportamento {encomiabile}.",
+    "Ha mostrato un coraggio {encomiabile}.",
+    "Un impegno {encomiabile}.",
+    "Il lavoro dei volontari è {encomiabile}.",
+    "Uno spirito {encomiabile}."
+   ],
+   "sbagliate": [
+    "Un comportamento encomiabile: ha rubato i soldi ai poveri.",
+    "Il suo encomiabile egoismo ha fatto soffrire tutti.",
+    "Ha dimostrato un'encomiabile pigrizia saltando il turno di lavoro."
+   ]
+  },
+  {
+   "parola": "esemplare",
+   "tipo": "aggettivo",
+   "definizione": "che è un modello da imitare",
+   "definizione2": "perfetto nel suo genere",
+   "sinonimi": [
+    "modello",
+    "perfetto",
+    "ideale"
+   ],
+   "contrari": [
+    "pessimo"
+   ],
+   "frasi": [
+    "Uno studente {esemplare}.",
+    "Una punizione {esemplare}.",
+    "Un comportamento {esemplare}.",
+    "Una madre {esemplare}.",
+    "Un caso {esemplare}."
+   ],
+   "sbagliate": [
+    "È uno studente esemplare: non studia mai e disturba sempre.",
+    "Una condotta esemplare che nessuno dovrebbe imitare.",
+    "Ha dato un esempio esemplare di maleducazione."
+   ]
+  },
+  {
+   "parola": "esorbitante",
+   "tipo": "aggettivo",
+   "definizione": "troppo alto, esagerato",
+   "definizione2": "che supera il giusto",
+   "sinonimi": [
+    "eccessivo",
+    "spropositato",
+    "esagerato"
+   ],
+   "contrari": [
+    "modesto",
+    "ragionevole"
+   ],
+   "frasi": [
+    "Un prezzo {esorbitante}.",
+    "Le bollette sono {esorbitanti}.",
+    "Una richiesta {esorbitante}.",
+    "Spese {esorbitanti}.",
+    "Un affitto {esorbitante}."
+   ],
+   "sbagliate": [
+    "Il prezzo è esorbitante: costa solo un centesimo.",
+    "Ha pagato un affitto esorbitante di un euro al mese.",
+    "Una spesa esorbitante che non ha toccato il portafoglio."
+   ]
+  },
+  {
+   "parola": "fallimentare",
+   "tipo": "aggettivo",
+   "definizione": "che è stato un fallimento",
+   "definizione2": "che va male",
+   "sinonimi": [
+    "disastroso",
+    "rovinoso",
+    "negativo"
+   ],
+   "contrari": [
+    "riuscito",
+    "vincente"
+   ],
+   "frasi": [
+    "Una gestione {fallimentare}.",
+    "Il progetto è stato {fallimentare}.",
+    "Una strategia {fallimentare}.",
+    "Una stagione {fallimentare}.",
+    "Un esperimento {fallimentare}."
+   ],
+   "sbagliate": [
+    "Una stagione fallimentare: la squadra ha vinto tutte le coppe.",
+    "Il progetto fallimentare ha raggiunto ogni obiettivo.",
+    "Una gestione fallimentare che ha fatto guadagnare milioni."
+   ]
+  },
+  {
+   "parola": "gravoso",
+   "tipo": "aggettivo",
+   "definizione": "pesante, faticoso",
+   "definizione2": "difficile da sopportare",
+   "sinonimi": [
+    "pesante",
+    "faticoso",
+    "oneroso"
+   ],
+   "contrari": [
+    "leggero",
+    "lieve"
+   ],
+   "frasi": [
+    "Un compito {gravoso}.",
+    "Una responsabilità {gravosa}.",
+    "Turni di lavoro {gravosi}.",
+    "Un impegno {gravoso}.",
+    "Una tassa {gravosa}."
+   ],
+   "sbagliate": [
+    "Un compito gravoso: si fa in un secondo senza fatica.",
+    "Ha una responsabilità gravosa che non gli pesa per niente.",
+    "La valigia gravosa era leggerissima come una piuma."
+   ]
+  },
+  {
+   "parola": "idoneo",
+   "tipo": "aggettivo",
+   "definizione": "adatto, che ha i requisiti",
+   "definizione2": "capace",
+   "sinonimi": [
+    "adatto",
+    "abilitato",
+    "appropriato"
+   ],
+   "contrari": [
+    "inadatto",
+    "inidoneo"
+   ],
+   "frasi": [
+    "È stato giudicato {idoneo} al servizio.",
+    "Un luogo {idoneo} per studiare.",
+    "Un candidato {idoneo}.",
+    "Scarpe {idonee} alla montagna.",
+    "Non è {idoneo} a guidare."
+   ],
+   "sbagliate": [
+    "È idoneo alla guida: è cieco e non ha mai preso la patente.",
+    "Un luogo idoneo per studiare in mezzo al rumore dello stadio.",
+    "Le scarpe idonee alla montagna sono le infradito."
+   ]
+  },
+  {
+   "parola": "illusorio",
+   "tipo": "aggettivo",
+   "definizione": "falso, che inganna",
+   "definizione2": "che sembra vero ma non lo è",
+   "sinonimi": [
+    "ingannevole",
+    "falso",
+    "apparente"
+   ],
+   "contrari": [
+    "reale",
+    "concreto"
+   ],
+   "frasi": [
+    "Il movimento {illusorio} del fenomeno phi.",
+    "Una speranza {illusoria}.",
+    "Un vantaggio {illusorio}.",
+    "Un'immagine {illusoria}.",
+    "Una sicurezza {illusoria}."
+   ],
+   "sbagliate": [
+    "È un guadagno illusorio: i soldi sono veri e sono già sul conto.",
+    "Una sicurezza illusoria basata su prove certissime.",
+    "Il movimento illusorio era reale e misurato."
+   ]
+  },
+  {
+   "parola": "impeccabile",
+   "tipo": "aggettivo",
+   "definizione": "perfetto, senza errori",
+   "definizione2": "senza difetti",
+   "sinonimi": [
+    "perfetto",
+    "irreprensibile",
+    "ineccepibile"
+   ],
+   "contrari": [
+    "imperfetto",
+    "difettoso"
+   ],
+   "frasi": [
+    "Un lavoro {impeccabile}.",
+    "Era vestito in modo {impeccabile}.",
+    "Una pronuncia {impeccabile}.",
+    "Un servizio {impeccabile}.",
+    "Un comportamento {impeccabile}."
+   ],
+   "sbagliate": [
+    "Il compito è impeccabile: pieno di errori dall'inizio alla fine.",
+    "Una camicia impeccabile tutta macchiata e strappata.",
+    "Un servizio impeccabile, lento e sbagliato."
+   ]
+  },
+  {
+   "parola": "improponibile",
+   "tipo": "aggettivo",
+   "definizione": "che non si può proporre perché assurdo",
+   "definizione2": "inaccettabile",
+   "sinonimi": [
+    "inaccettabile",
+    "assurdo",
+    "impossibile"
+   ],
+   "contrari": [
+    "accettabile",
+    "ragionevole"
+   ],
+   "frasi": [
+    "Un prezzo {improponibile}.",
+    "Un orario {improponibile}.",
+    "Un abbinamento di colori {improponibile}.",
+    "Una richiesta {improponibile}.",
+    "Un'idea {improponibile}."
+   ],
+   "sbagliate": [
+    "Un'offerta improponibile: è la più conveniente e sensata di tutte.",
+    "Un orario improponibile, comodo per tutti.",
+    "Un abbinamento improponibile e perfetto."
+   ]
+  },
+  {
+   "parola": "inadeguato",
+   "tipo": "aggettivo",
+   "definizione": "non adatto, insufficiente",
+   "definizione2": "non all'altezza",
+   "sinonimi": [
+    "insufficiente",
+    "inadatto",
+    "carente"
+   ],
+   "contrari": [
+    "adeguato",
+    "idoneo"
+   ],
+   "frasi": [
+    "Un abbigliamento {inadeguato}.",
+    "Il vecchio computer è {inadeguato} per questo programma.",
+    "Risorse {inadeguate}.",
+    "Una risposta {inadeguata}.",
+    "Strutture {inadeguate}."
+   ],
+   "sbagliate": [
+    "L'abbigliamento è inadeguato: perfetto per l'occasione.",
+    "Le risorse inadeguate sono più che sufficienti.",
+    "Una risposta inadeguata, precisa e completa."
+   ]
+  },
+  {
+   "parola": "incisivo",
+   "tipo": "aggettivo",
+   "definizione": "efficace, che lascia il segno",
+   "definizione2": "forte e chiaro",
+   "sinonimi": [
+    "efficace",
+    "energico",
+    "penetrante"
+   ],
+   "contrari": [
+    "debole",
+    "blando"
+   ],
+   "frasi": [
+    "Un discorso {incisivo}.",
+    "Uno stile {incisivo}.",
+    "Un intervento {incisivo}.",
+    "Parole {incisive}.",
+    "Un'azione {incisiva}."
+   ],
+   "sbagliate": [
+    "Un discorso incisivo: nessuno lo ha ascoltato e nessuno lo ricorda.",
+    "Un intervento incisivo che non ha cambiato niente.",
+    "Uno stile incisivo, debole e confuso."
+   ]
+  },
+  {
+   "parola": "inconsistente",
+   "tipo": "aggettivo",
+   "definizione": "senza basi, senza sostanza",
+   "definizione2": "debole",
+   "sinonimi": [
+    "infondato",
+    "debole",
+    "vago"
+   ],
+   "contrari": [
+    "solido",
+    "consistente"
+   ],
+   "frasi": [
+    "Un'accusa {inconsistente}.",
+    "Prove {inconsistenti}.",
+    "Un argomento {inconsistente}.",
+    "Una trama {inconsistente}.",
+    "Una difesa {inconsistente}."
+   ],
+   "sbagliate": [
+    "Un'accusa inconsistente, basata su prove solide e numerose.",
+    "Un argomento inconsistente che ha convinto tutti con i fatti.",
+    "Prove inconsistenti, certissime e verificate."
+   ]
+  },
+  {
+   "parola": "ineluttabile",
+   "tipo": "aggettivo",
+   "definizione": "che non si può evitare",
+   "definizione2": "inevitabile",
+   "sinonimi": [
+    "inevitabile",
+    "fatale",
+    "ineludibile"
+   ],
+   "contrari": [
+    "evitabile"
+   ],
+   "frasi": [
+    "Il destino {ineluttabile}.",
+    "Un cambiamento {ineluttabile}.",
+    "La morte è {ineluttabile}.",
+    "Una conseguenza {ineluttabile}.",
+    "Una scelta {ineluttabile}."
+   ],
+   "sbagliate": [
+    "Una conseguenza ineluttabile, che possiamo facilmente evitare.",
+    "Il tramonto ineluttabile si può sempre fermare.",
+    "Un esito ineluttabile che dipende solo da noi."
+   ]
+  },
+  {
+   "parola": "infondato",
+   "tipo": "aggettivo",
+   "definizione": "senza fondamento, non vero",
+   "definizione2": "senza prove",
+   "sinonimi": [
+    "falso",
+    "immotivato",
+    "inconsistente"
+   ],
+   "contrari": [
+    "fondato",
+    "motivato"
+   ],
+   "frasi": [
+    "Un timore {infondato}.",
+    "Accuse {infondate}.",
+    "Una voce {infondata}.",
+    "Un sospetto {infondato}.",
+    "Paure {infondate}."
+   ],
+   "sbagliate": [
+    "Una paura infondata, basata su un pericolo reale e provato.",
+    "Accuse infondate con tante prove certe.",
+    "Un timore infondato confermato dai fatti."
+   ]
+  },
+  {
+   "parola": "irrisorio",
+   "tipo": "aggettivo",
+   "definizione": "piccolissimo, da ridere",
+   "definizione2": "quasi nullo",
+   "sinonimi": [
+    "minimo",
+    "insignificante",
+    "trascurabile"
+   ],
+   "contrari": [
+    "considerevole",
+    "ingente"
+   ],
+   "frasi": [
+    "Un prezzo {irrisorio}.",
+    "Una somma {irrisoria}.",
+    "Un rischio {irrisorio}.",
+    "Un aumento {irrisorio}.",
+    "Una differenza {irrisoria}."
+   ],
+   "sbagliate": [
+    "Un prezzo irrisorio: un milione di euro.",
+    "Una somma irrisoria che ci ha resi ricchi per sempre.",
+    "Un rischio irrisorio altissimo."
+   ]
+  },
+  {
+   "parola": "lodevole",
+   "tipo": "aggettivo",
+   "definizione": "che merita lode",
+   "definizione2": "ammirevole",
+   "sinonimi": [
+    "encomiabile",
+    "ammirevole",
+    "meritevole"
+   ],
+   "contrari": [
+    "biasimevole"
+   ],
+   "frasi": [
+    "Un'iniziativa {lodevole}.",
+    "Un impegno {lodevole}.",
+    "Uno scopo {lodevole}.",
+    "Un comportamento {lodevole}.",
+    "Un'idea {lodevole}."
+   ],
+   "sbagliate": [
+    "Un comportamento lodevole: ha imbrogliato tutti.",
+    "Un'iniziativa lodevole che ha danneggiato il quartiere.",
+    "Uno scopo lodevole come rubare."
+   ]
+  },
+  {
+   "parola": "lusinghiero",
+   "tipo": "aggettivo",
+   "definizione": "che fa piacere, positivo",
+   "definizione2": "che lusinga",
+   "sinonimi": [
+    "positivo",
+    "gratificante",
+    "favorevole"
+   ],
+   "contrari": [
+    "negativo",
+    "deludente"
+   ],
+   "frasi": [
+    "Un giudizio {lusinghiero}.",
+    "Un risultato {lusinghiero}.",
+    "Parole {lusinghiere}.",
+    "Un commento {lusinghiero}.",
+    "Una recensione {lusinghiera}."
+   ],
+   "sbagliate": [
+    "Un giudizio lusinghiero: ha scritto che il libro era il peggiore mai letto.",
+    "Un risultato lusinghiero: ultimo posto.",
+    "Parole lusinghiere piene di insulti."
+   ]
+  },
+  {
+   "parola": "mediocre",
+   "tipo": "aggettivo",
+   "definizione": "né buono né cattivo, piuttosto scarso",
+   "definizione2": "di poco valore",
+   "sinonimi": [
+    "modesto",
+    "scarso",
+    "ordinario"
+   ],
+   "contrari": [
+    "eccellente",
+    "ottimo"
+   ],
+   "frasi": [
+    "Un film {mediocre}.",
+    "Un risultato {mediocre}.",
+    "Uno studente {mediocre}.",
+    "Un vino {mediocre}.",
+    "Una prestazione {mediocre}."
+   ],
+   "sbagliate": [
+    "Un risultato mediocre: il migliore della storia.",
+    "Un film mediocre che ha vinto tutti gli Oscar come capolavoro.",
+    "Un vino mediocre, eccellente e raro."
+   ]
+  },
+  {
+   "parola": "opportuno",
+   "tipo": "aggettivo",
+   "definizione": "adatto al momento",
+   "definizione2": "conveniente",
+   "sinonimi": [
+    "adatto",
+    "conveniente",
+    "appropriato"
+   ],
+   "contrari": [
+    "inopportuno"
+   ],
+   "frasi": [
+    "Al momento {opportuno}.",
+    "Non è {opportuno} parlarne ora.",
+    "Una scelta {opportuna}.",
+    "Prendere le misure {opportune}.",
+    "Un consiglio {opportuno}."
+   ],
+   "sbagliate": [
+    "Il momento opportuno per una festa è un funerale.",
+    "Una domanda opportuna, fatta nel momento peggiore.",
+    "Una decisione opportuna e del tutto fuori luogo."
+   ]
+  },
+  {
+   "parola": "ottimale",
+   "tipo": "aggettivo",
+   "definizione": "il migliore possibile",
+   "definizione2": "perfetto",
+   "sinonimi": [
+    "ideale",
+    "perfetto",
+    "migliore"
+   ],
+   "contrari": [
+    "pessimo",
+    "scadente"
+   ],
+   "frasi": [
+    "Una temperatura {ottimale}.",
+    "Condizioni {ottimali}.",
+    "Una soluzione {ottimale}.",
+    "Il peso {ottimale}.",
+    "Un risultato {ottimale}."
+   ],
+   "sbagliate": [
+    "Condizioni ottimali: tempesta, buio e strada ghiacciata.",
+    "Una temperatura ottimale di cinquanta gradi per dormire.",
+    "Una soluzione ottimale, la peggiore di tutte."
+   ]
+  },
+  {
+   "parola": "pregevole",
+   "tipo": "aggettivo",
+   "definizione": "di valore",
+   "definizione2": "di qualità",
+   "sinonimi": [
+    "prezioso",
+    "apprezzabile",
+    "pregiato"
+   ],
+   "contrari": [
+    "scadente"
+   ],
+   "frasi": [
+    "Un'opera {pregevole}.",
+    "Un vino {pregevole}.",
+    "Un lavoro {pregevole}.",
+    "Un mobile {pregevole}.",
+    "Una traduzione {pregevole}."
+   ],
+   "sbagliate": [
+    "Un'opera pregevole: non vale niente ed è fatta male.",
+    "Un vino pregevole che sa di aceto.",
+    "Un lavoro pregevole pieno di errori."
+   ]
+  },
+  {
+   "parola": "proficuo",
+   "tipo": "aggettivo",
+   "definizione": "utile, che porta frutti",
+   "definizione2": "vantaggioso",
+   "sinonimi": [
+    "utile",
+    "fruttuoso",
+    "vantaggioso"
+   ],
+   "contrari": [
+    "inutile",
+    "improduttivo"
+   ],
+   "frasi": [
+    "Un incontro {proficuo}.",
+    "Una collaborazione {proficua}.",
+    "Un anno {proficuo}.",
+    "Uno studio {proficuo}.",
+    "Un dialogo {proficuo}."
+   ],
+   "sbagliate": [
+    "Un incontro proficuo: non è servito a nulla.",
+    "Uno studio proficuo, del tutto inutile.",
+    "Una collaborazione proficua che ha fatto perdere tutto."
+   ]
+  },
+  {
+   "parola": "ragguardevole",
+   "tipo": "aggettivo",
+   "definizione": "notevole, importante",
+   "definizione2": "considerevole",
+   "sinonimi": [
+    "notevole",
+    "considerevole",
+    "rilevante"
+   ],
+   "contrari": [
+    "modesto",
+    "trascurabile"
+   ],
+   "frasi": [
+    "Una somma {ragguardevole}.",
+    "Un risultato {ragguardevole}.",
+    "Una distanza {ragguardevole}.",
+    "Un patrimonio {ragguardevole}.",
+    "Un numero {ragguardevole}."
+   ],
+   "sbagliate": [
+    "Una somma ragguardevole: due centesimi.",
+    "Una distanza ragguardevole di un passo.",
+    "Un patrimonio ragguardevole: una moneta e un bottone."
+   ]
+  },
+  {
+   "parola": "scadente",
+   "tipo": "aggettivo",
+   "definizione": "di cattiva qualità",
+   "definizione2": "brutto, fatto male",
+   "sinonimi": [
+    "mediocre",
+    "pessimo",
+    "dozzinale"
+   ],
+   "contrari": [
+    "pregiato",
+    "ottimo"
+   ],
+   "frasi": [
+    "Un prodotto {scadente}.",
+    "Materiale {scadente}.",
+    "Un servizio {scadente}.",
+    "Una qualità {scadente}.",
+    "Un lavoro {scadente}."
+   ],
+   "sbagliate": [
+    "Un prodotto scadente: il migliore del mercato.",
+    "Materiale scadente, resistente e pregiato.",
+    "Un servizio scadente, perfetto e velocissimo."
+   ]
+  },
+  {
+   "parola": "sensato",
+   "tipo": "aggettivo",
+   "definizione": "ragionevole, che ha senso",
+   "definizione2": "giudizioso",
+   "sinonimi": [
+    "ragionevole",
+    "logico",
+    "assennato"
+   ],
+   "contrari": [
+    "insensato",
+    "assurdo"
+   ],
+   "frasi": [
+    "Una scelta {sensata}.",
+    "Un ragionamento {sensato}.",
+    "Una proposta {sensata}.",
+    "Un consiglio {sensato}.",
+    "Una domanda {sensata}."
+   ],
+   "sbagliate": [
+    "Un ragionamento sensato: completamente illogico.",
+    "Una proposta sensata come attraversare l'oceano a nuoto.",
+    "Un consiglio sensato: guidare a occhi chiusi."
+   ]
+  },
+  {
+   "parola": "soddisfacente",
+   "tipo": "aggettivo",
+   "definizione": "che soddisfa, buono",
+   "definizione2": "sufficiente",
+   "sinonimi": [
+    "buono",
+    "adeguato",
+    "positivo"
+   ],
+   "contrari": [
+    "insoddisfacente",
+    "deludente"
+   ],
+   "frasi": [
+    "Un risultato {soddisfacente}.",
+    "Una risposta {soddisfacente}.",
+    "Una prova {soddisfacente}.",
+    "Uno stipendio {soddisfacente}.",
+    "Un livello {soddisfacente}."
+   ],
+   "sbagliate": [
+    "Un risultato soddisfacente: il peggiore possibile.",
+    "Una risposta soddisfacente che non ha convinto nessuno.",
+    "Uno stipendio soddisfacente che non basta per niente."
+   ]
+  },
+  {
+   "parola": "sommario",
+   "tipo": "aggettivo",
+   "definizione": "breve, che dice solo l'essenziale",
+   "definizione2": "superficiale",
+   "sinonimi": [
+    "breve",
+    "sintetico",
+    "approssimativo"
+   ],
+   "contrari": [
+    "dettagliato",
+    "approfondito"
+   ],
+   "frasi": [
+    "Un esame {sommario}.",
+    "Una descrizione {sommaria}.",
+    "Un giudizio {sommario}.",
+    "Una pulizia {sommaria}.",
+    "Un riassunto {sommario}."
+   ],
+   "sbagliate": [
+    "Una descrizione sommaria di cinquecento pagine.",
+    "Un esame sommario, lunghissimo e dettagliato.",
+    "Una pulizia sommaria fatta in ogni angolo per ore."
+   ]
+  },
+  {
+   "parola": "sproporzionato",
+   "tipo": "aggettivo",
+   "definizione": "troppo grande rispetto al giusto",
+   "definizione2": "esagerato",
+   "sinonimi": [
+    "esagerato",
+    "eccessivo",
+    "smisurato"
+   ],
+   "contrari": [
+    "proporzionato",
+    "adeguato"
+   ],
+   "frasi": [
+    "Una reazione {sproporzionata}.",
+    "Un prezzo {sproporzionato}.",
+    "Una pena {sproporzionata}.",
+    "Una testa {sproporzionata} rispetto al corpo.",
+    "Una spesa {sproporzionata}."
+   ],
+   "sbagliate": [
+    "Una reazione sproporzionata: ha sorriso con calma, proprio il giusto.",
+    "Un prezzo sproporzionato, giusto e corretto.",
+    "Una pena sproporzionata, perfettamente adeguata."
+   ]
+  },
+  {
+   "parola": "stringato",
+   "tipo": "aggettivo",
+   "definizione": "breve e conciso",
+   "definizione2": "essenziale",
+   "sinonimi": [
+    "conciso",
+    "sintetico",
+    "essenziale"
+   ],
+   "contrari": [
+    "prolisso",
+    "lungo"
+   ],
+   "frasi": [
+    "Una risposta {stringata}.",
+    "Un messaggio {stringato}.",
+    "Uno stile {stringato}.",
+    "Una relazione {stringata}.",
+    "Un commento {stringato}."
+   ],
+   "sbagliate": [
+    "Una risposta stringata di venti pagine.",
+    "Un messaggio stringato e lunghissimo.",
+    "Uno stile stringato, pieno di giri di parole."
+   ]
+  },
+  {
+   "parola": "vantaggioso",
+   "tipo": "aggettivo",
+   "definizione": "che porta un vantaggio",
+   "definizione2": "conveniente",
+   "sinonimi": [
+    "conveniente",
+    "favorevole",
+    "utile"
+   ],
+   "contrari": [
+    "svantaggioso"
+   ],
+   "frasi": [
+    "Un'offerta {vantaggiosa}.",
+    "Un accordo {vantaggioso}.",
+    "Una posizione {vantaggiosa}.",
+    "Un prezzo {vantaggioso}.",
+    "Condizioni {vantaggiose}."
+   ],
+   "sbagliate": [
+    "Un'offerta vantaggiosa: paghi il doppio e ricevi la metà.",
+    "Un accordo vantaggioso che ci fa perdere tutto.",
+    "Una posizione vantaggiosa, la peggiore della gara."
+   ]
+  },
+  {
+   "parola": "deplorevole",
+   "tipo": "aggettivo",
+   "definizione": "che merita di essere condannato",
+   "definizione2": "vergognoso",
+   "sinonimi": [
+    "riprovevole",
+    "vergognoso",
+    "biasimevole"
+   ],
+   "contrari": [
+    "lodevole"
+   ],
+   "frasi": [
+    "Un comportamento {deplorevole}.",
+    "Un fatto {deplorevole}.",
+    "In condizioni {deplorevoli}.",
+    "Un gesto {deplorevole}.",
+    "Una situazione {deplorevole}."
+   ],
+   "sbagliate": [
+    "Un gesto deplorevole: ha salvato un bambino dal fiume.",
+    "Condizioni deplorevoli, pulite e perfette.",
+    "Un comportamento deplorevole, gentile e onesto."
+   ]
+  },
+  {
+   "parola": "discreto",
+   "tipo": "aggettivo",
+   "definizione": "abbastanza buono; anche: riservato",
+   "definizione2": "che non dà fastidio",
+   "sinonimi": [
+    "abbastanza buono",
+    "riservato",
+    "moderato"
+   ],
+   "contrari": [
+    "indiscreto",
+    "invadente"
+   ],
+   "frasi": [
+    "Un risultato {discreto}.",
+    "Una persona {discreta}.",
+    "Un {discreto} numero di persone.",
+    "Un vino {discreto}.",
+    "Un'eleganza {discreta}."
+   ],
+   "sbagliate": [
+    "Una persona discreta: racconta i segreti di tutti a tutti.",
+    "Un discreto numero di persone: nessuno.",
+    "Un vicino discreto che spia e commenta tutto."
+   ]
+  },
+  {
+   "parola": "fruttuoso",
+   "tipo": "aggettivo",
+   "definizione": "che dà buoni risultati",
+   "definizione2": "utile",
+   "sinonimi": [
+    "proficuo",
+    "utile",
+    "produttivo"
+   ],
+   "contrari": [
+    "infruttuoso",
+    "inutile"
+   ],
+   "frasi": [
+    "Un incontro {fruttuoso}.",
+    "Una ricerca {fruttuosa}.",
+    "Una collaborazione {fruttuosa}.",
+    "Un anno {fruttuoso}.",
+    "Un dialogo {fruttuoso}."
+   ],
+   "sbagliate": [
+    "Una ricerca fruttuosa: non ha trovato niente.",
+    "Un incontro fruttuoso che non ha portato nessun risultato.",
+    "Un anno fruttuoso, il più vuoto di sempre."
+   ]
+  },
+  {
+   "parola": "irragionevole",
+   "tipo": "aggettivo",
+   "definizione": "senza ragione, assurdo",
+   "definizione2": "esagerato",
+   "sinonimi": [
+    "assurdo",
+    "insensato",
+    "illogico"
+   ],
+   "contrari": [
+    "ragionevole",
+    "sensato"
+   ],
+   "frasi": [
+    "Una pretesa {irragionevole}.",
+    "Un comportamento {irragionevole}.",
+    "Un prezzo {irragionevole}.",
+    "Una paura {irragionevole}.",
+    "Una richiesta {irragionevole}."
+   ],
+   "sbagliate": [
+    "Una richiesta irragionevole: chiedere un bicchiere d'acqua a chi ha sete d'acqua in abbondanza.",
+    "Un prezzo irragionevole: giusto e onesto.",
+    "Una paura irragionevole davanti a un leone affamato e libero."
+   ]
+  },
+  {
+   "parola": "ammirevole",
+   "tipo": "aggettivo",
+   "definizione": "che merita ammirazione",
+   "definizione2": "bello, lodevole",
+   "sinonimi": [
+    "lodevole",
+    "encomiabile",
+    "notevole"
+   ],
+   "contrari": [
+    "deplorevole"
+   ],
+   "frasi": [
+    "Un coraggio {ammirevole}.",
+    "Una costanza {ammirevole}.",
+    "Un gesto {ammirevole}.",
+    "Un lavoro {ammirevole}.",
+    "Una pazienza {ammirevole}."
+   ],
+   "sbagliate": [
+    "Un coraggio ammirevole: è scappato via alla prima difficoltà.",
+    "Una pazienza ammirevole: urla dopo due secondi.",
+    "Un gesto ammirevole: ha rubato la borsa a una signora."
+   ]
+  },
+  {
+   "parola": "problematico",
+   "tipo": "aggettivo",
+   "definizione": "che crea problemi",
+   "definizione2": "difficile, incerto",
+   "sinonimi": [
+    "difficile",
+    "complicato",
+    "critico"
+   ],
+   "contrari": [
+    "facile",
+    "semplice"
+   ],
+   "frasi": [
+    "Una situazione {problematica}.",
+    "Un adolescente {problematico}.",
+    "Un rapporto {problematico}.",
+    "Un aspetto {problematico}.",
+    "Una scelta {problematica}."
+   ],
+   "sbagliate": [
+    "Una situazione problematica: tutto va benissimo e senza difficoltà.",
+    "Un rapporto problematico, sereno e felice.",
+    "Un aspetto problematico che non crea nessun problema."
+   ]
+  },
+  {
+   "parola": "ingiustificato",
+   "tipo": "aggettivo",
+   "definizione": "senza una giusta ragione",
+   "definizione2": "immotivato",
+   "sinonimi": [
+    "immotivato",
+    "infondato",
+    "arbitrario"
+   ],
+   "contrari": [
+    "giustificato"
+   ],
+   "frasi": [
+    "Un'assenza {ingiustificata}.",
+    "Un aumento {ingiustificato}.",
+    "Una paura {ingiustificata}.",
+    "Un ritardo {ingiustificato}.",
+    "Una critica {ingiustificata}."
+   ],
+   "sbagliate": [
+    "Un'assenza ingiustificata, con il certificato medico.",
+    "Un aumento ingiustificato, spiegato con ottimi motivi.",
+    "Una critica ingiustificata, basata su motivi validi."
+   ]
+  },
+  {
+   "parola": "gratificante",
+   "tipo": "aggettivo",
+   "definizione": "che dà soddisfazione",
+   "definizione2": "appagante",
+   "sinonimi": [
+    "soddisfacente",
+    "appagante",
+    "piacevole"
+   ],
+   "contrari": [
+    "frustrante"
+   ],
+   "frasi": [
+    "Un lavoro {gratificante}.",
+    "Un'esperienza {gratificante}.",
+    "È {gratificante} aiutare gli altri.",
+    "Un risultato {gratificante}.",
+    "Un complimento {gratificante}."
+   ],
+   "sbagliate": [
+    "Un lavoro gratificante: noioso, frustrante e senza soddisfazioni.",
+    "Un'esperienza gratificante che ha fatto solo soffrire.",
+    "Un complimento gratificante pieno di offese."
+   ]
+  },
+  {
+   "parola": "controproducente",
+   "tipo": "aggettivo",
+   "definizione": "che ottiene il contrario di quello che si voleva",
+   "definizione2": "dannoso",
+   "sinonimi": [
+    "dannoso",
+    "nocivo",
+    "svantaggioso"
+   ],
+   "contrari": [
+    "utile",
+    "efficace"
+   ],
+   "frasi": [
+    "Una scelta {controproducente}.",
+    "Urlare è {controproducente}.",
+    "Una dieta troppo dura è {controproducente}.",
+    "Un intervento {controproducente}.",
+    "Studiare tutta la notte è {controproducente}."
+   ],
+   "sbagliate": [
+    "Una mossa controproducente, che ha portato esattamente il risultato voluto.",
+    "Una scelta controproducente, utilissima.",
+    "Un consiglio controproducente che ha funzionato perfettamente."
+   ]
+  },
+  {
+   "parola": "deleterio",
+   "tipo": "aggettivo",
+   "definizione": "dannoso, che fa male",
+   "definizione2": "rovinoso",
+   "sinonimi": [
+    "dannoso",
+    "nocivo",
+    "rovinoso"
+   ],
+   "contrari": [
+    "benefico",
+    "salutare"
+   ],
+   "frasi": [
+    "Il fumo è {deleterio} per la salute.",
+    "Un effetto {deleterio}.",
+    "Un'abitudine {deleteria}.",
+    "Influenze {deleterie}.",
+    "Un clima {deleterio}."
+   ],
+   "sbagliate": [
+    "Un'abitudine deleteria come bere acqua e dormire bene.",
+    "Il fumo deleterio fa bene ai polmoni.",
+    "Un effetto deleterio che fa stare meglio tutti."
+   ]
+  },
+  {
+   "parola": "nocivo",
+   "tipo": "aggettivo",
+   "definizione": "che fa male",
+   "definizione2": "dannoso",
+   "sinonimi": [
+    "dannoso",
+    "tossico",
+    "deleterio"
+   ],
+   "contrari": [
+    "innocuo",
+    "benefico"
+   ],
+   "frasi": [
+    "Sostanze {nocive}.",
+    "Il rumore è {nocivo}.",
+    "Un gas {nocivo}.",
+    "Insetti {nocivi}.",
+    "Un comportamento {nocivo}."
+   ],
+   "sbagliate": [
+    "Sostanze nocive come l'acqua pura e l'aria pulita.",
+    "Un gas nocivo che fa bene alla salute.",
+    "Un insetto nocivo utilissimo per l'orto."
+   ]
+  },
+  {
+   "parola": "benefico",
+   "tipo": "aggettivo",
+   "definizione": "che fa bene",
+   "definizione2": "anche: di beneficenza",
+   "sinonimi": [
+    "salutare",
+    "positivo",
+    "vantaggioso"
+   ],
+   "contrari": [
+    "nocivo",
+    "dannoso"
+   ],
+   "frasi": [
+    "Un effetto {benefico}.",
+    "Il sole è {benefico} con moderazione.",
+    "Una pioggia {benefica}.",
+    "Una cena {benefica}.",
+    "Un'influenza {benefica}."
+   ],
+   "sbagliate": [
+    "Un effetto benefico: ha fatto ammalare tutti.",
+    "Un'aria benefica, inquinata e tossica.",
+    "Una pioggia benefica che ha distrutto il raccolto."
+   ]
+  },
+  {
+   "parola": "efficiente",
+   "tipo": "aggettivo",
+   "definizione": "che funziona bene senza sprechi",
+   "definizione2": "produttivo",
+   "sinonimi": [
+    "funzionale",
+    "produttivo",
+    "valido"
+   ],
+   "contrari": [
+    "inefficiente"
+   ],
+   "frasi": [
+    "Un servizio {efficiente}.",
+    "Una segretaria {efficiente}.",
+    "Un motore {efficiente}.",
+    "Un sistema {efficiente}.",
+    "Un'organizzazione {efficiente}."
+   ],
+   "sbagliate": [
+    "Un servizio efficiente: lento, caro e pieno di errori.",
+    "Un motore efficiente che consuma tantissimo e si rompe sempre.",
+    "Un ufficio efficiente che perde tutte le pratiche."
+   ]
+  }
+ ]
+}

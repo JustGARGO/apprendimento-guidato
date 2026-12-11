@@ -1,0 +1,1275 @@
+{
+ "fase": 2,
+ "titolo": "Parole da libro 2 – studiare e ragionare",
+ "parole": [
+  {
+   "parola": "argomentare",
+   "tipo": "verbo",
+   "definizione": "spiegare un'idea dando delle ragioni",
+   "definizione2": "sostenere un'opinione con prove ed esempi",
+   "sinonimi": [
+    "spiegare",
+    "motivare",
+    "sostenere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "All'esame devi {argomentare} la tua risposta, non solo dire sì o no.",
+    "Ha {argomentato} bene perché voleva cambiare lavoro.",
+    "Il professore ci chiede di {argomentare} ogni scelta.",
+    "Non basta avere ragione: bisogna saperla {argomentare}.",
+    "Nel tema bisogna {argomentare} la propria opinione con esempi."
+   ],
+   "sbagliate": [
+    "Ho argomentato le patate per la cena.",
+    "Il gatto argomenta sul tetto tutta la notte.",
+    "Domani vado ad argomentare la macchina dal meccanico."
+   ]
+  },
+  {
+   "parola": "attribuire",
+   "tipo": "verbo",
+   "definizione": "dare, assegnare a qualcuno o a qualcosa",
+   "definizione2": "considerare qualcosa come causa o merito di qualcuno",
+   "sinonimi": [
+    "assegnare",
+    "dare",
+    "riconoscere"
+   ],
+   "contrari": [
+    "togliere"
+   ],
+   "frasi": [
+    "La frase è {attribuita} a Freud, ma non è sicuro che l'abbia detta lui.",
+    "Non {attribuire} a te stesso tutta la colpa.",
+    "Il premio è stato {attribuito} alla squadra migliore.",
+    "Gli esperti {attribuiscono} l'incidente alla nebbia.",
+    "A questa parola si possono {attribuire} due significati."
+   ],
+   "sbagliate": [
+    "Ho attribuito l'acqua alle piante con l'innaffiatoio.",
+    "Il pane attribuisce in forno per mezz'ora.",
+    "Stamattina il cane ha attribuito il postino."
+   ]
+  },
+  {
+   "parola": "circoscrivere",
+   "tipo": "verbo",
+   "definizione": "limitare, chiudere entro un confine",
+   "definizione2": "restringere un problema a una parte precisa",
+   "sinonimi": [
+    "limitare",
+    "delimitare",
+    "restringere"
+   ],
+   "contrari": [
+    "allargare",
+    "estendere"
+   ],
+   "frasi": [
+    "I vigili del fuoco sono riusciti a {circoscrivere} l'incendio.",
+    "Prima di scrivere la tesi devi {circoscrivere} l'argomento.",
+    "Il problema è {circoscritto} a una sola stanza.",
+    "Per studiare meglio, {circoscrivi} le pagine da fare oggi.",
+    "Il medico ha {circoscritto} la zona dell'infezione."
+   ],
+   "sbagliate": [
+    "Ho circoscritto una torta al cioccolato per il compleanno.",
+    "Il treno circoscrive alle otto dalla stazione.",
+    "Mi piace circoscrivere sotto la doccia."
+   ]
+  },
+  {
+   "parola": "desumere",
+   "tipo": "verbo",
+   "definizione": "capire una cosa partendo da altre informazioni",
+   "definizione2": "ricavare una conclusione da quello che si sa",
+   "sinonimi": [
+    "ricavare",
+    "capire",
+    "concludere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Dal suo sorriso ho {desunto} che l'esame era andato bene.",
+    "Dai dati si {desume} che le vendite sono calate.",
+    "Da quello che dici, {desumo} che non vieni alla festa.",
+    "Che cosa si può {desumere} da questo grafico?",
+    "Dalle nuvole si poteva {desumere} che sarebbe piovuto."
+   ],
+   "sbagliate": [
+    "Ho desunto la minestra con il cucchiaio.",
+    "La lavatrice desume i calzini bianchi.",
+    "Il bambino desume sullo scivolo del parco."
+   ]
+  },
+  {
+   "parola": "enunciare",
+   "tipo": "verbo",
+   "definizione": "dire o scrivere in modo chiaro e preciso",
+   "definizione2": "presentare una regola o un'idea con parole esatte",
+   "sinonimi": [
+    "esporre",
+    "formulare",
+    "dichiarare"
+   ],
+   "contrari": [
+    "tacere"
+   ],
+   "frasi": [
+    "Prima dell'esercizio, {enuncia} il teorema.",
+    "Newton ha {enunciato} le leggi del moto.",
+    "Il presidente ha {enunciato} il programma del nuovo governo.",
+    "All'orale devi {enunciare} la regola e poi fare un esempio.",
+    "Il principio è stato {enunciato} per la prima volta nel 1900."
+   ],
+   "sbagliate": [
+    "Ho enunciato le scarpe nell'armadio.",
+    "Il cane enuncia la coda quando è felice.",
+    "Ieri sera abbiamo enunciato la pizza nel forno."
+   ]
+  },
+  {
+   "parola": "concernere",
+   "tipo": "verbo",
+   "definizione": "riguardare, avere a che fare con",
+   "definizione2": "essere legato a un certo argomento",
+   "sinonimi": [
+    "riguardare",
+    "toccare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Le domande {concernono} solo le prime tre lezioni.",
+    "Per tutto ciò che {concerne} l'iscrizione, chiedi in segreteria.",
+    "La legge {concerne} i lavoratori a tempo pieno.",
+    "Questa decisione non ti {concerne}: non preoccuparti.",
+    "Il capitolo {concerne} la memoria a lungo termine."
+   ],
+   "sbagliate": [
+    "Ho concernuto un gelato alla fragola.",
+    "Il fiume concerne verso il mare saltando.",
+    "La gallina concerne due uova al giorno."
+   ]
+  },
+  {
+   "parola": "comportare",
+   "tipo": "verbo",
+   "definizione": "avere come conseguenza",
+   "definizione2": "portare con sé, rendere necessario",
+   "sinonimi": [
+    "implicare",
+    "causare",
+    "richiedere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Cambiare città {comporta} molte spese.",
+    "Il nuovo lavoro {comporta} più responsabilità.",
+    "Saltare le lezioni può {comportare} problemi all'esame.",
+    "Ogni scelta {comporta} dei rischi.",
+    "La malattia {comportava} un lungo riposo."
+   ],
+   "sbagliate": [
+    "Ho comportato la spesa su per le scale con le mani.",
+    "La mucca comporta nel prato verde.",
+    "Stasera comporto i capelli con lo shampoo."
+   ]
+  },
+  {
+   "parola": "conseguire",
+   "tipo": "verbo",
+   "definizione": "ottenere, raggiungere un risultato",
+   "definizione2": "arrivare a qualcosa dopo un impegno",
+   "sinonimi": [
+    "ottenere",
+    "raggiungere",
+    "conquistare"
+   ],
+   "contrari": [
+    "perdere",
+    "fallire"
+   ],
+   "frasi": [
+    "Ha {conseguito} la laurea con il massimo dei voti.",
+    "Per {conseguire} la patente bisogna superare due esami.",
+    "La squadra ha {conseguito} una vittoria importante.",
+    "Con l'impegno si possono {conseguire} grandi risultati.",
+    "Dopo il corso {conseguirai} un attestato."
+   ],
+   "sbagliate": [
+    "Ho conseguito il cane al guinzaglio per strada.",
+    "Il latte consegue sul fuoco se non lo guardi.",
+    "La pioggia ha conseguito tutte le finestre."
+   ]
+  },
+  {
+   "parola": "elaborare",
+   "tipo": "verbo",
+   "definizione": "preparare con cura, costruire pezzo per pezzo",
+   "definizione2": "lavorare su informazioni o sentimenti per capirli",
+   "sinonimi": [
+    "preparare",
+    "costruire",
+    "sviluppare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il gruppo ha {elaborato} un piano per risparmiare.",
+    "Il cervello {elabora} le informazioni che arrivano dagli occhi.",
+    "Ci vuole tempo per {elaborare} un lutto.",
+    "Devo {elaborare} una risposta convincente.",
+    "Il computer {elabora} i dati in pochi secondi."
+   ],
+   "sbagliate": [
+    "Ho elaborato il cane nel parco per un'ora.",
+    "La neve elabora dal cielo in inverno.",
+    "Il bicchiere è elaborato per terra e si è rotto."
+   ]
+  },
+  {
+   "parola": "emergere",
+   "tipo": "verbo",
+   "definizione": "venire fuori, diventare visibile",
+   "definizione2": "farsi notare, distinguersi dagli altri",
+   "sinonimi": [
+    "affiorare",
+    "spuntare",
+    "risaltare"
+   ],
+   "contrari": [
+    "sparire",
+    "nascondersi"
+   ],
+   "frasi": [
+    "Dall'indagine sono {emersi} nuovi dettagli.",
+    "Il sottomarino è {emerso} vicino alla costa.",
+    "Dal colloquio è {emerso} che è molto preparata.",
+    "In classe {emerge} sempre per le sue idee originali.",
+    "Con il tempo la verità {emerge}."
+   ],
+   "sbagliate": [
+    "Ho emerso il tè nella tazza con lo zucchero.",
+    "Il gatto emerge le crocchette in cucina.",
+    "Domani emergo il pacco alla posta."
+   ]
+  },
+  {
+   "parola": "esplicare",
+   "tipo": "verbo",
+   "definizione": "svolgere, mettere in pratica",
+   "definizione2": "fare il proprio lavoro o la propria funzione",
+   "sinonimi": [
+    "svolgere",
+    "esercitare",
+    "compiere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il farmaco {esplica} il suo effetto dopo un'ora.",
+    "Il sindaco {esplica} le sue funzioni in comune.",
+    "Ognuno deve {esplicare} il proprio compito con cura.",
+    "Gli ormoni {esplicano} la loro azione in tutto il corpo.",
+    "Il volontario {esplica} attività di assistenza agli anziani."
+   ],
+   "sbagliate": [
+    "Ho esplicato i biscotti nel latte.",
+    "Il vento esplica i capelli tutti in disordine.",
+    "La lampada esplica perché si è bruciata."
+   ]
+  },
+  {
+   "parola": "fornire",
+   "tipo": "verbo",
+   "definizione": "dare ciò che serve",
+   "definizione2": "procurare, mettere a disposizione",
+   "sinonimi": [
+    "dare",
+    "procurare",
+    "offrire"
+   ],
+   "contrari": [
+    "togliere",
+    "negare"
+   ],
+   "frasi": [
+    "L'azienda {fornisce} i computer ai dipendenti.",
+    "Puoi {fornirmi} qualche informazione in più?",
+    "Il libro {fornisce} molti esempi pratici.",
+    "Bisogna {fornire} un documento d'identità.",
+    "Il testimone ha {fornito} una descrizione precisa."
+   ],
+   "sbagliate": [
+    "Ho fornito la torta in forno troppo a lungo.",
+    "Il fiume fornisce le scarpe ai pesci quando dormono.",
+    "Il gatto ha fornito sotto il letto tutto il giorno."
+   ]
+  },
+  {
+   "parola": "garantire",
+   "tipo": "verbo",
+   "definizione": "assicurare, promettere che una cosa ci sarà",
+   "definizione2": "proteggere, rendere sicuro",
+   "sinonimi": [
+    "assicurare",
+    "promettere",
+    "tutelare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ti {garantisco} che domani sarò puntuale.",
+    "La Costituzione {garantisce} il diritto allo studio.",
+    "Il negozio {garantisce} il prodotto per due anni.",
+    "Lo studio regolare non {garantisce} il trenta, ma aiuta molto.",
+    "La cintura {garantisce} più sicurezza in macchina."
+   ],
+   "sbagliate": [
+    "Ho garantito gli spaghetti nell'acqua bollente.",
+    "Il pesce garantisce nell'acquario tutto il giorno.",
+    "Stamattina il cielo garantiva di blu."
+   ]
+  },
+  {
+   "parola": "integrare",
+   "tipo": "verbo",
+   "definizione": "aggiungere ciò che manca per completare",
+   "definizione2": "far entrare qualcuno in un gruppo, includerlo",
+   "sinonimi": [
+    "completare",
+    "aggiungere",
+    "includere"
+   ],
+   "contrari": [
+    "escludere",
+    "togliere"
+   ],
+   "frasi": [
+    "Devo {integrare} gli appunti con il libro.",
+    "La scuola aiuta a {integrare} i nuovi arrivati.",
+    "Il medico consiglia di {integrare} la dieta con la vitamina D.",
+    "Le due teorie si possono {integrare}.",
+    "Si è {integrato} subito nella nuova squadra."
+   ],
+   "sbagliate": [
+    "Ho integrato il ghiaccio fino a farlo sciogliere al sole.",
+    "Il cane integra quando vede il gatto.",
+    "La sveglia integra alle sette ogni mattina."
+   ]
+  },
+  {
+   "parola": "manifestare",
+   "tipo": "verbo",
+   "definizione": "mostrare, far vedere",
+   "definizione2": "protestare in pubblico per un'idea",
+   "sinonimi": [
+    "mostrare",
+    "esprimere",
+    "protestare"
+   ],
+   "contrari": [
+    "nascondere"
+   ],
+   "frasi": [
+    "Il bambino {manifesta} la sua gioia saltando.",
+    "I sintomi si {manifestano} dopo qualche giorno.",
+    "Migliaia di persone hanno {manifestato} in piazza per il clima.",
+    "Ha {manifestato} il desiderio di cambiare corso.",
+    "La rabbia a volte si {manifesta} con il silenzio."
+   ],
+   "sbagliate": [
+    "Ho manifestato il riso con l'acqua salata.",
+    "La macchina manifesta benzina dal tubo.",
+    "Le scarpe manifestano sotto il letto."
+   ]
+  },
+  {
+   "parola": "perseguire",
+   "tipo": "verbo",
+   "definizione": "cercare di raggiungere un obiettivo con costanza",
+   "definizione2": "punire secondo la legge",
+   "sinonimi": [
+    "inseguire",
+    "cercare",
+    "puntare a"
+   ],
+   "contrari": [
+    "rinunciare"
+   ],
+   "frasi": [
+    "Ha sempre {perseguito} il sogno di diventare medico.",
+    "L'associazione {persegue} fini di beneficenza.",
+    "Chi evade le tasse viene {perseguito} dalla legge.",
+    "Per {perseguire} un obiettivo serve pazienza.",
+    "Il governo {persegue} una politica di risparmio."
+   ],
+   "sbagliate": [
+    "Ho perseguito il latte nel caffè.",
+    "La finestra persegue quando c'è vento.",
+    "Il pane perseguito è nel sacchetto."
+   ]
+  },
+  {
+   "parola": "precisare",
+   "tipo": "verbo",
+   "definizione": "dire in modo più esatto",
+   "definizione2": "aggiungere un dettaglio per evitare dubbi",
+   "sinonimi": [
+    "specificare",
+    "chiarire",
+    "puntualizzare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Vorrei {precisare} che non è stata colpa mia.",
+    "Il professore ha {precisato} che l'esame è scritto.",
+    "{Preciso}: la riunione è alle tre, non alle quattro.",
+    "Nella mail ha {precisato} l'indirizzo esatto.",
+    "Puoi {precisare} meglio che cosa intendi?"
+   ],
+   "sbagliate": [
+    "Ho precisato la lavatrice con il detersivo.",
+    "Il cane precisa la palla nel giardino.",
+    "La neve si precisa al sole."
+   ]
+  },
+  {
+   "parola": "predisporre",
+   "tipo": "verbo",
+   "definizione": "preparare in anticipo",
+   "definizione2": "rendere qualcuno più incline a qualcosa",
+   "sinonimi": [
+    "preparare",
+    "organizzare",
+    "allestire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'ospedale ha {predisposto} dei letti in più.",
+    "Bisogna {predisporre} tutto prima dell'arrivo degli ospiti.",
+    "Il fumo {predispone} a molte malattie.",
+    "Il comune ha {predisposto} un piano per la neve.",
+    "Ho {predisposto} i documenti per la domanda."
+   ],
+   "sbagliate": [
+    "Ho predisposto il gelato perché avevo fame.",
+    "Il gatto predispone sul divano.",
+    "Il sole predispone e diventa notte."
+   ]
+  },
+  {
+   "parola": "rilevare",
+   "tipo": "verbo",
+   "definizione": "notare, accorgersi di qualcosa",
+   "definizione2": "misurare con uno strumento; anche: prendere il posto di qualcuno",
+   "sinonimi": [
+    "notare",
+    "osservare",
+    "misurare"
+   ],
+   "contrari": [
+    "trascurare"
+   ],
+   "frasi": [
+    "Il termometro ha {rilevato} 38 gradi di febbre.",
+    "L'insegnante ha {rilevato} alcuni errori nel compito.",
+    "Il sensore {rileva} il fumo e fa suonare l'allarme.",
+    "Un nuovo proprietario ha {rilevato} il bar.",
+    "Dalle analisi non si {rileva} niente di strano."
+   ],
+   "sbagliate": [
+    "Ho rilevato una fetta di torta e l'ho mangiata.",
+    "Il fiume rileva tra le montagne.",
+    "La porta si è rilevata nell'acqua."
+   ]
+  },
+  {
+   "parola": "sopperire",
+   "tipo": "verbo",
+   "definizione": "rimediare a una mancanza",
+   "definizione2": "compensare quello che manca con altro",
+   "sinonimi": [
+    "rimediare",
+    "compensare",
+    "supplire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Con l'impegno {sopperisce} alla mancanza di esperienza.",
+    "Il volontariato {sopperisce} alla carenza di personale.",
+    "Abbiamo usato le torce per {sopperire} al buio.",
+    "Gli appunti degli altri possono {sopperire} a una lezione persa.",
+    "La rete wi-fi del bar {sopperisce} a quella di casa."
+   ],
+   "sbagliate": [
+    "Ho sopperito la minestra perché era fredda.",
+    "Il cane sopperisce quando vede il gatto.",
+    "La radio sopperisce le canzoni a tutto volume."
+   ]
+  },
+  {
+   "parola": "sussistere",
+   "tipo": "verbo",
+   "definizione": "esistere, esserci davvero",
+   "definizione2": "essere valido, avere fondamento",
+   "sinonimi": [
+    "esistere",
+    "esserci",
+    "persistere"
+   ],
+   "contrari": [
+    "mancare"
+   ],
+   "frasi": [
+    "Non {sussistono} motivi per preoccuparsi.",
+    "Il problema {sussiste} anche dopo la riparazione.",
+    "Se {sussistono} i requisiti, puoi chiedere la borsa di studio.",
+    "Tra i due fatti {sussiste} un legame.",
+    "Il pericolo non {sussiste} più."
+   ],
+   "sbagliate": [
+    "Ho sussistito il caffè nella tazza.",
+    "Il pallone sussiste dalla finestra.",
+    "La pizza sussiste nel forno a legna."
+   ]
+  },
+  {
+   "parola": "trarre",
+   "tipo": "verbo",
+   "definizione": "tirare fuori, ricavare",
+   "definizione2": "ottenere qualcosa da una situazione",
+   "sinonimi": [
+    "ricavare",
+    "ottenere",
+    "tirare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Dobbiamo {trarre} le conclusioni dall'esperimento.",
+    "Ha {tratto} vantaggio dalla situazione.",
+    "Da ogni errore si può {trarre} una lezione.",
+    "Il film è {tratto} da un romanzo famoso.",
+    "Non {trarre} giudizi affrettati."
+   ],
+   "sbagliate": [
+    "Ho tratto il bucato con il ferro da stiro e la musica.",
+    "Il pesce trae a nuoto nel bicchiere di vino.",
+    "La sedia trae da sola fino al balcone ogni giorno."
+   ]
+  },
+  {
+   "parola": "vertere",
+   "tipo": "verbo",
+   "definizione": "riguardare, avere come argomento",
+   "definizione2": "essere centrato su un tema",
+   "sinonimi": [
+    "riguardare",
+    "trattare",
+    "concernere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'esame {verte} sulle prime dieci lezioni.",
+    "La discussione {verteva} sul prezzo della casa.",
+    "Su che cosa {verte} la tua tesi?",
+    "Il colloquio {verterà} sulle tue esperienze di lavoro.",
+    "La lite {verteva} su chi dovesse lavare i piatti."
+   ],
+   "sbagliate": [
+    "Ho vertuto l'acqua nel vaso dei fiori.",
+    "Il cane verte dietro la palla.",
+    "Il treno verte alla stazione centrale."
+   ]
+  },
+  {
+   "parola": "avvalorare",
+   "tipo": "verbo",
+   "definizione": "rendere più credibile",
+   "definizione2": "dare forza a un'idea con nuove prove",
+   "sinonimi": [
+    "confermare",
+    "rafforzare",
+    "sostenere"
+   ],
+   "contrari": [
+    "smentire",
+    "indebolire"
+   ],
+   "frasi": [
+    "Le nuove prove {avvalorano} la sua versione.",
+    "I risultati {avvalorano} l'ipotesi del ricercatore.",
+    "La foto {avvalora} quello che ha raccontato.",
+    "Niente {avvalora} questa voce: è solo un pettegolezzo.",
+    "Il secondo esperimento ha {avvalorato} il primo."
+   ],
+   "sbagliate": [
+    "Ho avvalorato il gatto nella cesta.",
+    "La pioggia avvalora sui vetri.",
+    "Il caffè avvalorato è freddo."
+   ]
+  },
+  {
+   "parola": "comprovare",
+   "tipo": "verbo",
+   "definizione": "dimostrare con prove",
+   "definizione2": "confermare che una cosa è vera",
+   "sinonimi": [
+    "dimostrare",
+    "provare",
+    "confermare"
+   ],
+   "contrari": [
+    "smentire"
+   ],
+   "frasi": [
+    "Serve un certificato che {comprovi} la malattia.",
+    "I documenti {comprovano} che ha pagato.",
+    "È una persona di {comprovata} esperienza.",
+    "Le analisi hanno {comprovato} la diagnosi.",
+    "Bisogna {comprovare} la residenza con una bolletta."
+   ],
+   "sbagliate": [
+    "Ho comprovato le scarpe nuove ballando.",
+    "Il gatto comprova sul tetto.",
+    "La pasta comprova nell'acqua per dieci minuti."
+   ]
+  },
+  {
+   "parola": "confutare",
+   "tipo": "verbo",
+   "definizione": "dimostrare che un'idea è sbagliata",
+   "definizione2": "rispondere a una tesi mostrando che non regge",
+   "sinonimi": [
+    "smentire",
+    "contestare",
+    "ribattere"
+   ],
+   "contrari": [
+    "confermare",
+    "sostenere"
+   ],
+   "frasi": [
+    "Lo scienziato ha {confutato} la vecchia teoria.",
+    "Non è facile {confutare} un argomento così forte.",
+    "L'avvocato ha {confutato} le accuse una per una.",
+    "Un solo esperimento può {confutare} un'ipotesi.",
+    "Ha {confutato} le critiche con dati precisi."
+   ],
+   "sbagliate": [
+    "Ho confutato le uova per fare la frittata.",
+    "Il treno confuta in galleria.",
+    "La nonna confuta i calzini di lana."
+   ]
+  },
+  {
+   "parola": "corroborare",
+   "tipo": "verbo",
+   "definizione": "rafforzare con altre prove",
+   "definizione2": "rendere più solido, dare sostegno",
+   "sinonimi": [
+    "confermare",
+    "rafforzare",
+    "avvalorare"
+   ],
+   "contrari": [
+    "indebolire",
+    "smentire"
+   ],
+   "frasi": [
+    "Le testimonianze {corroborano} la versione della polizia.",
+    "I nuovi dati hanno {corroborato} la teoria.",
+    "Serve un esempio per {corroborare} la tua tesi.",
+    "Le analisi {corroborano} il sospetto del medico.",
+    "La ricerca è {corroborata} da molti studi."
+   ],
+   "sbagliate": [
+    "Ho corroborato i fiori nel giardino con l'acqua.",
+    "La lavatrice corrobora i panni.",
+    "Il gatto corrobora dietro il topo."
+   ]
+  },
+  {
+   "parola": "smentire",
+   "tipo": "verbo",
+   "definizione": "dire che una notizia non è vera",
+   "definizione2": "dimostrare che una previsione era sbagliata",
+   "sinonimi": [
+    "negare",
+    "contraddire",
+    "confutare"
+   ],
+   "contrari": [
+    "confermare"
+   ],
+   "frasi": [
+    "L'attore ha {smentito} la notizia del matrimonio.",
+    "I fatti hanno {smentito} le previsioni.",
+    "Il comune {smentisce}: le scuole restano aperte.",
+    "Hai {smentito} le mie previsioni: pensavo che non ce l'avresti fatta.",
+    "La notizia è stata {smentita} il giorno dopo."
+   ],
+   "sbagliate": [
+    "Ho smentito la zuppa con il mestolo.",
+    "Il sole smentisce dietro le montagne.",
+    "La sedia smentita è in cucina."
+   ]
+  },
+  {
+   "parola": "attestare",
+   "tipo": "verbo",
+   "definizione": "dichiarare in modo ufficiale che una cosa è vera",
+   "definizione2": "essere la prova di qualcosa",
+   "sinonimi": [
+    "certificare",
+    "dimostrare",
+    "confermare"
+   ],
+   "contrari": [
+    "smentire"
+   ],
+   "frasi": [
+    "Il certificato {attesta} che hai frequentato il corso.",
+    "I documenti {attestano} la sua presenza in città.",
+    "Il medico ha {attestato} la malattia.",
+    "Queste rovine {attestano} che qui c'era una città.",
+    "Il diploma {attesta} il titolo di studio."
+   ],
+   "sbagliate": [
+    "Ho attestato il pane con la marmellata.",
+    "Il cane attesta nella cuccia.",
+    "La pioggia attesta sui tetti."
+   ]
+  },
+  {
+   "parola": "ribadire",
+   "tipo": "verbo",
+   "definizione": "ripetere con forza una cosa già detta",
+   "definizione2": "confermare di nuovo un'idea",
+   "sinonimi": [
+    "ripetere",
+    "confermare",
+    "sottolineare"
+   ],
+   "contrari": [
+    "ritrattare"
+   ],
+   "frasi": [
+    "Il professore ha {ribadito} che l'esame è difficile.",
+    "Voglio {ribadire} che non sono d'accordo.",
+    "Il sindaco ha {ribadito} il divieto di parcheggio.",
+    "Te lo {ribadisco}: domani si parte presto.",
+    "Nell'ultima pagina l'autore {ribadisce} la sua tesi."
+   ],
+   "sbagliate": [
+    "Ho ribadito la minestra nel piatto.",
+    "Il gatto ribadisce sulla finestra.",
+    "Il treno ribadisce in orario."
+   ]
+  },
+  {
+   "parola": "contemplare",
+   "tipo": "verbo",
+   "definizione": "prevedere, includere",
+   "definizione2": "guardare a lungo con ammirazione",
+   "sinonimi": [
+    "prevedere",
+    "includere",
+    "ammirare"
+   ],
+   "contrari": [
+    "escludere"
+   ],
+   "frasi": [
+    "Il regolamento non {contempla} questa situazione.",
+    "Siamo rimasti a {contemplare} il tramonto.",
+    "La legge {contempla} delle eccezioni.",
+    "Il contratto {contempla} un mese di prova.",
+    "Restava ore a {contemplare} il mare."
+   ],
+   "sbagliate": [
+    "Ho contemplato l'acqua bollente per il tè.",
+    "La lavatrice contempla i calzini.",
+    "Il cane ha contemplato il postino morso."
+   ]
+  },
+  {
+   "parola": "delimitare",
+   "tipo": "verbo",
+   "definizione": "segnare i confini di qualcosa",
+   "definizione2": "stabilire fin dove arriva una cosa",
+   "sinonimi": [
+    "circoscrivere",
+    "limitare",
+    "recintare"
+   ],
+   "contrari": [
+    "estendere"
+   ],
+   "frasi": [
+    "Una siepe {delimita} il giardino.",
+    "La polizia ha {delimitato} la zona dell'incidente.",
+    "Prima di iniziare {delimitiamo} il campo di ricerca.",
+    "Le righe {delimitano} il campo da gioco.",
+    "Il fiume {delimita} il confine tra i due paesi."
+   ],
+   "sbagliate": [
+    "Ho delimitato il succo d'arancia con la cannuccia.",
+    "Il bambino delimita perché ha sonno.",
+    "La torta delimita in forno."
+   ]
+  },
+  {
+   "parola": "designare",
+   "tipo": "verbo",
+   "definizione": "scegliere qualcuno per un compito",
+   "definizione2": "indicare, dare un nome a qualcosa",
+   "sinonimi": [
+    "nominare",
+    "scegliere",
+    "indicare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "È stata {designata} come rappresentante di classe.",
+    "Il comitato {designerà} il vincitore domani.",
+    "Con questa parola si {designa} un tipo di memoria.",
+    "L'azienda ha {designato} un nuovo direttore.",
+    "Il luogo {designato} per l'incontro è la biblioteca."
+   ],
+   "sbagliate": [
+    "Ho designato le patate per fare il purè.",
+    "Il cane designa nella cuccia.",
+    "La finestra si è designata per il vento."
+   ]
+  },
+  {
+   "parola": "discernere",
+   "tipo": "verbo",
+   "definizione": "distinguere bene una cosa dall'altra",
+   "definizione2": "capire che cosa è giusto e che cosa no",
+   "sinonimi": [
+    "distinguere",
+    "riconoscere",
+    "separare"
+   ],
+   "contrari": [
+    "confondere"
+   ],
+   "frasi": [
+    "Bisogna saper {discernere} le notizie vere da quelle false.",
+    "Al buio non riuscivo a {discernere} le forme.",
+    "Un bambino piccolo non sa ancora {discernere} il pericolo.",
+    "Il giudice deve {discernere} il vero dal falso.",
+    "Con l'esperienza impari a {discernere} chi ti vuole bene."
+   ],
+   "sbagliate": [
+    "Ho discernuto la torta con la panna.",
+    "Il gatto discerne sul divano.",
+    "Il fiume discerne dalla montagna."
+   ]
+  },
+  {
+   "parola": "esulare",
+   "tipo": "verbo",
+   "definizione": "essere fuori da un argomento o da un compito",
+   "definizione2": "non rientrare in qualcosa",
+   "sinonimi": [
+    "uscire",
+    "non riguardare"
+   ],
+   "contrari": [
+    "rientrare"
+   ],
+   "frasi": [
+    "Questa domanda {esula} dal programma d'esame.",
+    "Il problema {esula} dalle mie competenze.",
+    "Ciò che dici {esula} dal tema della riunione.",
+    "Il caso {esula} dai compiti della polizia locale.",
+    "Sono argomenti che {esulano} dal corso."
+   ],
+   "sbagliate": [
+    "Ho esulato il riso nell'acqua.",
+    "Il cane esula nel giardino.",
+    "La pioggia esula sulle foglie."
+   ]
+  },
+  {
+   "parola": "inferire",
+   "tipo": "verbo",
+   "definizione": "ricavare una conclusione con il ragionamento",
+   "definizione2": "capire qualcosa che non si vede, partendo da indizi",
+   "sinonimi": [
+    "dedurre",
+    "ricavare",
+    "desumere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Dai dati possiamo {inferire} che la cura funziona.",
+    "Gli psicologi {inferiscono} i processi mentali dal comportamento.",
+    "Da questi indizi si {inferisce} chi è il colpevole.",
+    "Non possiamo {inferire} troppo da un solo caso.",
+    "Dal suo tono ho {inferito} che era arrabbiato."
+   ],
+   "sbagliate": [
+    "Ho inferito il cappotto perché faceva freddo.",
+    "Il gatto inferisce sul tetto.",
+    "La zuppa inferisce nella pentola."
+   ]
+  },
+  {
+   "parola": "avallare",
+   "tipo": "verbo",
+   "definizione": "approvare, dare il proprio appoggio",
+   "definizione2": "garantire per qualcuno o qualcosa",
+   "sinonimi": [
+    "approvare",
+    "appoggiare",
+    "sostenere"
+   ],
+   "contrari": [
+    "respingere",
+    "disapprovare"
+   ],
+   "frasi": [
+    "Il direttore ha {avallato} la proposta.",
+    "Non posso {avallare} un comportamento così.",
+    "La ricerca è stata {avallata} da esperti internazionali.",
+    "Il consiglio ha {avallato} la spesa.",
+    "Tacere vuol dire a volte {avallare} un'ingiustizia."
+   ],
+   "sbagliate": [
+    "Ho avallato il panino in due morsi.",
+    "Il cane avalla per strada.",
+    "La pioggia avalla dalle nuvole."
+   ]
+  },
+  {
+   "parola": "convalidare",
+   "tipo": "verbo",
+   "definizione": "rendere valido in modo ufficiale",
+   "definizione2": "confermare che una cosa è giusta",
+   "sinonimi": [
+    "confermare",
+    "approvare",
+    "validare"
+   ],
+   "contrari": [
+    "annullare"
+   ],
+   "frasi": [
+    "Ricordati di {convalidare} il biglietto prima di salire.",
+    "L'università ha {convalidato} gli esami fatti all'estero.",
+    "I risultati {convalidano} l'ipotesi.",
+    "Il giudice ha {convalidato} l'arresto.",
+    "Il tirocinio è stato {convalidato} come esame."
+   ],
+   "sbagliate": [
+    "Ho convalidato la minestra con il pepe.",
+    "Il gatto convalida sul letto.",
+    "La neve convalida in primavera."
+   ]
+  },
+  {
+   "parola": "esporre",
+   "tipo": "verbo",
+   "definizione": "spiegare, presentare con ordine",
+   "definizione2": "mettere in mostra; anche: mettere in pericolo",
+   "sinonimi": [
+    "spiegare",
+    "presentare",
+    "mostrare"
+   ],
+   "contrari": [
+    "nascondere"
+   ],
+   "frasi": [
+    "All'orale devi {esporre} l'argomento con ordine.",
+    "Il museo {espone} quadri del Seicento.",
+    "Non {esporre} la pelle al sole nelle ore più calde.",
+    "Ha {esposto} il suo progetto al capo.",
+    "Il negozio {espone} i saldi in vetrina."
+   ],
+   "sbagliate": [
+    "Ho esposto il latte nel caffè per addolcirlo.",
+    "Il cane espone nella cuccia.",
+    "La porta espone quando piove."
+   ]
+  },
+  {
+   "parola": "formulare",
+   "tipo": "verbo",
+   "definizione": "esprimere con parole precise",
+   "definizione2": "preparare una domanda, un'ipotesi o una proposta",
+   "sinonimi": [
+    "esprimere",
+    "enunciare",
+    "elaborare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il ricercatore {formula} un'ipotesi e poi la controlla.",
+    "Prova a {formulare} la domanda in un altro modo.",
+    "Ha {formulato} una proposta interessante.",
+    "Non so come {formulare} questa richiesta.",
+    "Ti {formulo} i miei migliori auguri."
+   ],
+   "sbagliate": [
+    "Ho formulato la pasta con il sugo.",
+    "Il gatto formula sul tetto.",
+    "Il treno è formulato in galleria."
+   ]
+  },
+  {
+   "parola": "ipotizzare",
+   "tipo": "verbo",
+   "definizione": "immaginare una possibile spiegazione",
+   "definizione2": "fare un'ipotesi, supporre",
+   "sinonimi": [
+    "supporre",
+    "immaginare",
+    "presumere"
+   ],
+   "contrari": [
+    "escludere"
+   ],
+   "frasi": [
+    "I medici {ipotizzano} un'allergia.",
+    "Possiamo {ipotizzare} che il treno sia in ritardo per la neve.",
+    "Freud {ipotizzava} l'esistenza dell'inconscio.",
+    "{Ipotizziamo} di avere mille euro: come li spendi?",
+    "La polizia non {ipotizza} un furto."
+   ],
+   "sbagliate": [
+    "Ho ipotizzato le uova nella padella.",
+    "Il cane ipotizza dietro la palla.",
+    "La finestra ipotizza al vento."
+   ]
+  },
+  {
+   "parola": "postulare",
+   "tipo": "verbo",
+   "definizione": "dare per vera un'idea senza dimostrarla",
+   "definizione2": "considerare necessaria una cosa come punto di partenza",
+   "sinonimi": [
+    "supporre",
+    "presupporre",
+    "ammettere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Freud {postula} l'esistenza dell'inconscio.",
+    "La teoria {postula} che la mente sia come un computer.",
+    "Hull {postulava} delle variabili tra stimolo e risposta.",
+    "Per spiegare il fenomeno bisogna {postulare} una causa nascosta.",
+    "Gli scienziati {postularono} l'esistenza di una particella."
+   ],
+   "sbagliate": [
+    "Ho postulato una lettera alla posta.",
+    "Il gatto postula sul divano.",
+    "La pioggia postula forte stasera."
+   ]
+  },
+  {
+   "parola": "puntualizzare",
+   "tipo": "verbo",
+   "definizione": "precisare un punto per evitare errori",
+   "definizione2": "chiarire un dettaglio con esattezza",
+   "sinonimi": [
+    "precisare",
+    "chiarire",
+    "specificare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Vorrei {puntualizzare} che il ritardo non dipende da me.",
+    "Il professore ha {puntualizzato} la data dell'esame.",
+    "Ci tiene sempre a {puntualizzare} ogni dettaglio.",
+    "Lasciami {puntualizzare} una cosa.",
+    "Il comunicato {puntualizza} gli orari di apertura."
+   ],
+   "sbagliate": [
+    "Ho puntualizzato il prosciutto nel panino.",
+    "Il cane puntualizza la coda.",
+    "La lavatrice puntualizza i calzini."
+   ]
+  },
+  {
+   "parola": "schematizzare",
+   "tipo": "verbo",
+   "definizione": "riassumere con uno schema",
+   "definizione2": "ridurre all'essenziale, semplificare",
+   "sinonimi": [
+    "riassumere",
+    "semplificare",
+    "sintetizzare"
+   ],
+   "contrari": [
+    "dettagliare"
+   ],
+   "frasi": [
+    "Per studiare meglio, {schematizza} ogni capitolo.",
+    "Il professore ha {schematizzato} la teoria alla lavagna.",
+    "Non {schematizzare} troppo: si perdono dei pezzi.",
+    "Ho {schematizzato} la lezione in una pagina.",
+    "La mappa {schematizza} i concetti principali."
+   ],
+   "sbagliate": [
+    "Ho schematizzato il gelato al cioccolato.",
+    "Il gatto schematizza sul tetto.",
+    "La pioggia schematizza dalle nuvole."
+   ]
+  },
+  {
+   "parola": "suffragare",
+   "tipo": "verbo",
+   "definizione": "sostenere con prove",
+   "definizione2": "rendere più credibile una tesi",
+   "sinonimi": [
+    "sostenere",
+    "confermare",
+    "avvalorare"
+   ],
+   "contrari": [
+    "smentire"
+   ],
+   "frasi": [
+    "La teoria è {suffragata} da molti esperimenti.",
+    "Devi {suffragare} la tua idea con dei dati.",
+    "Nessuna prova {suffraga} questa accusa.",
+    "Le statistiche {suffragano} la tesi dell'autore.",
+    "È un'ipotesi non ancora {suffragata} dai fatti."
+   ],
+   "sbagliate": [
+    "Ho suffragato la pasta nel colino.",
+    "Il cane suffraga nel parco.",
+    "La neve suffraga sotto il sole."
+   ]
+  },
+  {
+   "parola": "differire",
+   "tipo": "verbo",
+   "definizione": "essere diverso",
+   "definizione2": "rimandare a un altro momento",
+   "sinonimi": [
+    "distinguersi",
+    "rimandare",
+    "posticipare"
+   ],
+   "contrari": [
+    "coincidere",
+    "anticipare"
+   ],
+   "frasi": [
+    "Le due teorie {differiscono} su un punto importante.",
+    "La riunione è stata {differita} a lunedì.",
+    "In che cosa {differisce} la Gestalt dal comportamentismo?",
+    "I risultati {differiscono} di poco.",
+    "Il pagamento è {differito} di un mese."
+   ],
+   "sbagliate": [
+    "Ho differito il caffè con lo zucchero.",
+    "Il gatto differisce sul tappeto.",
+    "La pioggia differisce i vetri."
+   ]
+  },
+  {
+   "parola": "determinare",
+   "tipo": "verbo",
+   "definizione": "causare, provocare",
+   "definizione2": "stabilire con precisione",
+   "sinonimi": [
+    "causare",
+    "stabilire",
+    "decidere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il ghiaccio ha {determinato} l'incidente.",
+    "Gli esperti devono {determinare} l'età del reperto.",
+    "I geni non {determinano} tutto il nostro carattere.",
+    "Il voto finale è {determinato} dallo scritto e dall'orale.",
+    "Bisogna {determinare} le cause del problema."
+   ],
+   "sbagliate": [
+    "Ho determinato i biscotti nel latte.",
+    "Il cane determina dietro la porta.",
+    "La finestra si determina con il vento."
+   ]
+  },
+  {
+   "parola": "derivare",
+   "tipo": "verbo",
+   "definizione": "venire da, avere origine da",
+   "definizione2": "essere la conseguenza di qualcosa",
+   "sinonimi": [
+    "provenire",
+    "nascere",
+    "discendere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La parola \"psicologia\" {deriva} dal greco.",
+    "Il cognitivismo {deriva} dal comportamentismo.",
+    "Molti problemi {derivano} dalla mancanza di sonno.",
+    "Da questa scelta {derivano} molte conseguenze.",
+    "Il suo cognome {deriva} da un mestiere antico."
+   ],
+   "sbagliate": [
+    "Ho derivato il pane nel forno.",
+    "Il gatto deriva sul letto.",
+    "La sedia deriva la cena."
+   ]
+  },
+  {
+   "parola": "consentire",
+   "tipo": "verbo",
+   "definizione": "permettere",
+   "definizione2": "rendere possibile",
+   "sinonimi": [
+    "permettere",
+    "autorizzare",
+    "concedere"
+   ],
+   "contrari": [
+    "vietare",
+    "impedire"
+   ],
+   "frasi": [
+    "Il regolamento non {consente} di usare il telefono in aula.",
+    "La borsa di studio mi {consente} di non lavorare.",
+    "Il tempo non ci ha {consentito} di finire.",
+    "La risonanza {consente} di vedere il cervello.",
+    "Mi {consenta} di dire una cosa."
+   ],
+   "sbagliate": [
+    "Ho consentito la zuppa nel piatto.",
+    "Il cane consente sotto il tavolo.",
+    "La pioggia consente dalle nuvole."
+   ]
+  },
+  {
+   "parola": "mediare",
+   "tipo": "verbo",
+   "definizione": "fare da tramite tra due parti",
+   "definizione2": "aiutare due persone in lite a trovare un accordo",
+   "sinonimi": [
+    "intervenire",
+    "conciliare",
+    "collegare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'insegnante ha {mediato} tra i due studenti.",
+    "Le variabili intervenienti {mediano} tra stimolo e risposta.",
+    "Un avvocato può {mediare} nella separazione.",
+    "Ha cercato di {mediare}, ma nessuno voleva cedere.",
+    "Il linguaggio {media} il rapporto con gli altri."
+   ],
+   "sbagliate": [
+    "Ho mediato le patate in padella.",
+    "Il gatto media sul tetto.",
+    "La neve media sulle montagne."
+   ]
+  }
+ ]
+}

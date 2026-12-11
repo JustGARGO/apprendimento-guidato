@@ -1,0 +1,1349 @@
+{
+ "fase": 19,
+ "titolo": "Parole da libro 19 – aggettivi da testo difficile",
+ "parole": [
+  {
+   "parola": "capzioso",
+   "tipo": "aggettivo",
+   "definizione": "fatto apposta per ingannare",
+   "definizione2": "insidioso",
+   "sinonimi": [
+    "ingannevole",
+    "insidioso",
+    "tendenzioso"
+   ],
+   "contrari": [
+    "leale",
+    "chiaro"
+   ],
+   "frasi": [
+    "Una domanda {capziosa}.",
+    "Un ragionamento {capzioso}.",
+    "Un'interpretazione {capziosa} della legge.",
+    "Argomenti {capziosi}.",
+    "Un quesito {capzioso}."
+   ],
+   "sbagliate": [
+    "Una domanda capziosa, semplice e onesta, senza trabocchetti.",
+    "Un ragionamento capzioso, leale e trasparente.",
+    "Il cane capzioso dorme sul divano e sogna le nuvole viola."
+   ]
+  },
+  {
+   "parola": "fuorviante",
+   "tipo": "aggettivo",
+   "definizione": "che porta fuori strada",
+   "definizione2": "che inganna",
+   "sinonimi": [
+    "ingannevole",
+    "depistante",
+    "equivoco"
+   ],
+   "contrari": [
+    "chiaro",
+    "esatto"
+   ],
+   "frasi": [
+    "Un titolo {fuorviante}.",
+    "Informazioni {fuorvianti}.",
+    "Un confronto {fuorviante}.",
+    "Una pubblicità {fuorviante}.",
+    "Una domanda {fuorviante}."
+   ],
+   "sbagliate": [
+    "Un titolo fuorviante che spiega esattamente il contenuto.",
+    "Una pubblicità fuorviante, onesta e precisa.",
+    "Informazioni fuorvianti, chiare e corrette."
+   ]
+  },
+  {
+   "parola": "laconico",
+   "tipo": "aggettivo",
+   "definizione": "che usa pochissime parole",
+   "definizione2": "molto breve",
+   "sinonimi": [
+    "conciso",
+    "stringato",
+    "essenziale"
+   ],
+   "contrari": [
+    "prolisso",
+    "loquace"
+   ],
+   "frasi": [
+    "Una risposta {laconica}.",
+    "Un messaggio {laconico}: \"Arrivo\".",
+    "Un comunicato {laconico}.",
+    "È sempre molto {laconico}.",
+    "Un commento {laconico}."
+   ],
+   "sbagliate": [
+    "Una risposta laconica di dieci pagine.",
+    "Un messaggio laconico lunghissimo e pieno di dettagli.",
+    "Un oratore laconico che parla per ore."
+   ]
+  },
+  {
+   "parola": "obsoleto",
+   "tipo": "aggettivo",
+   "definizione": "superato, non più in uso",
+   "definizione2": "vecchio",
+   "sinonimi": [
+    "superato",
+    "antiquato",
+    "sorpassato"
+   ],
+   "contrari": [
+    "moderno",
+    "attuale"
+   ],
+   "frasi": [
+    "Una tecnologia {obsoleta}.",
+    "Un computer {obsoleto}.",
+    "Una legge {obsoleta}.",
+    "Un termine {obsoleto}.",
+    "Un metodo {obsoleto}."
+   ],
+   "sbagliate": [
+    "Una tecnologia obsoleta appena inventata.",
+    "Un telefono obsoleto, l'ultimo modello uscito oggi.",
+    "Un metodo obsoleto, il più moderno di tutti."
+   ]
+  },
+  {
+   "parola": "pedissequo",
+   "tipo": "aggettivo",
+   "definizione": "che imita in modo servile, senza originalità",
+   "definizione2": "letterale",
+   "sinonimi": [
+    "servile",
+    "letterale",
+    "meccanico"
+   ],
+   "contrari": [
+    "originale",
+    "creativo"
+   ],
+   "frasi": [
+    "Una copia {pedissequa}.",
+    "Una traduzione {pedissequa}.",
+    "Un'imitazione {pedissequa}.",
+    "Ripetere in modo {pedissequo} il libro.",
+    "Un'applicazione {pedissequa} delle regole."
+   ],
+   "sbagliate": [
+    "Una traduzione pedissequa, libera e creativa.",
+    "Una copia pedissequa, completamente diversa e originale.",
+    "Un'imitazione pedissequa che non somiglia per niente."
+   ]
+  },
+  {
+   "parola": "ridondante",
+   "tipo": "aggettivo",
+   "definizione": "che ripete cose inutili",
+   "definizione2": "eccessivo",
+   "sinonimi": [
+    "superfluo",
+    "ripetitivo",
+    "sovrabbondante"
+   ],
+   "contrari": [
+    "essenziale",
+    "conciso"
+   ],
+   "frasi": [
+    "Uno stile {ridondante}.",
+    "Una frase {ridondante}.",
+    "Informazioni {ridondanti}.",
+    "Un sistema {ridondante}.",
+    "Un aggettivo {ridondante}."
+   ],
+   "sbagliate": [
+    "Una frase ridondante, essenziale e senza ripetizioni.",
+    "Uno stile ridondante, asciutto e conciso.",
+    "Un testo ridondante di tre parole necessarie."
+   ]
+  },
+  {
+   "parola": "tendenzioso",
+   "tipo": "aggettivo",
+   "definizione": "che presenta i fatti in modo di parte",
+   "definizione2": "non obiettivo",
+   "sinonimi": [
+    "parziale",
+    "fazioso",
+    "di parte"
+   ],
+   "contrari": [
+    "imparziale",
+    "obiettivo"
+   ],
+   "frasi": [
+    "Un articolo {tendenzioso}.",
+    "Una domanda {tendenziosa}.",
+    "Un'interpretazione {tendenziosa}.",
+    "Un racconto {tendenzioso}.",
+    "Notizie {tendenziose}."
+   ],
+   "sbagliate": [
+    "Un articolo tendenzioso, perfettamente imparziale.",
+    "Una domanda tendenziosa, neutra e onesta.",
+    "Notizie tendenziose, obiettive e verificate."
+   ]
+  },
+  {
+   "parola": "velleitario",
+   "tipo": "aggettivo",
+   "definizione": "ambizioso ma senza possibilità reali",
+   "definizione2": "irrealizzabile",
+   "sinonimi": [
+    "irrealistico",
+    "illusorio",
+    "utopistico"
+   ],
+   "contrari": [
+    "concreto",
+    "realistico"
+   ],
+   "frasi": [
+    "Un progetto {velleitario}.",
+    "Ambizioni {velleitarie}.",
+    "Un tentativo {velleitario}.",
+    "Un piano {velleitario}.",
+    "Una protesta {velleitaria}."
+   ],
+   "sbagliate": [
+    "Un progetto velleitario, concreto e già realizzato.",
+    "Un piano velleitario, semplice e sicuramente fattibile.",
+    "Ambizioni velleitarie, realistiche e raggiunte."
+   ]
+  },
+  {
+   "parola": "prolisso",
+   "tipo": "aggettivo",
+   "definizione": "che usa troppe parole",
+   "definizione2": "lungo e noioso",
+   "sinonimi": [
+    "lungo",
+    "verboso",
+    "ridondante"
+   ],
+   "contrari": [
+    "conciso",
+    "laconico"
+   ],
+   "frasi": [
+    "Un discorso {prolisso}.",
+    "Uno scrittore {prolisso}.",
+    "Una lettera {prolissa}.",
+    "Un relatore {prolisso} annoia il pubblico.",
+    "Una spiegazione {prolissa}."
+   ],
+   "sbagliate": [
+    "Un discorso prolisso di due parole.",
+    "Una lettera prolissa: \"Ciao\".",
+    "Uno scrittore prolisso famoso per i testi brevissimi."
+   ]
+  },
+  {
+   "parola": "ampolloso",
+   "tipo": "aggettivo",
+   "definizione": "pieno di parole difficili e solenni",
+   "definizione2": "esagerato nello stile",
+   "sinonimi": [
+    "pomposo",
+    "enfatico",
+    "altisonante"
+   ],
+   "contrari": [
+    "semplice",
+    "sobrio"
+   ],
+   "frasi": [
+    "Uno stile {ampolloso}.",
+    "Un discorso {ampolloso}.",
+    "Parole {ampollose}.",
+    "Una lettera {ampollosa}.",
+    "Un linguaggio {ampolloso}."
+   ],
+   "sbagliate": [
+    "Uno stile ampolloso, semplice e diretto.",
+    "Un discorso ampolloso fatto di parole semplici e brevi.",
+    "Un linguaggio ampolloso, sobrio ed essenziale."
+   ]
+  },
+  {
+   "parola": "criptico",
+   "tipo": "aggettivo",
+   "definizione": "difficile da capire, oscuro",
+   "definizione2": "misterioso",
+   "sinonimi": [
+    "oscuro",
+    "enigmatico",
+    "ermetico"
+   ],
+   "contrari": [
+    "chiaro",
+    "comprensibile"
+   ],
+   "frasi": [
+    "Un messaggio {criptico}.",
+    "Una risposta {criptica}.",
+    "Un linguaggio {criptico}.",
+    "Un indizio {criptico}.",
+    "Uno stile {criptico}."
+   ],
+   "sbagliate": [
+    "Un messaggio criptico, chiarissimo per tutti.",
+    "Una risposta criptica, semplice e comprensibile.",
+    "Un linguaggio criptico, facile per un bambino."
+   ]
+  },
+  {
+   "parola": "ermetico",
+   "tipo": "aggettivo",
+   "definizione": "chiuso perfettamente; anche: difficile da capire",
+   "definizione2": "oscuro",
+   "sinonimi": [
+    "sigillato",
+    "oscuro",
+    "criptico"
+   ],
+   "contrari": [
+    "aperto",
+    "chiaro"
+   ],
+   "frasi": [
+    "Un barattolo a chiusura {ermetica}.",
+    "Una poesia {ermetica}.",
+    "Uno sguardo {ermetico}.",
+    "Un contenitore {ermetico}.",
+    "Un'espressione {ermetica}."
+   ],
+   "sbagliate": [
+    "Una chiusura ermetica da cui esce tutta l'aria.",
+    "Una poesia ermetica, chiara come una ricetta.",
+    "Un barattolo ermetico che perde acqua."
+   ]
+  },
+  {
+   "parola": "farraginoso",
+   "tipo": "aggettivo",
+   "definizione": "confuso e complicato",
+   "definizione2": "disordinato",
+   "sinonimi": [
+    "confuso",
+    "complicato",
+    "macchinoso"
+   ],
+   "contrari": [
+    "semplice",
+    "lineare"
+   ],
+   "frasi": [
+    "Una procedura {farraginosa}.",
+    "Un testo {farraginoso}.",
+    "Una burocrazia {farraginosa}.",
+    "Un sistema {farraginoso}.",
+    "Un regolamento {farraginoso}."
+   ],
+   "sbagliate": [
+    "Una procedura farraginosa, semplice e veloce.",
+    "Un testo farraginoso, chiaro e ordinato.",
+    "Un sistema farraginoso, lineare e facile."
+   ]
+  },
+  {
+   "parola": "macchinoso",
+   "tipo": "aggettivo",
+   "definizione": "complicato e lento",
+   "definizione2": "poco pratico",
+   "sinonimi": [
+    "complicato",
+    "laborioso",
+    "farraginoso"
+   ],
+   "contrari": [
+    "semplice",
+    "agile"
+   ],
+   "frasi": [
+    "Un meccanismo {macchinoso}.",
+    "Una procedura {macchinosa}.",
+    "Un piano {macchinoso}.",
+    "Un sistema {macchinoso}.",
+    "Una trama {macchinosa}."
+   ],
+   "sbagliate": [
+    "Una procedura macchinosa, rapida e semplice.",
+    "Un piano macchinoso, lineare e immediato.",
+    "Un sistema macchinoso facile da usare."
+   ]
+  },
+  {
+   "parola": "cervellotico",
+   "tipo": "aggettivo",
+   "definizione": "complicato in modo inutile e strano",
+   "definizione2": "contorto",
+   "sinonimi": [
+    "contorto",
+    "complicato",
+    "bizzarro"
+   ],
+   "contrari": [
+    "semplice",
+    "lineare"
+   ],
+   "frasi": [
+    "Un ragionamento {cervellotico}.",
+    "Regole {cervellotiche}.",
+    "Un piano {cervellotico}.",
+    "Un orario {cervellotico}.",
+    "Un gioco {cervellotico}."
+   ],
+   "sbagliate": [
+    "Un ragionamento cervellotico, semplice e lineare.",
+    "Regole cervellotiche che capisce chiunque al volo.",
+    "Un piano cervellotico, banale e diretto."
+   ]
+  },
+  {
+   "parola": "astruso",
+   "tipo": "aggettivo",
+   "definizione": "difficile e oscuro",
+   "definizione2": "incomprensibile",
+   "sinonimi": [
+    "oscuro",
+    "incomprensibile",
+    "complicato"
+   ],
+   "contrari": [
+    "chiaro",
+    "semplice"
+   ],
+   "frasi": [
+    "Un concetto {astruso}.",
+    "Un linguaggio {astruso}.",
+    "Una teoria {astrusa}.",
+    "Calcoli {astrusi}.",
+    "Un discorso {astruso}."
+   ],
+   "sbagliate": [
+    "Un concetto astruso, chiarissimo per tutti.",
+    "Un linguaggio astruso, semplice e quotidiano.",
+    "Una teoria astrusa che capisce un bambino."
+   ]
+  },
+  {
+   "parola": "recondito",
+   "tipo": "aggettivo",
+   "definizione": "nascosto, segreto",
+   "definizione2": "profondo",
+   "sinonimi": [
+    "nascosto",
+    "segreto",
+    "intimo"
+   ],
+   "contrari": [
+    "evidente",
+    "palese"
+   ],
+   "frasi": [
+    "I pensieri più {reconditi}.",
+    "Un significato {recondito}.",
+    "Un angolo {recondito}.",
+    "Un motivo {recondito}.",
+    "Desideri {reconditi}."
+   ],
+   "sbagliate": [
+    "Un significato recondito, evidente a tutti.",
+    "Un angolo recondito al centro della piazza.",
+    "Un motivo recondito che ha detto a tutti."
+   ]
+  },
+  {
+   "parola": "sibillino",
+   "tipo": "aggettivo",
+   "definizione": "misterioso, che si può capire in più modi",
+   "definizione2": "enigmatico",
+   "sinonimi": [
+    "enigmatico",
+    "oscuro",
+    "misterioso"
+   ],
+   "contrari": [
+    "chiaro",
+    "esplicito"
+   ],
+   "frasi": [
+    "Una risposta {sibillina}.",
+    "Un messaggio {sibillino}.",
+    "Un sorriso {sibillino}.",
+    "Parole {sibilline}.",
+    "Un commento {sibillino}."
+   ],
+   "sbagliate": [
+    "Una risposta sibillina, chiara e diretta.",
+    "Un messaggio sibillino che si capisce in un solo modo.",
+    "Parole sibilline, esplicite e semplici."
+   ]
+  },
+  {
+   "parola": "pleonastico",
+   "tipo": "aggettivo",
+   "definizione": "superfluo, inutile perché già detto",
+   "definizione2": "ridondante",
+   "sinonimi": [
+    "superfluo",
+    "ridondante",
+    "inutile"
+   ],
+   "contrari": [
+    "necessario"
+   ],
+   "frasi": [
+    "\"Salire su\" è {pleonastico}.",
+    "Una precisazione {pleonastica}.",
+    "Un'aggiunta {pleonastica}.",
+    "Dirlo è {pleonastico}.",
+    "Un pronome {pleonastico}."
+   ],
+   "sbagliate": [
+    "Una precisazione pleonastica, indispensabile per capire.",
+    "Un'aggiunta pleonastica senza cui non si capisce niente.",
+    "Un pronome pleonastico, necessario."
+   ]
+  },
+  {
+   "parola": "demagogico",
+   "tipo": "aggettivo",
+   "definizione": "che promette cose facili per avere consenso",
+   "definizione2": "populista",
+   "sinonimi": [
+    "populista",
+    "propagandistico"
+   ],
+   "contrari": [
+    "serio",
+    "responsabile"
+   ],
+   "frasi": [
+    "Un discorso {demagogico}.",
+    "Promesse {demagogiche}.",
+    "Una politica {demagogica}.",
+    "Un tono {demagogico}.",
+    "Slogan {demagogici}."
+   ],
+   "sbagliate": [
+    "Un discorso demagogico, serio e responsabile.",
+    "Promesse demagogiche, realistiche e oneste.",
+    "Una politica demagogica che dice verità scomode."
+   ]
+  },
+  {
+   "parola": "utopistico",
+   "tipo": "aggettivo",
+   "definizione": "ideale ma impossibile da realizzare",
+   "definizione2": "irrealizzabile",
+   "sinonimi": [
+    "irrealizzabile",
+    "idealistico",
+    "velleitario"
+   ],
+   "contrari": [
+    "realistico",
+    "concreto"
+   ],
+   "frasi": [
+    "Un progetto {utopistico}.",
+    "Un mondo {utopistico}.",
+    "Una speranza {utopistica}.",
+    "Un piano {utopistico}.",
+    "Un'idea {utopistica}."
+   ],
+   "sbagliate": [
+    "Un progetto utopistico, realistico e già realizzato.",
+    "Un piano utopistico, semplice e facile da fare.",
+    "Un'idea utopistica, concreta e pratica."
+   ]
+  },
+  {
+   "parola": "dogmatico",
+   "tipo": "aggettivo",
+   "definizione": "che non accetta discussioni",
+   "definizione2": "rigido",
+   "sinonimi": [
+    "rigido",
+    "intransigente",
+    "assolutista"
+   ],
+   "contrari": [
+    "aperto",
+    "critico"
+   ],
+   "frasi": [
+    "Un atteggiamento {dogmatico}.",
+    "Un insegnante {dogmatico}.",
+    "Un pensiero {dogmatico}.",
+    "Una posizione {dogmatica}.",
+    "Un approccio {dogmatico}."
+   ],
+   "sbagliate": [
+    "Un atteggiamento dogmatico, aperto a ogni critica.",
+    "Un pensiero dogmatico che cambia idea ogni giorno.",
+    "Un insegnante dogmatico che accetta ogni opinione."
+   ]
+  },
+  {
+   "parola": "manicheo",
+   "tipo": "aggettivo",
+   "definizione": "che divide tutto in bene e male",
+   "definizione2": "semplicistico",
+   "sinonimi": [
+    "semplicistico",
+    "dualistico",
+    "schematico"
+   ],
+   "contrari": [
+    "sfumato"
+   ],
+   "frasi": [
+    "Una visione {manichea}.",
+    "Un giudizio {manicheo}.",
+    "Un racconto {manicheo}.",
+    "Un'idea {manichea} della politica.",
+    "Uno schema {manicheo}."
+   ],
+   "sbagliate": [
+    "Una visione manichea, piena di sfumature e di grigi.",
+    "Un giudizio manicheo, complesso e attento ai dettagli.",
+    "Un racconto manicheo senza buoni né cattivi."
+   ]
+  },
+  {
+   "parola": "ortodosso",
+   "tipo": "aggettivo",
+   "definizione": "conforme alle regole tradizionali",
+   "definizione2": "rigoroso",
+   "sinonimi": [
+    "tradizionale",
+    "conforme",
+    "rigoroso"
+   ],
+   "contrari": [
+    "eterodosso",
+    "anticonformista"
+   ],
+   "frasi": [
+    "Un metodo {ortodosso}.",
+    "Un approccio poco {ortodosso}.",
+    "Una posizione {ortodossa}.",
+    "Un freudiano {ortodosso}.",
+    "Una scelta poco {ortodossa}."
+   ],
+   "sbagliate": [
+    "Un metodo ortodosso, del tutto fuori dalle regole.",
+    "Un approccio ortodosso, ribelle e anticonformista.",
+    "Una posizione ortodossa contraria a ogni tradizione."
+   ]
+  },
+  {
+   "parola": "avventato",
+   "tipo": "aggettivo",
+   "definizione": "fatto senza riflettere",
+   "definizione2": "imprudente",
+   "sinonimi": [
+    "imprudente",
+    "sconsiderato",
+    "impulsivo"
+   ],
+   "contrari": [
+    "prudente",
+    "ponderato"
+   ],
+   "frasi": [
+    "Una decisione {avventata}.",
+    "Un giudizio {avventato}.",
+    "Un acquisto {avventato}.",
+    "Un gesto {avventato}.",
+    "Una mossa {avventata}."
+   ],
+   "sbagliate": [
+    "Una decisione avventata, presa dopo mesi di riflessione.",
+    "Un giudizio avventato, prudente e ponderato.",
+    "Un acquisto avventato, pianificato da un anno."
+   ]
+  },
+  {
+   "parola": "sconsiderato",
+   "tipo": "aggettivo",
+   "definizione": "che agisce senza pensare alle conseguenze",
+   "definizione2": "irresponsabile",
+   "sinonimi": [
+    "irresponsabile",
+    "avventato",
+    "incosciente"
+   ],
+   "contrari": [
+    "responsabile",
+    "prudente"
+   ],
+   "frasi": [
+    "Un comportamento {sconsiderato}.",
+    "Una guida {sconsiderata}.",
+    "Una scelta {sconsiderata}.",
+    "Un uso {sconsiderato} delle risorse.",
+    "Un gesto {sconsiderato}."
+   ],
+   "sbagliate": [
+    "Un comportamento sconsiderato, prudente e responsabile.",
+    "Una guida sconsiderata attenta e lenta.",
+    "Un uso sconsiderato delle risorse, attento e misurato."
+   ]
+  },
+  {
+   "parola": "irriverente",
+   "tipo": "aggettivo",
+   "definizione": "che manca di rispetto",
+   "definizione2": "sfrontato",
+   "sinonimi": [
+    "irrispettoso",
+    "sfrontato",
+    "dissacrante"
+   ],
+   "contrari": [
+    "rispettoso",
+    "riverente"
+   ],
+   "frasi": [
+    "Una battuta {irriverente}.",
+    "Un comico {irriverente}.",
+    "Un tono {irriverente}.",
+    "Un gesto {irriverente}.",
+    "Uno spirito {irriverente}."
+   ],
+   "sbagliate": [
+    "Un tono irriverente, pieno di rispetto e di inchini.",
+    "Una battuta irriverente, rispettosa e solenne.",
+    "Un comico irriverente, serio e ossequioso."
+   ]
+  },
+  {
+   "parola": "ossequioso",
+   "tipo": "aggettivo",
+   "definizione": "molto rispettoso, a volte troppo",
+   "definizione2": "servile",
+   "sinonimi": [
+    "rispettoso",
+    "deferente",
+    "servile"
+   ],
+   "contrari": [
+    "irriverente",
+    "sgarbato"
+   ],
+   "frasi": [
+    "Un saluto {ossequioso}.",
+    "Un cameriere {ossequioso}.",
+    "Un tono {ossequioso}.",
+    "Un atteggiamento {ossequioso} verso il capo.",
+    "Modi {ossequiosi}."
+   ],
+   "sbagliate": [
+    "Un saluto ossequioso, maleducato e sgarbato.",
+    "Un cameriere ossequioso che insulta i clienti.",
+    "Modi ossequiosi, sfrontati e irriverenti."
+   ]
+  },
+  {
+   "parola": "servile",
+   "tipo": "aggettivo",
+   "definizione": "che si comporta come un servo",
+   "definizione2": "troppo sottomesso",
+   "sinonimi": [
+    "sottomesso",
+    "ossequioso",
+    "adulatore"
+   ],
+   "contrari": [
+    "fiero",
+    "indipendente"
+   ],
+   "frasi": [
+    "Un atteggiamento {servile}.",
+    "Un impiegato {servile}.",
+    "Un'obbedienza {servile}.",
+    "Un tono {servile}.",
+    "Un comportamento {servile}."
+   ],
+   "sbagliate": [
+    "Un atteggiamento servile, fiero e indipendente.",
+    "Un'obbedienza servile che disobbedisce sempre.",
+    "Un tono servile, arrogante e superbo."
+   ]
+  },
+  {
+   "parola": "indulgente",
+   "tipo": "aggettivo",
+   "definizione": "che perdona facilmente",
+   "definizione2": "tollerante",
+   "sinonimi": [
+    "tollerante",
+    "comprensivo",
+    "benevolo"
+   ],
+   "contrari": [
+    "severo",
+    "intransigente"
+   ],
+   "frasi": [
+    "Un giudice {indulgente}.",
+    "Uno sguardo {indulgente}.",
+    "Essere {indulgenti} con sé stessi.",
+    "Una nonna {indulgente}.",
+    "Un voto {indulgente}."
+   ],
+   "sbagliate": [
+    "Un giudice indulgente che dà sempre la pena massima.",
+    "Una nonna indulgente, severissima con i nipoti.",
+    "Uno sguardo indulgente, duro e spietato."
+   ]
+  },
+  {
+   "parola": "intransigente",
+   "tipo": "aggettivo",
+   "definizione": "che non accetta compromessi",
+   "definizione2": "rigido",
+   "sinonimi": [
+    "inflessibile",
+    "rigido",
+    "severo"
+   ],
+   "contrari": [
+    "accomodante",
+    "indulgente"
+   ],
+   "frasi": [
+    "Una posizione {intransigente}.",
+    "Un professore {intransigente}.",
+    "Un atteggiamento {intransigente}.",
+    "{Intransigente} sulle regole.",
+    "Un critico {intransigente}."
+   ],
+   "sbagliate": [
+    "Un professore intransigente che chiude un occhio su tutto.",
+    "Una posizione intransigente, pronta a ogni compromesso.",
+    "Un atteggiamento intransigente, morbido e flessibile."
+   ]
+  },
+  {
+   "parola": "inflessibile",
+   "tipo": "aggettivo",
+   "definizione": "che non si piega, severo",
+   "definizione2": "rigido",
+   "sinonimi": [
+    "rigido",
+    "severo",
+    "intransigente"
+   ],
+   "contrari": [
+    "flessibile",
+    "indulgente"
+   ],
+   "frasi": [
+    "Un giudice {inflessibile}.",
+    "Una volontà {inflessibile}.",
+    "Una regola {inflessibile}.",
+    "Un carattere {inflessibile}.",
+    "Un controllo {inflessibile}."
+   ],
+   "sbagliate": [
+    "Un giudice inflessibile che cede a ogni richiesta.",
+    "Una regola inflessibile che cambia ogni giorno.",
+    "Una volontà inflessibile, debole e incerta."
+   ]
+  },
+  {
+   "parola": "lassista",
+   "tipo": "aggettivo",
+   "definizione": "troppo tollerante, che lascia correre",
+   "definizione2": "permissivo",
+   "sinonimi": [
+    "permissivo",
+    "tollerante",
+    "accomodante"
+   ],
+   "contrari": [
+    "rigoroso",
+    "severo"
+   ],
+   "frasi": [
+    "Un atteggiamento {lassista}.",
+    "Una gestione {lassista}.",
+    "Controlli {lassisti}.",
+    "Una politica {lassista}.",
+    "Un genitore {lassista}."
+   ],
+   "sbagliate": [
+    "Una gestione lassista, severa e rigorosa.",
+    "Controlli lassisti, strettissimi e continui.",
+    "Un genitore lassista che non permette niente."
+   ]
+  },
+  {
+   "parola": "permissivo",
+   "tipo": "aggettivo",
+   "definizione": "che permette troppo",
+   "definizione2": "tollerante",
+   "sinonimi": [
+    "tollerante",
+    "indulgente",
+    "lassista"
+   ],
+   "contrari": [
+    "severo",
+    "autoritario"
+   ],
+   "frasi": [
+    "Genitori {permissivi}.",
+    "Una legge {permissiva}.",
+    "Uno stile educativo {permissivo}.",
+    "Un ambiente {permissivo}.",
+    "Un insegnante {permissivo}."
+   ],
+   "sbagliate": [
+    "Genitori permissivi che vietano tutto.",
+    "Una legge permissiva, severissima.",
+    "Un insegnante permissivo, rigido e autoritario."
+   ]
+  },
+  {
+   "parola": "autoritario",
+   "tipo": "aggettivo",
+   "definizione": "che impone la propria volontà",
+   "definizione2": "dispotico",
+   "sinonimi": [
+    "dispotico",
+    "dittatoriale",
+    "severo"
+   ],
+   "contrari": [
+    "democratico",
+    "permissivo"
+   ],
+   "frasi": [
+    "Un padre {autoritario}.",
+    "Un regime {autoritario}.",
+    "Un tono {autoritario}.",
+    "Uno stile {autoritario}.",
+    "Un capo {autoritario}."
+   ],
+   "sbagliate": [
+    "Un capo autoritario che chiede l'opinione di tutti e lascia decidere.",
+    "Un regime autoritario, libero e democratico.",
+    "Un tono autoritario, dolce e timido."
+   ]
+  },
+  {
+   "parola": "carismatico",
+   "tipo": "aggettivo",
+   "definizione": "che affascina e guida gli altri",
+   "definizione2": "trascinante",
+   "sinonimi": [
+    "affascinante",
+    "trascinante",
+    "magnetico"
+   ],
+   "contrari": [
+    "scialbo",
+    "anonimo"
+   ],
+   "frasi": [
+    "Un leader {carismatico}.",
+    "Una personalità {carismatica}.",
+    "Un professore {carismatico}.",
+    "Una figura {carismatica}.",
+    "Un oratore {carismatico}."
+   ],
+   "sbagliate": [
+    "Un leader carismatico che nessuno ascolta o segue.",
+    "Una personalità carismatica, scialba e anonima.",
+    "Un oratore carismatico, noioso e spento."
+   ]
+  },
+  {
+   "parola": "enigmatico",
+   "tipo": "aggettivo",
+   "definizione": "misterioso, difficile da capire",
+   "definizione2": "oscuro",
+   "sinonimi": [
+    "misterioso",
+    "sibillino",
+    "criptico"
+   ],
+   "contrari": [
+    "chiaro",
+    "evidente"
+   ],
+   "frasi": [
+    "Un sorriso {enigmatico}.",
+    "Un personaggio {enigmatico}.",
+    "Una frase {enigmatica}.",
+    "Uno sguardo {enigmatico}.",
+    "Un messaggio {enigmatico}."
+   ],
+   "sbagliate": [
+    "Un sorriso enigmatico, chiaro e semplice da leggere.",
+    "Un personaggio enigmatico che tutti capiscono subito.",
+    "Una frase enigmatica, banale e chiarissima."
+   ]
+  },
+  {
+   "parola": "sintomatico",
+   "tipo": "aggettivo",
+   "definizione": "che è segno di qualcosa",
+   "definizione2": "indicativo",
+   "sinonimi": [
+    "indicativo",
+    "rivelatore",
+    "significativo"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un caso {sintomatico}.",
+    "Un fatto {sintomatico} della crisi.",
+    "Un comportamento {sintomatico}.",
+    "È {sintomatico} che nessuno sia venuto.",
+    "Un dettaglio {sintomatico}."
+   ],
+   "sbagliate": [
+    "Un fatto sintomatico che non indica niente.",
+    "Un dettaglio sintomatico, privo di significato.",
+    "Il cane sintomatico abbaia ai fiori di plastica viola."
+   ]
+  },
+  {
+   "parola": "endemico",
+   "tipo": "aggettivo",
+   "definizione": "sempre presente in un luogo",
+   "definizione2": "radicato",
+   "sinonimi": [
+    "radicato",
+    "diffuso",
+    "cronico"
+   ],
+   "contrari": [
+    "occasionale",
+    "sporadico"
+   ],
+   "frasi": [
+    "Una malattia {endemica}.",
+    "La corruzione è {endemica}.",
+    "Una specie {endemica}.",
+    "Un problema {endemico}.",
+    "La disoccupazione {endemica}."
+   ],
+   "sbagliate": [
+    "Una malattia endemica, apparsa una volta sola per sbaglio.",
+    "Una specie endemica che vive ovunque nel mondo.",
+    "Un problema endemico, raro e sporadico."
+   ]
+  },
+  {
+   "parola": "congenito",
+   "tipo": "aggettivo",
+   "definizione": "presente dalla nascita",
+   "definizione2": "innato",
+   "sinonimi": [
+    "innato",
+    "ereditario",
+    "naturale"
+   ],
+   "contrari": [
+    "acquisito"
+   ],
+   "frasi": [
+    "Una malformazione {congenita}.",
+    "Un difetto {congenito}.",
+    "Una paura {congenita}.",
+    "Una malattia {congenita}.",
+    "Un talento {congenito}."
+   ],
+   "sbagliate": [
+    "Un difetto congenito, preso l'anno scorso in un incidente.",
+    "Una malattia congenita acquisita da adulti.",
+    "Un talento congenito imparato a scuola."
+   ]
+  },
+  {
+   "parola": "estrinseco",
+   "tipo": "aggettivo",
+   "definizione": "esterno, che non fa parte dell'essenza",
+   "definizione2": "esteriore",
+   "sinonimi": [
+    "esterno",
+    "esteriore",
+    "accessorio"
+   ],
+   "contrari": [
+    "intrinseco",
+    "essenziale"
+   ],
+   "frasi": [
+    "Un valore {estrinseco}.",
+    "Motivazioni {estrinseche}.",
+    "Un aspetto {estrinseco}.",
+    "Cause {estrinseche}.",
+    "Un fattore {estrinseco}."
+   ],
+   "sbagliate": [
+    "Una motivazione estrinseca che viene dal profondo, dal piacere personale.",
+    "Un valore estrinseco essenziale e interno.",
+    "Un aspetto estrinseco nel cuore della cosa."
+   ]
+  },
+  {
+   "parola": "fittizio",
+   "tipo": "aggettivo",
+   "definizione": "finto, non reale",
+   "definizione2": "inventato",
+   "sinonimi": [
+    "finto",
+    "falso",
+    "immaginario"
+   ],
+   "contrari": [
+    "reale",
+    "vero"
+   ],
+   "frasi": [
+    "Un nome {fittizio}.",
+    "Una società {fittizia}.",
+    "Un personaggio {fittizio}.",
+    "Un indirizzo {fittizio}.",
+    "Un matrimonio {fittizio}."
+   ],
+   "sbagliate": [
+    "Un nome fittizio, quello vero scritto sui documenti.",
+    "Un personaggio fittizio realmente esistito.",
+    "Una società fittizia vera e registrata."
+   ]
+  },
+  {
+   "parola": "posticcio",
+   "tipo": "aggettivo",
+   "definizione": "finto, aggiunto in modo artificiale",
+   "definizione2": "non naturale",
+   "sinonimi": [
+    "finto",
+    "artificiale",
+    "appiccicato"
+   ],
+   "contrari": [
+    "naturale",
+    "autentico"
+   ],
+   "frasi": [
+    "Una barba {posticcia}.",
+    "Capelli {posticci}.",
+    "Un finale {posticcio}.",
+    "Un sorriso {posticcio}.",
+    "Un'aggiunta {posticcia}."
+   ],
+   "sbagliate": [
+    "Una barba posticcia, cresciuta naturalmente in anni.",
+    "Capelli posticci, veri e naturali.",
+    "Un sorriso posticcio, spontaneo e sincero."
+   ]
+  },
+  {
+   "parola": "spurio",
+   "tipo": "aggettivo",
+   "definizione": "non autentico, non puro",
+   "definizione2": "falso",
+   "sinonimi": [
+    "falso",
+    "non autentico",
+    "contaminato"
+   ],
+   "contrari": [
+    "autentico",
+    "genuino"
+   ],
+   "frasi": [
+    "Un testo {spurio}.",
+    "Dati {spuri}.",
+    "Un elemento {spurio}.",
+    "Una correlazione {spuria}.",
+    "Un documento {spurio}."
+   ],
+   "sbagliate": [
+    "Un testo spurio, autentico e originale.",
+    "Dati spuri, puliti e verificati.",
+    "Un documento spurio, autentico e certificato."
+   ]
+  },
+  {
+   "parola": "sommesso",
+   "tipo": "aggettivo",
+   "definizione": "a voce bassa",
+   "definizione2": "discreto",
+   "sinonimi": [
+    "sussurrato",
+    "basso",
+    "discreto"
+   ],
+   "contrari": [
+    "forte",
+    "rumoroso"
+   ],
+   "frasi": [
+    "Una voce {sommessa}.",
+    "Un pianto {sommesso}.",
+    "Un tono {sommesso}.",
+    "Un applauso {sommesso}.",
+    "Una protesta {sommessa}."
+   ],
+   "sbagliate": [
+    "Una voce sommessa che si sente dall'altra parte della città.",
+    "Un tono sommesso urlato al microfono.",
+    "Un pianto sommesso, fortissimo e rumoroso."
+   ]
+  },
+  {
+   "parola": "altisonante",
+   "tipo": "aggettivo",
+   "definizione": "che suona importante ma è vuoto",
+   "definizione2": "pomposo",
+   "sinonimi": [
+    "pomposo",
+    "roboante",
+    "ampolloso"
+   ],
+   "contrari": [
+    "semplice",
+    "modesto"
+   ],
+   "frasi": [
+    "Un titolo {altisonante}.",
+    "Parole {altisonanti}.",
+    "Un nome {altisonante}.",
+    "Promesse {altisonanti}.",
+    "Un discorso {altisonante}."
+   ],
+   "sbagliate": [
+    "Un titolo altisonante, semplice e modesto.",
+    "Parole altisonanti, umili e quotidiane.",
+    "Un nome altisonante che nessuno nota."
+   ]
+  },
+  {
+   "parola": "mellifluo",
+   "tipo": "aggettivo",
+   "definizione": "dolce in modo falso",
+   "definizione2": "sdolcinato",
+   "sinonimi": [
+    "sdolcinato",
+    "melenso",
+    "falso"
+   ],
+   "contrari": [
+    "schietto",
+    "sincero"
+   ],
+   "frasi": [
+    "Un tono {mellifluo}.",
+    "Un sorriso {mellifluo}.",
+    "Parole {melliflue}.",
+    "Un personaggio {mellifluo}.",
+    "Una voce {melliflua}."
+   ],
+   "sbagliate": [
+    "Un tono mellifluo, duro e schietto.",
+    "Parole melliflue, sgarbate e sincere.",
+    "Una voce melliflua, aspra e ruvida."
+   ]
+  },
+  {
+   "parola": "subdolo",
+   "tipo": "aggettivo",
+   "definizione": "che agisce di nascosto per fare del male",
+   "definizione2": "ipocrita",
+   "sinonimi": [
+    "ipocrita",
+    "infido",
+    "ingannevole"
+   ],
+   "contrari": [
+    "leale",
+    "sincero"
+   ],
+   "frasi": [
+    "Un comportamento {subdolo}.",
+    "Un attacco {subdolo}.",
+    "Una malattia {subdola}.",
+    "Un sorriso {subdolo}.",
+    "Un piano {subdolo}."
+   ],
+   "sbagliate": [
+    "Un comportamento subdolo, leale e trasparente.",
+    "Un attacco subdolo, dichiarato apertamente prima.",
+    "Un piano subdolo, onesto e sincero."
+   ]
+  },
+  {
+   "parola": "pretestuoso",
+   "tipo": "aggettivo",
+   "definizione": "usato come scusa, non sincero",
+   "definizione2": "infondato",
+   "sinonimi": [
+    "infondato",
+    "strumentale",
+    "capzioso"
+   ],
+   "contrari": [
+    "fondato",
+    "legittimo"
+   ],
+   "frasi": [
+    "Una scusa {pretestuosa}.",
+    "Un'accusa {pretestuosa}.",
+    "Motivi {pretestuosi}.",
+    "Una polemica {pretestuosa}.",
+    "Un'obiezione {pretestuosa}."
+   ],
+   "sbagliate": [
+    "Una scusa pretestuosa, sincera e fondata.",
+    "Un'accusa pretestuosa, basata su prove reali.",
+    "Motivi pretestuosi, veri e legittimi."
+   ]
+  },
+  {
+   "parola": "roboante",
+   "tipo": "aggettivo",
+   "definizione": "rumoroso e pomposo",
+   "definizione2": "esagerato",
+   "sinonimi": [
+    "rimbombante",
+    "pomposo",
+    "altisonante"
+   ],
+   "contrari": [
+    "sommesso",
+    "sobrio"
+   ],
+   "frasi": [
+    "Un discorso {roboante}.",
+    "Parole {roboanti}.",
+    "Una musica {roboante}.",
+    "Un annuncio {roboante}.",
+    "Promesse {roboanti}."
+   ],
+   "sbagliate": [
+    "Un discorso roboante, sussurrato con modestia.",
+    "Una musica roboante, sottovoce e delicata.",
+    "Un annuncio roboante, discreto e sobrio."
+   ]
+  }
+ ]
+}

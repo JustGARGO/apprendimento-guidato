@@ -238,8 +238,11 @@ class MotoreChatterbox:
         self.voci = {}
         if voci:
             for stile in STILI:
-                f = next((Path(voci) / f"{stile}{ext}" for ext in (".wav", ".mp3", ".flac")
-                          if (Path(voci) / f"{stile}{ext}").is_file()), None)
+                # accetta anche lo spazio al posto del trattino basso ("domanda par.mp3");
+                # i file con altri nomi (es. "definizione NON USARE.mp3") vengono ignorati
+                f = next((Path(voci) / f"{nome}{ext}" for nome in (stile, stile.replace("_", " "))
+                          for ext in (".wav", ".mp3", ".flac")
+                          if (Path(voci) / f"{nome}{ext}").is_file()), None)
                 if f:
                     self.m.prepare_conditionals(str(f), exaggeration=0.5)
                     self.voci[stile] = self.m.conds

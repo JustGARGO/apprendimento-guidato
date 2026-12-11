@@ -857,3 +857,9 @@ details.avanzate summary { cursor: pointer; font-weight: 700; }
 .tema-scuro .chip-parola.liv-1, .tema-scuro .chip-parola.liv-2 { background: #3d3418; color: #F2DFA6; }
 .tema-scuro .chip-parola.liv-3, .tema-scuro .chip-parola.liv-4 { background: #1f3550; color: #CFE0F5; }
 .tema-scuro .chip-parola.liv-5 { background: #1f3a29; color: #CDEBD6; }
+
+/* B70: domande uscite davvero all'esame */
+.domanda-item.domanda-vera { border-left: 5px solid #C9A227; background: color-mix(in srgb, #F6E7B0 35%, transparent); border-radius: 10px; padding: 10px 12px; }
+.etichetta-vera { display: inline-block; font-size: 14px; font-weight: 800; color: #7A5A00; background: #F6E7B0; border: 1px solid #DCC067; border-radius: 99px; padding: 2px 10px; margin-bottom: 6px; }
+.tema-scuro .etichetta-vera { background: #3d3418; color: #F2DFA6; border-color: #6b5a22; }
+.tema-scuro .domanda-item.domanda-vera { background: #2c2716; }

@@ -1,0 +1,1350 @@
+{
+ "fase": 6,
+ "titolo": "Parole da libro 6 – il carattere delle persone",
+ "parole": [
+  {
+   "parola": "accondiscendente",
+   "tipo": "aggettivo",
+   "definizione": "che dice sempre di sì per accontentare",
+   "definizione2": "che cede facilmente ai desideri degli altri",
+   "sinonimi": [
+    "arrendevole",
+    "compiacente",
+    "disponibile"
+   ],
+   "contrari": [
+    "intransigente",
+    "severo"
+   ],
+   "frasi": [
+    "Con i nipoti la nonna è troppo {accondiscendente}.",
+    "Un capo {accondiscendente} non riesce a farsi rispettare.",
+    "È stato {accondiscendente} solo per evitare una lite.",
+    "Non essere sempre {accondiscendente}: impara a dire di no.",
+    "Ha un carattere {accondiscendente}."
+   ],
+   "sbagliate": [
+    "È così accondiscendente che dice sempre di no a tutti.",
+    "Il genitore accondiscendente vieta tutto e non concede mai niente.",
+    "La maestra accondiscendente punisce i bambini per ogni capriccio."
+   ]
+  },
+  {
+   "parola": "affabile",
+   "tipo": "aggettivo",
+   "definizione": "gentile e piacevole quando parla con gli altri",
+   "definizione2": "cordiale, facile da avvicinare",
+   "sinonimi": [
+    "gentile",
+    "cordiale",
+    "amabile"
+   ],
+   "contrari": [
+    "scontroso",
+    "sgarbato"
+   ],
+   "frasi": [
+    "Il nuovo vicino è una persona {affabile}.",
+    "Ci ha accolto con un sorriso {affabile}.",
+    "Il professore è severo ma {affabile}.",
+    "È {affabile} con tutti i clienti.",
+    "Ha modi {affabili} e tranquilli."
+   ],
+   "sbagliate": [
+    "È molto affabile: risponde male a chiunque gli parli.",
+    "Il commesso affabile ha cacciato i clienti dal negozio urlando.",
+    "Con quel suo modo affabile non saluta nessuno e guarda tutti storto."
+   ]
+  },
+  {
+   "parola": "altezzoso",
+   "tipo": "aggettivo",
+   "definizione": "che si sente superiore e tratta gli altri dall'alto",
+   "definizione2": "superbo, pieno di sé",
+   "sinonimi": [
+    "superbo",
+    "arrogante",
+    "sprezzante"
+   ],
+   "contrari": [
+    "umile",
+    "modesto"
+   ],
+   "frasi": [
+    "Ci ha risposto con tono {altezzoso}.",
+    "È {altezzosa} con chi considera inferiore.",
+    "Ha uno sguardo {altezzoso}.",
+    "Non sopporto le persone {altezzose}.",
+    "Il cameriere era {altezzoso} e poco gentile."
+   ],
+   "sbagliate": [
+    "È un ragazzo altezzoso: è alto due metri.",
+    "Il campione altezzoso ringrazia tutti e dice che il merito è degli altri.",
+    "Con aria altezzosa si è inginocchiata a chiedere scusa a tutti con umiltà."
+   ]
+  },
+  {
+   "parola": "assertivo",
+   "tipo": "aggettivo",
+   "definizione": "che dice con calma e chiarezza quello che pensa",
+   "definizione2": "che difende le proprie idee senza aggredire",
+   "sinonimi": [
+    "deciso",
+    "sicuro",
+    "fermo"
+   ],
+   "contrari": [
+    "passivo",
+    "remissivo"
+   ],
+   "frasi": [
+    "Un comportamento {assertivo} aiuta nei colloqui.",
+    "Ha detto di no in modo {assertivo}, senza arrabbiarsi.",
+    "Lo psicologo le insegna a essere più {assertiva}.",
+    "Una comunicazione {assertiva} evita molti litigi.",
+    "Bisogna essere {assertivi}, non aggressivi."
+   ],
+   "sbagliate": [
+    "È assertivo: non dice mai quello che pensa e subisce tutto.",
+    "Per essere assertivo è rimasto zitto anche quando non era d'accordo.",
+    "Ha risposto in modo assertivo: tremando e dicendo di sì a tutto."
+   ]
+  },
+  {
+   "parola": "cauto",
+   "tipo": "aggettivo",
+   "definizione": "prudente, che sta attento ai rischi",
+   "definizione2": "che agisce con calma per evitare errori",
+   "sinonimi": [
+    "prudente",
+    "attento",
+    "accorto"
+   ],
+   "contrari": [
+    "imprudente",
+    "avventato"
+   ],
+   "frasi": [
+    "Il nonno è {cauto} quando attraversa la strada.",
+    "Il medico è stato {cauto} sulla diagnosi.",
+    "Ha fatto un passo {cauto} sul ghiaccio.",
+    "Gli esperti sono {cauti} sulle previsioni.",
+    "Con i soldi è sempre molto {cauta}."
+   ],
+   "sbagliate": [
+    "È cauto: guida bendato in autostrada.",
+    "Da autista cauto, sorpassa in curva senza guardare.",
+    "Un investitore cauto mette tutti i risparmi in un affare mai visto."
+   ]
+  },
+  {
+   "parola": "cinico",
+   "tipo": "aggettivo",
+   "definizione": "che non crede nella bontà degli altri",
+   "definizione2": "freddo, che pensa solo al proprio interesse",
+   "sinonimi": [
+    "disilluso",
+    "freddo",
+    "spietato"
+   ],
+   "contrari": [
+    "ingenuo",
+    "idealista"
+   ],
+   "frasi": [
+    "Dopo tante delusioni è diventato {cinico}.",
+    "Ha fatto un commento {cinico} sulla beneficenza.",
+    "Un politico {cinico} pensa solo ai voti.",
+    "Marco è diventato così {cinico} che non crede più a nessuno.",
+    "Ha un modo {cinico} di vedere l'amore."
+   ],
+   "sbagliate": [
+    "È così cinico che crede a tutto quello che gli dicono.",
+    "Il nonno cinico è convinto che tutte le persone siano buone e sincere.",
+    "Con il suo sguardo cinico crede a ogni promessa che sente."
+   ]
+  },
+  {
+   "parola": "compiacente",
+   "tipo": "aggettivo",
+   "definizione": "che fa di tutto per piacere agli altri",
+   "definizione2": "che chiude un occhio, anche su cose sbagliate",
+   "sinonimi": [
+    "accondiscendente",
+    "servile",
+    "indulgente"
+   ],
+   "contrari": [
+    "severo",
+    "rigido"
+   ],
+   "frasi": [
+    "Ha un sorriso {compiacente} con il capo.",
+    "Un medico {compiacente} gli ha firmato il certificato.",
+    "Non essere {compiacente}: di' la verità.",
+    "Il giornale è {compiacente} con il governo.",
+    "È troppo {compiacente} con i clienti maleducati."
+   ],
+   "sbagliate": [
+    "È compiacente: contraddice tutti per il gusto di farlo.",
+    "Il giornalista compiacente ha attaccato duramente il potente di turno.",
+    "L'arbitro compiacente ha punito con rigore la squadra di casa."
+   ]
+  },
+  {
+   "parola": "diffidente",
+   "tipo": "aggettivo",
+   "definizione": "che non si fida facilmente",
+   "definizione2": "sospettoso verso gli altri",
+   "sinonimi": [
+    "sospettoso",
+    "guardingo",
+    "scettico"
+   ],
+   "contrari": [
+    "fiducioso"
+   ],
+   "frasi": [
+    "Il cane è {diffidente} con gli sconosciuti.",
+    "Dopo la truffa è diventato {diffidente}.",
+    "Ha guardato il nuovo arrivato con aria {diffidente}.",
+    "Sono {diffidenti} verso le nuove tecnologie.",
+    "Non essere {diffidente}: vogliono solo aiutarti."
+   ],
+   "sbagliate": [
+    "È così diffidente che dà le chiavi di casa al primo che incontra.",
+    "Il gatto diffidente salta in braccio a ogni sconosciuto.",
+    "Diffidente com'è, presta soldi a chiunque glieli chieda."
+   ]
+  },
+  {
+   "parola": "disinvolto",
+   "tipo": "aggettivo",
+   "definizione": "sciolto, a suo agio",
+   "definizione2": "che si muove o parla con naturalezza",
+   "sinonimi": [
+    "sciolto",
+    "spigliato",
+    "naturale"
+   ],
+   "contrari": [
+    "impacciato",
+    "timido"
+   ],
+   "frasi": [
+    "Parla in pubblico in modo {disinvolto}.",
+    "Ha un'aria {disinvolta} anche agli esami.",
+    "Balla con passo {disinvolto}.",
+    "È entrata nella stanza tutta {disinvolta}.",
+    "Usa il computer in modo {disinvolto}."
+   ],
+   "sbagliate": [
+    "È disinvolto: trema, balbetta e non sa dove mettere le mani.",
+    "Con fare disinvolto è inciampato, è arrossito e non ha detto una parola.",
+    "Si muove sul palco disinvolto, rigido come un pezzo di legno per la paura."
+   ]
+  },
+  {
+   "parola": "docile",
+   "tipo": "aggettivo",
+   "definizione": "tranquillo e obbediente",
+   "definizione2": "facile da guidare o da educare",
+   "sinonimi": [
+    "mansueto",
+    "obbediente",
+    "mite"
+   ],
+   "contrari": [
+    "ribelle",
+    "aggressivo"
+   ],
+   "frasi": [
+    "Il cavallo è {docile} anche con i bambini.",
+    "È un cane {docile} e affettuoso.",
+    "Da piccolo era un bambino {docile}.",
+    "Il nuovo materiale è {docile} da lavorare.",
+    "Non è {docile}: discute ogni regola."
+   ],
+   "sbagliate": [
+    "Il cane è docile: morde chiunque si avvicini.",
+    "Il cavallo docile disarciona chiunque provi a salirci.",
+    "Lo studente docile contesta ogni regola e non ubbidisce mai."
+   ]
+  },
+  {
+   "parola": "empatico",
+   "tipo": "aggettivo",
+   "definizione": "che capisce quello che provano gli altri",
+   "definizione2": "capace di mettersi nei panni degli altri",
+   "sinonimi": [
+    "comprensivo",
+    "sensibile",
+    "partecipe"
+   ],
+   "contrari": [
+    "insensibile",
+    "freddo"
+   ],
+   "frasi": [
+    "Uno psicologo deve essere {empatico}.",
+    "Ha risposto in modo {empatico} al mio problema.",
+    "I bambini diventano più {empatici} crescendo.",
+    "È un'amica {empatica}: capisce subito come sto.",
+    "Un medico {empatico} rassicura i pazienti."
+   ],
+   "sbagliate": [
+    "È molto empatico: ride quando qualcuno piange.",
+    "L'infermiere empatico ignora il dolore dei pazienti.",
+    "Da amica empatica, non si accorge mai se qualcuno è triste."
+   ]
+  },
+  {
+   "parola": "esuberante",
+   "tipo": "aggettivo",
+   "definizione": "pieno di energia e di vivacità",
+   "definizione2": "che esagera in allegria o in quantità",
+   "sinonimi": [
+    "vivace",
+    "espansivo",
+    "energico"
+   ],
+   "contrari": [
+    "riservato",
+    "spento"
+   ],
+   "frasi": [
+    "È un bambino {esuberante}: non sta mai fermo.",
+    "Ha una personalità {esuberante}.",
+    "La festa era {esuberante} di colori.",
+    "Il suo entusiasmo {esuberante} contagia tutti.",
+    "È una cagnolina {esuberante}."
+   ],
+   "sbagliate": [
+    "È esuberante: sta seduto in silenzio tutto il giorno senza muoversi.",
+    "La bambina esuberante passa la festa immobile e muta in un angolo.",
+    "Ha un carattere esuberante: parla sottovoce e non ride mai."
+   ]
+  },
+  {
+   "parola": "frivolo",
+   "tipo": "aggettivo",
+   "definizione": "leggero, che pensa a cose poco importanti",
+   "definizione2": "superficiale, poco serio",
+   "sinonimi": [
+    "superficiale",
+    "leggero",
+    "futile"
+   ],
+   "contrari": [
+    "serio",
+    "profondo"
+   ],
+   "frasi": [
+    "Parlano solo di argomenti {frivoli}.",
+    "Non è un acquisto {frivolo}: mi serve davvero.",
+    "Ha un modo {frivolo} di affrontare i problemi.",
+    "È una commedia {frivola} e divertente.",
+    "Non fare domande {frivole} all'esame."
+   ],
+   "sbagliate": [
+    "Il discorso del presidente sulla guerra è stato frivolo e profondo insieme come un trattato di filosofia.",
+    "Il loro discorso frivolo riguardava le cure contro il cancro.",
+    "Una lettura frivola come il codice penale."
+   ]
+  },
+  {
+   "parola": "impulsivo",
+   "tipo": "aggettivo",
+   "definizione": "che agisce subito, senza pensare",
+   "definizione2": "che si lascia guidare dalle emozioni del momento",
+   "sinonimi": [
+    "istintivo",
+    "avventato",
+    "irruento"
+   ],
+   "contrari": [
+    "riflessivo",
+    "ponderato"
+   ],
+   "frasi": [
+    "È {impulsivo}: compra tutto quello che vede.",
+    "Ha preso una decisione {impulsiva}.",
+    "Gli adolescenti sono spesso {impulsivi}.",
+    "Cerca di essere meno {impulsiva} nelle risposte.",
+    "Un gesto {impulsivo} può creare problemi."
+   ],
+   "sbagliate": [
+    "È impulsivo: prima di decidere ci pensa per mesi.",
+    "Dopo un anno di riflessione ha fatto un acquisto impulsivo.",
+    "Da persona impulsiva prepara ogni scelta con liste e tabelle."
+   ]
+  },
+  {
+   "parola": "indolente",
+   "tipo": "aggettivo",
+   "definizione": "pigro, che non ha voglia di fare",
+   "definizione2": "lento e senza energia",
+   "sinonimi": [
+    "pigro",
+    "svogliato",
+    "apatico"
+   ],
+   "contrari": [
+    "attivo",
+    "laborioso"
+   ],
+   "frasi": [
+    "È uno studente {indolente}: non apre mai il libro.",
+    "Il caldo rende tutti {indolenti}.",
+    "Si muoveva con passo {indolente}.",
+    "Il gatto passa le giornate {indolente} al sole.",
+    "Non essere {indolente}: alzati e comincia."
+   ],
+   "sbagliate": [
+    "È indolente: lavora dalla mattina alla sera senza fermarsi mai.",
+    "Lo studente indolente finisce sempre i compiti per primo e ne chiede altri.",
+    "Il cane indolente corre tutto il giorno nel parco senza fermarsi."
+   ]
+  },
+  {
+   "parola": "intraprendente",
+   "tipo": "aggettivo",
+   "definizione": "che ha iniziativa e coraggio di fare",
+   "definizione2": "che sa cominciare cose nuove",
+   "sinonimi": [
+    "attivo",
+    "dinamico",
+    "audace"
+   ],
+   "contrari": [
+    "passivo",
+    "timoroso"
+   ],
+   "frasi": [
+    "È una ragazza {intraprendente}: ha aperto un'azienda a vent'anni.",
+    "Serve una persona {intraprendente} per questo lavoro.",
+    "È stato {intraprendente} e ha proposto un'idea nuova.",
+    "I bambini {intraprendenti} esplorano tutto.",
+    "Con uno spirito {intraprendente} si va lontano."
+   ],
+   "sbagliate": [
+    "È intraprendente: aspetta sempre che siano gli altri a decidere e non prova niente.",
+    "La ragazza intraprendente non prova mai niente di nuovo per paura.",
+    "Da imprenditore intraprendente non ha mai aperto un'attività in vita sua."
+   ]
+  },
+  {
+   "parola": "introverso",
+   "tipo": "aggettivo",
+   "definizione": "chiuso, che parla poco di sé",
+   "definizione2": "che preferisce stare con i propri pensieri",
+   "sinonimi": [
+    "riservato",
+    "chiuso",
+    "timido"
+   ],
+   "contrari": [
+    "estroverso"
+   ],
+   "frasi": [
+    "È un bambino {introverso}: gioca da solo.",
+    "Le persone {introverse} si stancano nelle feste.",
+    "Ha un carattere {introverso} ma è molto dolce.",
+    "Anche un {introverso} può parlare bene in pubblico.",
+    "Da {introversa}, preferisce leggere a casa."
+   ],
+   "sbagliate": [
+    "È introverso: racconta i fatti suoi a tutti e adora stare al centro delle feste.",
+    "L'animatore introverso coinvolge tutto il villaggio con battute e balli.",
+    "Da persona introversa, si annoia appena è da sola."
+   ]
+  },
+  {
+   "parola": "estroverso",
+   "tipo": "aggettivo",
+   "definizione": "aperto, che ama stare con gli altri",
+   "definizione2": "che esprime facilmente quello che prova",
+   "sinonimi": [
+    "socievole",
+    "aperto",
+    "espansivo"
+   ],
+   "contrari": [
+    "introverso"
+   ],
+   "frasi": [
+    "È {estroversa}: fa amicizia con tutti.",
+    "Le persone {estroverse} amano le feste.",
+    "Ha un carattere {estroverso} e allegro.",
+    "Il lavoro con il pubblico è adatto a chi è {estroverso}.",
+    "Anche il figlio è {estroverso} come il padre."
+   ],
+   "sbagliate": [
+    "È estroverso: non parla con nessuno e evita tutte le feste.",
+    "Il bambino estroverso non saluta mai nessuno e si nasconde dietro la mamma.",
+    "Da persona estroversa, evita qualsiasi festa e incontro."
+   ]
+  },
+  {
+   "parola": "irascibile",
+   "tipo": "aggettivo",
+   "definizione": "che si arrabbia facilmente",
+   "definizione2": "nervoso, di cattivo umore",
+   "sinonimi": [
+    "collerico",
+    "nervoso",
+    "suscettibile"
+   ],
+   "contrari": [
+    "paziente",
+    "calmo"
+   ],
+   "frasi": [
+    "Quando ha fame diventa {irascibile}.",
+    "Il vicino {irascibile} urla per ogni rumore.",
+    "È stanco e quindi {irascibile}.",
+    "Ha un carattere {irascibile}.",
+    "Il nonno con l'età è diventato {irascibile}."
+   ],
+   "sbagliate": [
+    "È irascibile: non si arrabbia mai, neanche quando lo insultano.",
+    "Il vicino irascibile sorride anche quando gli rompono il vetro con il pallone.",
+    "Da allenatore irascibile, non alza mai la voce."
+   ]
+  },
+  {
+   "parola": "lungimirante",
+   "tipo": "aggettivo",
+   "definizione": "che pensa al futuro e prevede",
+   "definizione2": "che sa vedere lontano nel tempo",
+   "sinonimi": [
+    "previdente",
+    "accorto",
+    "saggio"
+   ],
+   "contrari": [
+    "miope",
+    "imprevidente"
+   ],
+   "frasi": [
+    "È stata una scelta {lungimirante}.",
+    "Un politico {lungimirante} pensa ai giovani.",
+    "Risparmiare è {lungimirante}.",
+    "Il nonno fu {lungimirante}: comprò la casa quando costava poco.",
+    "Serve una visione {lungimirante}."
+   ],
+   "sbagliate": [
+    "È lungimirante: spende tutto oggi senza pensare a domani.",
+    "Il sindaco lungimirante ha speso tutti i soldi del comune in una festa.",
+    "Con una scelta lungimirante ha venduto la casa per comprare un gelato."
+   ]
+  },
+  {
+   "parola": "meticoloso",
+   "tipo": "aggettivo",
+   "definizione": "molto preciso e attento ai dettagli",
+   "definizione2": "che fa le cose con grande cura",
+   "sinonimi": [
+    "preciso",
+    "accurato",
+    "minuzioso"
+   ],
+   "contrari": [
+    "approssimativo",
+    "sbrigativo"
+   ],
+   "frasi": [
+    "È {meticoloso}: controlla ogni conto due volte.",
+    "Ha fatto un lavoro {meticoloso}.",
+    "Serve una pulizia {meticolosa}.",
+    "La ricercatrice è {meticolosa} nelle misure.",
+    "Prepara la valigia in modo {meticoloso}."
+   ],
+   "sbagliate": [
+    "È meticoloso: lascia tutto a metà e pieno di errori.",
+    "Il chirurgo meticoloso opera senza lavarsi le mani e a occhio.",
+    "Da contabile meticoloso, scrive i numeri a caso."
+   ]
+  },
+  {
+   "parola": "ostinato",
+   "tipo": "aggettivo",
+   "definizione": "che non cambia idea",
+   "definizione2": "testardo, che continua anche quando è inutile",
+   "sinonimi": [
+    "testardo",
+    "caparbio",
+    "cocciuto"
+   ],
+   "contrari": [
+    "arrendevole",
+    "flessibile"
+   ],
+   "frasi": [
+    "È {ostinato}: non ammette mai di sbagliare.",
+    "Con un impegno {ostinato} ha finito l'università.",
+    "Un silenzio {ostinato}.",
+    "Il bambino è {ostinato} e vuole il gelato.",
+    "Una tosse {ostinata} non passa da settimane."
+   ],
+   "sbagliate": [
+    "È ostinato: cambia idea ogni cinque minuti.",
+    "L'ostinato bambino ha smesso subito di chiedere il gelato.",
+    "Con impegno ostinato ha abbandonato la gara al primo metro."
+   ]
+  },
+  {
+   "parola": "perspicace",
+   "tipo": "aggettivo",
+   "definizione": "che capisce le cose in fretta",
+   "definizione2": "acuto, intelligente",
+   "sinonimi": [
+    "acuto",
+    "intuitivo",
+    "sveglio"
+   ],
+   "contrari": [
+    "ottuso",
+    "lento"
+   ],
+   "frasi": [
+    "È una studentessa {perspicace}.",
+    "Ha fatto un'osservazione {perspicace}.",
+    "Il detective {perspicace} ha scoperto il colpevole.",
+    "Bisogna essere {perspicaci} per capire la battuta.",
+    "Il bambino è molto {perspicace} per la sua età."
+   ],
+   "sbagliate": [
+    "È perspicace: non capisce niente neanche quando glielo spieghi dieci volte.",
+    "Il detective perspicace non si accorge del colpevole che confessa davanti a lui.",
+    "La domanda perspicace dimostrava che non aveva capito niente."
+   ]
+  },
+  {
+   "parola": "pignolo",
+   "tipo": "aggettivo",
+   "definizione": "che bada troppo ai piccoli dettagli",
+   "definizione2": "eccessivamente preciso",
+   "sinonimi": [
+    "puntiglioso",
+    "meticoloso",
+    "cavilloso"
+   ],
+   "contrari": [
+    "approssimativo",
+    "tollerante"
+   ],
+   "frasi": [
+    "Il professore è {pignolo} sulla punteggiatura.",
+    "Il revisore è {pignolo}: segnala anche le virgole.",
+    "È {pignola} con l'ordine della casa.",
+    "Un controllo {pignolo} di ogni scontrino.",
+    "Il cliente {pignolo} ha trovato un graffio minuscolo."
+   ],
+   "sbagliate": [
+    "È pignolo: non nota mai nessun errore.",
+    "Il professore pignolo non legge i compiti e mette dieci a tutti.",
+    "Da cuoco pignolo, sbaglia sempre le dosi e non se ne accorge."
+   ]
+  },
+  {
+   "parola": "premuroso",
+   "tipo": "aggettivo",
+   "definizione": "pieno di attenzioni per gli altri",
+   "definizione2": "che si prende cura con affetto",
+   "sinonimi": [
+    "attento",
+    "affettuoso",
+    "sollecito"
+   ],
+   "contrari": [
+    "trascurato",
+    "indifferente"
+   ],
+   "frasi": [
+    "È un papà {premuroso}.",
+    "L'infermiera è stata molto {premurosa}.",
+    "Grazie per il pensiero {premuroso}.",
+    "Il vicino {premuroso} mi ha portato la spesa.",
+    "È {premuroso} con la nonna malata."
+   ],
+   "sbagliate": [
+    "È premuroso: non si accorge mai se qualcuno sta male.",
+    "Il papà premuroso si dimentica sempre di andare a prendere i figli.",
+    "L'infermiera premurosa lascia il malato senza acqua per giorni."
+   ]
+  },
+  {
+   "parola": "presuntuoso",
+   "tipo": "aggettivo",
+   "definizione": "che crede di sapere o valere più degli altri",
+   "definizione2": "pieno di sé",
+   "sinonimi": [
+    "arrogante",
+    "superbo",
+    "saccente"
+   ],
+   "contrari": [
+    "modesto",
+    "umile"
+   ],
+   "frasi": [
+    "È {presuntuoso}: pensa di sapere tutto.",
+    "Ha risposto con tono {presuntuoso}.",
+    "Una persona {presuntuosa} non ascolta gli altri.",
+    "È {presuntuoso} pensare di passare senza studiare.",
+    "Un atteggiamento {presuntuoso} non piace a nessuno."
+   ],
+   "sbagliate": [
+    "È presuntuoso: pensa sempre che gli altri siano più bravi di lui.",
+    "Il presuntuoso dice sempre: \"Forse sbaglio io, spiegatemelo voi\".",
+    "Con fare presuntuoso ha chiesto umilmente consiglio a tutti."
+   ]
+  },
+  {
+   "parola": "puntiglioso",
+   "tipo": "aggettivo",
+   "definizione": "che vuole avere ragione su ogni dettaglio",
+   "definizione2": "molto preciso e ostinato",
+   "sinonimi": [
+    "pignolo",
+    "ostinato",
+    "meticoloso"
+   ],
+   "contrari": [
+    "accomodante"
+   ],
+   "frasi": [
+    "È {puntiglioso}: corregge ogni parola.",
+    "Ha fatto un controllo {puntiglioso}.",
+    "Il collega è così {puntiglioso} che discute anche le battute.",
+    "La revisione {puntigliosa} ha trovato tre errori.",
+    "È {puntigliosa} anche nei giochi."
+   ],
+   "sbagliate": [
+    "È puntiglioso: accetta tutto senza mai controllare niente.",
+    "L'avvocato puntiglioso firma i contratti senza leggerli.",
+    "Da revisore puntiglioso, lascia passare tutti gli errori."
+   ]
+  },
+  {
+   "parola": "remissivo",
+   "tipo": "aggettivo",
+   "definizione": "che obbedisce e non si oppone",
+   "definizione2": "che accetta tutto senza reagire",
+   "sinonimi": [
+    "sottomesso",
+    "docile",
+    "arrendevole"
+   ],
+   "contrari": [
+    "ribelle",
+    "assertivo"
+   ],
+   "frasi": [
+    "È troppo {remissivo} con il capo.",
+    "Ha un carattere {remissivo}.",
+    "Abbassò lo sguardo, {remissiva}.",
+    "Un atteggiamento {remissivo} non aiuta a farsi rispettare.",
+    "Il cane si è messo in posizione {remissiva}."
+   ],
+   "sbagliate": [
+    "È remissivo: si ribella a ogni ordine e urla.",
+    "Il cane remissivo ringhia e attacca chiunque gli dia un ordine.",
+    "Da impiegato remissivo, risponde male al capo ogni giorno."
+   ]
+  },
+  {
+   "parola": "reticente",
+   "tipo": "aggettivo",
+   "definizione": "che non dice tutto quello che sa",
+   "definizione2": "che tace o risponde poco",
+   "sinonimi": [
+    "riservato",
+    "evasivo",
+    "silenzioso"
+   ],
+   "contrari": [
+    "sincero",
+    "aperto"
+   ],
+   "frasi": [
+    "Il testimone è stato {reticente}.",
+    "È {reticente} sul suo passato.",
+    "Ha dato risposte {reticenti}.",
+    "Perché sei così {reticente}?",
+    "Il paziente era {reticente} a parlare dei sintomi."
+   ],
+   "sbagliate": [
+    "È reticente: racconta tutto a tutti nei minimi dettagli.",
+    "Il testimone reticente ha raccontato tutto per tre ore, nei dettagli.",
+    "Reticente come sempre, ha svelato tutti i suoi segreti alla festa."
+   ]
+  },
+  {
+   "parola": "schietto",
+   "tipo": "aggettivo",
+   "definizione": "sincero, che dice le cose come stanno",
+   "definizione2": "diretto, senza giri di parole",
+   "sinonimi": [
+    "sincero",
+    "franco",
+    "diretto"
+   ],
+   "contrari": [
+    "falso",
+    "ipocrita"
+   ],
+   "frasi": [
+    "Ti do un parere {schietto}: il vestito non ti sta bene.",
+    "È una persona {schietta}.",
+    "Mi piace il suo modo {schietto} di parlare.",
+    "Ha avuto una risposta {schietta}.",
+    "Un vino {schietto}, senza aggiunte."
+   ],
+   "sbagliate": [
+    "È schietto: dice sempre bugie per non offendere nessuno.",
+    "Da amico schietto, mi dice solo bugie per farmi contento.",
+    "Con parole schiette ha nascosto quello che pensava davvero."
+   ]
+  },
+  {
+   "parola": "scettico",
+   "tipo": "aggettivo",
+   "definizione": "che dubita, che non crede facilmente",
+   "definizione2": "che vuole prove prima di credere",
+   "sinonimi": [
+    "dubbioso",
+    "diffidente",
+    "incredulo"
+   ],
+   "contrari": [
+    "convinto",
+    "credulone"
+   ],
+   "frasi": [
+    "Il medico è {scettico} su questa dieta miracolosa.",
+    "Lo scienziato è {scettico} finché non vede i dati.",
+    "Ha guardato il venditore con aria {scettica}.",
+    "Molti sono {scettici} sul progetto.",
+    "Era {scettica}, ma poi si è convinta."
+   ],
+   "sbagliate": [
+    "È scettico: crede a ogni notizia che legge su internet.",
+    "Lo scienziato scettico crede a tutto senza bisogno di prove.",
+    "Il nonno scettico ha comprato subito la pozione miracolosa del ciarlatano."
+   ]
+  },
+  {
+   "parola": "solerte",
+   "tipo": "aggettivo",
+   "definizione": "veloce e attento nel fare il proprio lavoro",
+   "definizione2": "diligente, pronto",
+   "sinonimi": [
+    "diligente",
+    "zelante",
+    "sollecito"
+   ],
+   "contrari": [
+    "lento",
+    "negligente"
+   ],
+   "frasi": [
+    "Un impiegato {solerte} ha risolto subito il problema.",
+    "Grazie per la risposta {solerte}.",
+    "È {solerte} nel rispondere alle mail.",
+    "La segretaria {solerte} ha già preparato tutto.",
+    "L'intervento {solerte} della polizia ha evitato il peggio."
+   ],
+   "sbagliate": [
+    "È solerte: risponde alle mail dopo tre mesi.",
+    "L'idraulico solerte arriva dopo un mese dalla chiamata.",
+    "Il funzionario solerte lascia le pratiche ferme per anni."
+   ]
+  },
+  {
+   "parola": "suscettibile",
+   "tipo": "aggettivo",
+   "definizione": "che si offende facilmente",
+   "definizione2": "che può subire un cambiamento",
+   "sinonimi": [
+    "permaloso",
+    "sensibile",
+    "modificabile"
+   ],
+   "contrari": [
+    "tollerante"
+   ],
+   "frasi": [
+    "È molto {suscettibile}: si offende per niente.",
+    "Il prezzo è {suscettibile} di variazioni.",
+    "Non essere {suscettibile}, scherzavo.",
+    "Il programma è {suscettibile} di modifiche.",
+    "Quando è stanco diventa {suscettibile}."
+   ],
+   "sbagliate": [
+    "È suscettibile: puoi dirgli qualsiasi cosa e non si offende mai.",
+    "Il comico suscettibile ride quando lo prendono in giro.",
+    "Da persona suscettibile, accetta ogni critica con un sorriso."
+   ]
+  },
+  {
+   "parola": "taciturno",
+   "tipo": "aggettivo",
+   "definizione": "che parla poco",
+   "definizione2": "silenzioso per carattere",
+   "sinonimi": [
+    "silenzioso",
+    "riservato",
+    "laconico"
+   ],
+   "contrari": [
+    "loquace",
+    "chiacchierone"
+   ],
+   "frasi": [
+    "Il nonno è un uomo {taciturno}.",
+    "Oggi Luca è {taciturno}: forse è successo qualcosa.",
+    "È un ragazzo {taciturno} ma gentile.",
+    "Dopo la notizia è diventato {taciturno}.",
+    "I bambini {taciturni} spesso osservano molto."
+   ],
+   "sbagliate": [
+    "È taciturno: parla tutto il giorno senza fermarsi mai.",
+    "Il conduttore taciturno parla senza sosta per tre ore di trasmissione.",
+    "Il nonno taciturno racconta storie dalla mattina alla sera."
+   ]
+  },
+  {
+   "parola": "tenace",
+   "tipo": "aggettivo",
+   "definizione": "che non si arrende",
+   "definizione2": "costante e forte nelle difficoltà",
+   "sinonimi": [
+    "costante",
+    "determinato",
+    "caparbio"
+   ],
+   "contrari": [
+    "arrendevole",
+    "debole"
+   ],
+   "frasi": [
+    "È {tenace}: ha superato l'esame al terzo tentativo.",
+    "Ci vuole un impegno {tenace}.",
+    "Una colla {tenace}.",
+    "È una lavoratrice {tenace}.",
+    "La sua {tenace} volontà l'ha portata lontano."
+   ],
+   "sbagliate": [
+    "È tenace: al primo ostacolo si arrende sempre.",
+    "Il ciclista tenace si è ritirato alla prima salita.",
+    "Con volontà tenace ha lasciato il corso dopo un giorno."
+   ]
+  },
+  {
+   "parola": "vanitoso",
+   "tipo": "aggettivo",
+   "definizione": "che vuole farsi ammirare",
+   "definizione2": "che pensa troppo al proprio aspetto",
+   "sinonimi": [
+    "narcisista",
+    "superbo",
+    "frivolo"
+   ],
+   "contrari": [
+    "modesto",
+    "umile"
+   ],
+   "frasi": [
+    "È {vanitoso}: si guarda sempre allo specchio.",
+    "Il pavone sembra un animale {vanitoso}.",
+    "La modella {vanitosa} passa ore davanti allo specchio.",
+    "Un cantante {vanitoso}.",
+    "È {vanitoso} dei suoi successi."
+   ],
+   "sbagliate": [
+    "È vanitoso: non si guarda mai allo specchio e non gli importa niente dell'aspetto.",
+    "L'attore vanitoso non si guarda mai allo specchio.",
+    "Il pavone vanitoso nasconde sempre le sue piume."
+   ]
+  },
+  {
+   "parola": "versatile",
+   "tipo": "aggettivo",
+   "definizione": "capace di fare cose diverse",
+   "definizione2": "che si adatta a usi diversi",
+   "sinonimi": [
+    "eclettico",
+    "poliedrico",
+    "flessibile"
+   ],
+   "contrari": [
+    "rigido",
+    "limitato"
+   ],
+   "frasi": [
+    "È un attore {versatile}: fa commedie e drammi.",
+    "Il riso è un ingrediente {versatile}.",
+    "Serve una persona {versatile} in ufficio.",
+    "Questo zaino è {versatile}: va bene per scuola e montagna.",
+    "È una musicista {versatile}."
+   ],
+   "sbagliate": [
+    "È versatile: sa fare una cosa sola e sempre allo stesso modo.",
+    "L'attore versatile sa recitare un solo ruolo, sempre lo stesso.",
+    "Il coltello versatile serve solo a una cosa."
+   ]
+  },
+  {
+   "parola": "zelante",
+   "tipo": "aggettivo",
+   "definizione": "che si impegna molto, a volte troppo",
+   "definizione2": "pieno di impegno nel proprio dovere",
+   "sinonimi": [
+    "diligente",
+    "solerte",
+    "scrupoloso"
+   ],
+   "contrari": [
+    "negligente",
+    "svogliato"
+   ],
+   "frasi": [
+    "Un impiegato {zelante} arriva sempre per primo.",
+    "È fin troppo {zelante}: controlla anche le cose inutili.",
+    "La studentessa {zelante} ha fatto tutti gli esercizi.",
+    "Il vigile {zelante} ha dato la multa.",
+    "Uno studio {zelante} porta risultati."
+   ],
+   "sbagliate": [
+    "È zelante: fa il minimo indispensabile e arriva sempre tardi.",
+    "L'impiegato zelante arriva sempre tardi e lavora il meno possibile.",
+    "La studentessa zelante non ha mai aperto il libro."
+   ]
+  },
+  {
+   "parola": "apatico",
+   "tipo": "aggettivo",
+   "definizione": "che non prova interesse per niente",
+   "definizione2": "senza emozioni e senza voglia",
+   "sinonimi": [
+    "indifferente",
+    "svogliato",
+    "insensibile"
+   ],
+   "contrari": [
+    "appassionato",
+    "entusiasta"
+   ],
+   "frasi": [
+    "Da quando ha perso il lavoro è {apatico}.",
+    "Lo studente {apatico} guarda fuori dalla finestra.",
+    "La depressione può rendere {apatici}.",
+    "Ha risposto con tono {apatico}.",
+    "Il pubblico era {apatico}: nessuno applaudiva."
+   ],
+   "sbagliate": [
+    "È apatico: salta di gioia e si appassiona a tutto.",
+    "Il tifoso apatico salta, urla e canta per tutta la partita.",
+    "Il pubblico apatico applaudiva in piedi con entusiasmo."
+   ]
+  },
+  {
+   "parola": "avveduto",
+   "tipo": "aggettivo",
+   "definizione": "prudente e intelligente",
+   "definizione2": "che sa valutare bene le situazioni",
+   "sinonimi": [
+    "accorto",
+    "saggio",
+    "prudente"
+   ],
+   "contrari": [
+    "sprovveduto",
+    "imprudente"
+   ],
+   "frasi": [
+    "Un cliente {avveduto} confronta i prezzi.",
+    "È stata una scelta {avveduta}.",
+    "Il negoziante {avveduto} ha fatto scorte.",
+    "Un investitore {avveduto} non rischia tutto.",
+    "È {avveduta} nelle decisioni."
+   ],
+   "sbagliate": [
+    "È avveduto: firma qualsiasi contratto senza leggerlo.",
+    "Il cliente avveduto ha comprato la prima offerta senza confrontare i prezzi.",
+    "Da investitore avveduto, mette tutti i soldi in un affare sconosciuto."
+   ]
+  },
+  {
+   "parola": "burbero",
+   "tipo": "aggettivo",
+   "definizione": "che sembra brusco ma spesso è buono",
+   "definizione2": "scontroso nei modi",
+   "sinonimi": [
+    "brusco",
+    "scontroso",
+    "rude"
+   ],
+   "contrari": [
+    "affabile",
+    "gentile"
+   ],
+   "frasi": [
+    "Il nonno è {burbero} ma ha un cuore d'oro.",
+    "Il portiere {burbero} non saluta mai.",
+    "Ha risposto con tono {burbero}.",
+    "Dietro quell'aria {burbera} c'è una persona dolce.",
+    "Il capitano {burbero} dava ordini a tutti."
+   ],
+   "sbagliate": [
+    "È burbero: sorride sempre e saluta tutti con dolcezza.",
+    "Il portiere burbero sorride e abbraccia tutti quelli che entrano.",
+    "Con voce burbera gli ha sussurrato parole dolcissime."
+   ]
+  },
+  {
+   "parola": "caparbio",
+   "tipo": "aggettivo",
+   "definizione": "testardo, che insiste molto",
+   "definizione2": "deciso a raggiungere lo scopo",
+   "sinonimi": [
+    "testardo",
+    "ostinato",
+    "tenace"
+   ],
+   "contrari": [
+    "arrendevole"
+   ],
+   "frasi": [
+    "È {caparbio}: non molla mai.",
+    "Con uno sforzo {caparbio} ce l'ha fatta.",
+    "Il bambino {caparbio} vuole fare da solo.",
+    "È {caparbia} nel difendere le sue idee.",
+    "Un carattere {caparbio}."
+   ],
+   "sbagliate": [
+    "È caparbio: rinuncia appena incontra la minima difficoltà.",
+    "La ragazza caparbia ha mollato tutto al primo ostacolo.",
+    "Con impegno caparbio ha rinunciato subito."
+   ]
+  },
+  {
+   "parola": "eloquente",
+   "tipo": "aggettivo",
+   "definizione": "che parla bene e convince",
+   "definizione2": "che fa capire molto anche senza parole",
+   "sinonimi": [
+    "espressivo",
+    "convincente",
+    "significativo"
+   ],
+   "contrari": [
+    "inespressivo",
+    "impacciato"
+   ],
+   "frasi": [
+    "È un oratore {eloquente}.",
+    "Il suo silenzio era {eloquente}.",
+    "Le cifre sono {eloquenti}: le vendite sono crollate.",
+    "Ha fatto un discorso {eloquente}.",
+    "Uno sguardo {eloquente} vale più di mille parole."
+   ],
+   "sbagliate": [
+    "È eloquente: non riesce a mettere insieme due parole.",
+    "Il politico eloquente non sa mettere in fila due parole.",
+    "Il suo silenzio eloquente non diceva niente a nessuno."
+   ]
+  },
+  {
+   "parola": "insolente",
+   "tipo": "aggettivo",
+   "definizione": "maleducato, che manca di rispetto",
+   "definizione2": "sfacciato, arrogante",
+   "sinonimi": [
+    "sfacciato",
+    "maleducato",
+    "impertinente"
+   ],
+   "contrari": [
+    "rispettoso",
+    "educato"
+   ],
+   "frasi": [
+    "Ha risposto in modo {insolente} al professore.",
+    "È un ragazzo {insolente}.",
+    "Non tollero un tono {insolente}.",
+    "Ha fatto una domanda {insolente}.",
+    "Un comportamento {insolente} va punito."
+   ],
+   "sbagliate": [
+    "È insolente: saluta tutti con grande rispetto e gentilezza.",
+    "L'alunno insolente si alza in piedi e saluta con rispetto quando entra la preside.",
+    "Con tono insolente ha ringraziato gentilmente il professore."
+   ]
+  },
+  {
+   "parola": "permaloso",
+   "tipo": "aggettivo",
+   "definizione": "che si offende per poco",
+   "definizione2": "che non accetta critiche o scherzi",
+   "sinonimi": [
+    "suscettibile",
+    "sensibile",
+    "ombroso"
+   ],
+   "contrari": [
+    "tollerante",
+    "spiritoso"
+   ],
+   "frasi": [
+    "Non scherzare con lui: è {permaloso}.",
+    "È {permalosa} se critichi la sua cucina.",
+    "Un collega {permaloso} rende difficile lavorare.",
+    "Paolo è {permaloso}: si è offeso per una battuta.",
+    "Da bambino era molto {permaloso}."
+   ],
+   "sbagliate": [
+    "È permaloso: puoi prenderlo in giro e lui ride sempre.",
+    "Il collega permaloso ride per primo quando lo prendono in giro.",
+    "Da persona permalosa, accetta tutte le critiche con calma."
+   ]
+  },
+  {
+   "parola": "sfrontato",
+   "tipo": "aggettivo",
+   "definizione": "sfacciato, senza vergogna",
+   "definizione2": "che non ha rispetto né timidezza",
+   "sinonimi": [
+    "sfacciato",
+    "insolente",
+    "impudente"
+   ],
+   "contrari": [
+    "timido",
+    "rispettoso"
+   ],
+   "frasi": [
+    "Con fare {sfrontato} ha saltato la fila.",
+    "È {sfrontato}: chiede soldi a tutti.",
+    "Ha detto una bugia {sfrontata}.",
+    "Un comportamento {sfrontato}.",
+    "Ha guardato il professore in modo {sfrontato}."
+   ],
+   "sbagliate": [
+    "È sfrontato: arrossisce e si nasconde appena qualcuno lo guarda.",
+    "Il ragazzo sfrontato arrossisce e abbassa lo sguardo davanti a tutti.",
+    "Con modi sfrontati ha chiesto scusa sottovoce."
+   ]
+  },
+  {
+   "parola": "sprovveduto",
+   "tipo": "aggettivo",
+   "definizione": "ingenuo, che non ha esperienza",
+   "definizione2": "che si fa ingannare facilmente",
+   "sinonimi": [
+    "ingenuo",
+    "inesperto",
+    "imprudente"
+   ],
+   "contrari": [
+    "avveduto",
+    "esperto"
+   ],
+   "frasi": [
+    "I truffatori cercano persone {sprovvedute}.",
+    "Era un turista {sprovveduto}.",
+    "Il nonno non è così {sprovveduto} da crederci.",
+    "Un acquirente {sprovveduto} paga di più.",
+    "È arrivato {sprovveduto} all'esame, senza i libri giusti."
+   ],
+   "sbagliate": [
+    "È sprovveduto: nessuno riesce mai a ingannarlo perché ha tanta esperienza.",
+    "L'esperto sprovveduto sa riconoscere ogni truffa.",
+    "Il turista sprovveduto conosce la città meglio della guida."
+   ]
+  },
+  {
+   "parola": "volubile",
+   "tipo": "aggettivo",
+   "definizione": "che cambia spesso idea o umore",
+   "definizione2": "incostante, instabile",
+   "sinonimi": [
+    "incostante",
+    "mutevole",
+    "capriccioso"
+   ],
+   "contrari": [
+    "costante",
+    "stabile"
+   ],
+   "frasi": [
+    "Ha un carattere {volubile}.",
+    "Il tempo di marzo è {volubile}.",
+    "È {volubile}: un giorno ama una cosa, il giorno dopo la odia.",
+    "Un pubblico {volubile}.",
+    "Le mode sono {volubili}."
+   ],
+   "sbagliate": [
+    "È volubile: ha la stessa opinione da quarant'anni.",
+    "Il tempo volubile di agosto è sempre lo stesso: sole tutti i giorni.",
+    "L'amico volubile ha avuto le stesse idee per tutta la vita."
+   ]
+  },
+  {
+   "parola": "risoluto",
+   "tipo": "aggettivo",
+   "definizione": "deciso, sicuro di quello che vuole",
+   "definizione2": "che non esita",
+   "sinonimi": [
+    "deciso",
+    "determinato",
+    "fermo"
+   ],
+   "contrari": [
+    "indeciso",
+    "esitante"
+   ],
+   "frasi": [
+    "Ha risposto con tono {risoluto}.",
+    "È {risoluta} a finire gli esami entro l'anno.",
+    "Con passo {risoluto} è entrato nell'ufficio.",
+    "Serve un intervento {risoluto}.",
+    "Si è mostrato {risoluto} nella decisione."
+   ],
+   "sbagliate": [
+    "È risoluto: non sa mai che cosa vuole e cambia idea sempre.",
+    "Con passo risoluto si è fermata, ha esitato ed è tornata indietro.",
+    "Il capo risoluto non sa mai che cosa decidere."
+   ]
+  },
+  {
+   "parola": "pacato",
+   "tipo": "aggettivo",
+   "definizione": "calmo, tranquillo",
+   "definizione2": "che parla e agisce senza agitarsi",
+   "sinonimi": [
+    "calmo",
+    "tranquillo",
+    "sereno"
+   ],
+   "contrari": [
+    "agitato",
+    "violento"
+   ],
+   "frasi": [
+    "Ha parlato con tono {pacato}.",
+    "È una persona {pacata}.",
+    "Una discussione {pacata} risolve di più.",
+    "Anche quando si arrabbia resta {pacato}.",
+    "Ha una voce {pacata} e rassicurante."
+   ],
+   "sbagliate": [
+    "È pacato: urla e lancia oggetti appena qualcuno lo contraddice.",
+    "Con tono pacato ha urlato e sbattuto la porta.",
+    "La discussione pacata è finita a piatti rotti."
+   ]
+  }
+ ]
+}

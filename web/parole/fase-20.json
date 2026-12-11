@@ -1,0 +1,1267 @@
+{
+ "fase": 20,
+ "titolo": "Parole da libro 20 – verbi con il si",
+ "parole": [
+  {
+   "parola": "cimentarsi",
+   "tipo": "verbo",
+   "definizione": "provare a fare una cosa difficile",
+   "definizione2": "mettersi alla prova",
+   "sinonimi": [
+    "provare",
+    "misurarsi",
+    "tentare"
+   ],
+   "contrari": [
+    "rinunciare"
+   ],
+   "frasi": [
+    "Si {cimenta} con la cucina giapponese.",
+    "Ha deciso di {cimentarsi} nella maratona.",
+    "Molti si {cimentano} con la poesia.",
+    "Si è {cimentata} in una nuova sfida.",
+    "Voglio {cimentarmi} con il tedesco."
+   ],
+   "sbagliate": [
+    "Si cimenta nella sfida evitandola e restando a casa.",
+    "Si è cimentato con il pane mettendolo nello zaino senza cucinare niente, poi ha dormito.",
+    "Il gatto si cimenta sul cuscino e dorme tutto il giorno senza provare niente."
+   ]
+  },
+  {
+   "parola": "esimersi",
+   "tipo": "verbo",
+   "definizione": "evitare di fare qualcosa",
+   "definizione2": "sottrarsi a un dovere",
+   "sinonimi": [
+    "sottrarsi",
+    "astenersi",
+    "evitare"
+   ],
+   "contrari": [
+    "impegnarsi"
+   ],
+   "frasi": [
+    "Non posso {esimermi} dal ringraziarvi.",
+    "Il medico non può {esimersi} dal visitarlo.",
+    "Nessuno può {esimersi} dal pagare le tasse.",
+    "Non si {esime} mai dal criticare.",
+    "Non mi {esimo} da questo compito."
+   ],
+   "sbagliate": [
+    "Non si esime dal ringraziare: infatti non dice mai grazie a nessuno.",
+    "Si esime dal lavoro facendolo tutto con impegno.",
+    "Il cane si esime nella ciotola."
+   ]
+  },
+  {
+   "parola": "imbattersi",
+   "tipo": "verbo",
+   "definizione": "incontrare per caso",
+   "definizione2": "trovare all'improvviso",
+   "sinonimi": [
+    "incontrare",
+    "trovare",
+    "incappare"
+   ],
+   "contrari": [
+    "evitare"
+   ],
+   "frasi": [
+    "Al mercato si {imbatté} in un vecchio amico.",
+    "Si {imbatte} spesso in errori nei libri.",
+    "Navigando, si è {imbattuta} in un sito utile.",
+    "Ci si {imbatte} in tante difficoltà.",
+    "Se ti {imbatti} in un problema, chiedi."
+   ],
+   "sbagliate": [
+    "Si è imbattuto nell'amico dopo un mese di appuntamenti organizzati con cura.",
+    "Si imbatte nella pasta cucinandola con calma.",
+    "Il gatto si imbatte sul tetto e dorme."
+   ]
+  },
+  {
+   "parola": "indugiare",
+   "tipo": "verbo",
+   "definizione": "aspettare, perdere tempo prima di agire",
+   "definizione2": "esitare",
+   "sinonimi": [
+    "esitare",
+    "tardare",
+    "temporeggiare"
+   ],
+   "contrari": [
+    "affrettarsi"
+   ],
+   "frasi": [
+    "Non {indugiare}: decidi.",
+    "Ha {indugiato} sulla porta.",
+    "Senza {indugiare}, è partito.",
+    "Lo sguardo {indugiava} sul quadro.",
+    "È meglio non {indugiare} troppo."
+   ],
+   "sbagliate": [
+    "Ha indugiato partendo subito, senza esitare un istante.",
+    "Ho indugiato la pasta in pentola.",
+    "Il cane indugia la palla."
+   ]
+  },
+  {
+   "parola": "prodigarsi",
+   "tipo": "verbo",
+   "definizione": "impegnarsi molto per aiutare",
+   "definizione2": "darsi da fare",
+   "sinonimi": [
+    "impegnarsi",
+    "adoperarsi",
+    "darsi da fare"
+   ],
+   "contrari": [
+    "disinteressarsi"
+   ],
+   "frasi": [
+    "Si {prodiga} per gli altri.",
+    "I volontari si sono {prodigati} per giorni.",
+    "Si {prodiga} in consigli.",
+    "Si è {prodigata} per organizzare la festa.",
+    "Il medico si {prodiga} per i pazienti."
+   ],
+   "sbagliate": [
+    "Si prodiga per gli altri ignorando tutti e non muovendo un dito.",
+    "Si prodiga per aiutare restando a letto tutto il giorno.",
+    "Il cane si prodiga nella cuccia."
+   ]
+  },
+  {
+   "parola": "soffermarsi",
+   "tipo": "verbo",
+   "definizione": "fermarsi un po' su qualcosa",
+   "definizione2": "dedicare attenzione",
+   "sinonimi": [
+    "fermarsi",
+    "indugiare",
+    "concentrarsi"
+   ],
+   "contrari": [
+    "sorvolare"
+   ],
+   "frasi": [
+    "Il professore si {sofferma} su questo punto.",
+    "{Soffermati} sui dettagli.",
+    "Si è {soffermato} davanti alla vetrina.",
+    "Non mi {soffermo} su questo.",
+    "Vale la pena {soffermarsi} sul concetto."
+   ],
+   "sbagliate": [
+    "Si è soffermato sul punto saltandolo senza dire niente.",
+    "Si sofferma sul dettaglio ignorandolo.",
+    "Il gatto si sofferma la coda."
+   ]
+  },
+  {
+   "parola": "accingersi",
+   "tipo": "verbo",
+   "definizione": "prepararsi a fare qualcosa",
+   "definizione2": "stare per iniziare",
+   "sinonimi": [
+    "prepararsi",
+    "apprestarsi",
+    "disporsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {accinge} a partire.",
+    "Mentre si {accingeva} a uscire, ha suonato il telefono.",
+    "Ci {accingiamo} a cominciare la lezione.",
+    "Si {accinge} a scrivere la tesi.",
+    "L'aereo si {accinge} ad atterrare."
+   ],
+   "sbagliate": [
+    "Si accinge a partire: è tornato a casa ieri dopo il viaggio.",
+    "Si accinge a cominciare il lavoro già finito da un anno.",
+    "Il cane si accinge la coda."
+   ]
+  },
+  {
+   "parola": "adoperarsi",
+   "tipo": "verbo",
+   "definizione": "impegnarsi per ottenere qualcosa",
+   "definizione2": "darsi da fare",
+   "sinonimi": [
+    "impegnarsi",
+    "prodigarsi",
+    "attivarsi"
+   ],
+   "contrari": [
+    "disinteressarsi"
+   ],
+   "frasi": [
+    "Si è {adoperato} per trovare una soluzione.",
+    "Ci {adopereremo} per risolvere il problema.",
+    "Si {adopera} per la pace.",
+    "Bisogna {adoperarsi} per gli altri.",
+    "Si {adoperano} per migliorare la scuola."
+   ],
+   "sbagliate": [
+    "Si è adoperato per trovare una soluzione senza fare niente.",
+    "Si adopera per la pace scatenando liti.",
+    "Il gatto si adopera nel cesto e dorme."
+   ]
+  },
+  {
+   "parola": "appellarsi",
+   "tipo": "verbo",
+   "definizione": "chiedere aiuto o giustizia",
+   "definizione2": "fare appello",
+   "sinonimi": [
+    "ricorrere",
+    "rivolgersi",
+    "fare appello"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si è {appellato} alla Corte.",
+    "Mi {appello} al vostro buon senso.",
+    "Si {appellano} alla legge.",
+    "{Appellarsi} alla clemenza del giudice.",
+    "Si è {appellata} ai cittadini."
+   ],
+   "sbagliate": [
+    "Si appella al giudice senza chiedergli niente.",
+    "Si è appellato alla legge infrangendola apposta.",
+    "Il cane si appella la coda."
+   ]
+  },
+  {
+   "parola": "arrogarsi",
+   "tipo": "verbo",
+   "definizione": "prendersi un diritto che non spetta",
+   "definizione2": "attribuirsi",
+   "sinonimi": [
+    "attribuirsi",
+    "appropriarsi",
+    "pretendere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {arroga} il diritto di decidere per tutti.",
+    "Non può {arrogarsi} questo merito.",
+    "Si è {arrogato} il potere.",
+    "Chi si {arroga} il diritto di giudicare?",
+    "Si {arrogano} privilegi."
+   ],
+   "sbagliate": [
+    "Si arroga un diritto che gli spetta per legge e glielo hanno dato.",
+    "Si è arrogato un merito rinunciandoci.",
+    "Il gatto si arroga sul divano e dorme."
+   ]
+  },
+  {
+   "parola": "astenersi",
+   "tipo": "verbo",
+   "definizione": "non fare qualcosa per scelta",
+   "definizione2": "non votare",
+   "sinonimi": [
+    "evitare",
+    "rinunciare",
+    "trattenersi"
+   ],
+   "contrari": [
+    "partecipare"
+   ],
+   "frasi": [
+    "{Astenersi} dal fumo.",
+    "Tre consiglieri si sono {astenuti}.",
+    "Si prega di {astenersi} dal fare foto.",
+    "Mi {astengo} dal commentare.",
+    "{Astenersi} perditempo."
+   ],
+   "sbagliate": [
+    "Si è astenuto dal voto votando due volte.",
+    "Si astiene dal fumare fumando venti sigarette.",
+    "Il cane si astiene la palla."
+   ]
+  },
+  {
+   "parola": "avvedersi",
+   "tipo": "verbo",
+   "definizione": "accorgersi",
+   "definizione2": "rendersi conto",
+   "sinonimi": [
+    "accorgersi",
+    "notare",
+    "rendersi conto"
+   ],
+   "contrari": [
+    "ignorare"
+   ],
+   "frasi": [
+    "Non si è {avveduto} dell'errore.",
+    "Senza {avvedersene}, è arrivato a casa.",
+    "Si {avvide} del pericolo.",
+    "Ci siamo {avveduti} del problema troppo tardi.",
+    "Nessuno se ne {avvede}."
+   ],
+   "sbagliate": [
+    "Si è avveduto dell'errore senza notarlo mai.",
+    "Si avvede del pericolo ignorandolo del tutto.",
+    "Il gatto si avvede sul tetto."
+   ]
+  },
+  {
+   "parola": "azzardarsi",
+   "tipo": "verbo",
+   "definizione": "osare, avere il coraggio di fare qualcosa",
+   "definizione2": "rischiare",
+   "sinonimi": [
+    "osare",
+    "permettersi",
+    "arrischiarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Non {azzardarti} a toccarlo!",
+    "Nessuno si {azzarda} a contraddirlo.",
+    "Si è {azzardato} a chiedere un aumento.",
+    "Non mi {azzarderei} a dirlo.",
+    "Si {azzarda} a fare una previsione."
+   ],
+   "sbagliate": [
+    "Si azzarda a parlare restando zitto per paura.",
+    "Nessuno si azzarda a contraddirlo: lo contraddicono tutti.",
+    "Il cane si azzarda la ciotola."
+   ]
+  },
+  {
+   "parola": "barcamenarsi",
+   "tipo": "verbo",
+   "definizione": "arrangiarsi tra le difficoltà",
+   "definizione2": "cavarsela",
+   "sinonimi": [
+    "arrangiarsi",
+    "destreggiarsi",
+    "cavarsela"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {barcamena} tra lavoro e studio.",
+    "Con pochi soldi si {barcamena}.",
+    "Si {barcamenano} come possono.",
+    "{Barcamenarsi} tra mille impegni.",
+    "Si è sempre {barcamenato}."
+   ],
+   "sbagliate": [
+    "Si barcamena tra mille difficoltà: non ne ha nessuna e vive tranquillo.",
+    "Si barcamena in barca sul lago a pescare trote.",
+    "Il gatto si barcamena la coda."
+   ]
+  },
+  {
+   "parola": "crogiolarsi",
+   "tipo": "verbo",
+   "definizione": "stare piacevolmente in una situazione",
+   "definizione2": "godersela",
+   "sinonimi": [
+    "godersi",
+    "compiacersi",
+    "deliziarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il gatto si {crogiola} al sole.",
+    "Si {crogiola} nei ricordi.",
+    "Si {crogiolava} nel successo.",
+    "{Crogiolarsi} nella pigrizia.",
+    "Si {crogiola} nei complimenti."
+   ],
+   "sbagliate": [
+    "Si crogiola al sole correndo sotto la pioggia gelata.",
+    "Si crogiola nel dolore, felice e sereno.",
+    "Ho crogiolato la pasta."
+   ]
+  },
+  {
+   "parola": "destreggiarsi",
+   "tipo": "verbo",
+   "definizione": "muoversi con abilità tra difficoltà",
+   "definizione2": "cavarsela",
+   "sinonimi": [
+    "barcamenarsi",
+    "cavarsela",
+    "districarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {destreggia} bene nel traffico.",
+    "Sa {destreggiarsi} tra le regole.",
+    "Si {destreggia} tra lavoro e famiglia.",
+    "{Destreggiarsi} con le parole.",
+    "Si è {destreggiato} abilmente."
+   ],
+   "sbagliate": [
+    "Si destreggia nel traffico bloccandosi a ogni incrocio.",
+    "Si destreggia tra le regole infrangendole tutte goffamente.",
+    "Il cane si destreggia la coda."
+   ]
+  },
+  {
+   "parola": "dilungarsi",
+   "tipo": "verbo",
+   "definizione": "parlare o scrivere troppo a lungo",
+   "definizione2": "dilatare",
+   "sinonimi": [
+    "divagare",
+    "prolungarsi",
+    "estendersi"
+   ],
+   "contrari": [
+    "sintetizzare"
+   ],
+   "frasi": [
+    "Non voglio {dilungarmi}.",
+    "Si è {dilungato} in spiegazioni inutili.",
+    "Senza {dilungarsi}, è andato al punto.",
+    "Si {dilunga} sempre troppo.",
+    "Mi {dilungherei}, ma non c'è tempo."
+   ],
+   "sbagliate": [
+    "Si è dilungato con una risposta di due parole.",
+    "Si dilunga dicendo solo \"sì\".",
+    "Il gatto si dilunga sul tetto."
+   ]
+  },
+  {
+   "parola": "documentarsi",
+   "tipo": "verbo",
+   "definizione": "informarsi bene prima di parlare o fare",
+   "definizione2": "studiare le fonti",
+   "sinonimi": [
+    "informarsi",
+    "studiare",
+    "ricercare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Prima di scrivere, {documentati}.",
+    "Si è {documentato} sulla storia della città.",
+    "Bisogna {documentarsi} bene.",
+    "Si {documenta} su riviste scientifiche.",
+    "Prima del viaggio mi {documento}."
+   ],
+   "sbagliate": [
+    "Si è documentato senza leggere niente.",
+    "Si documenta inventando tutto.",
+    "Il cane si documenta la palla."
+   ]
+  },
+  {
+   "parola": "immedesimarsi",
+   "tipo": "verbo",
+   "definizione": "mettersi nei panni di un altro",
+   "definizione2": "identificarsi",
+   "sinonimi": [
+    "identificarsi",
+    "calarsi"
+   ],
+   "contrari": [
+    "distaccarsi"
+   ],
+   "frasi": [
+    "Prova a {immedesimarti} nella sua situazione.",
+    "L'attore si {immedesima} nel personaggio.",
+    "È difficile {immedesimarsi}.",
+    "Si è {immedesimato} nel protagonista.",
+    "L'empatia aiuta a {immedesimarsi}."
+   ],
+   "sbagliate": [
+    "Si immedesima nel personaggio restando sé stesso, lontano e distaccato.",
+    "Si è immedesimato nell'amico ignorandolo.",
+    "Il gatto si immedesima la coda."
+   ]
+  },
+  {
+   "parola": "impelagarsi",
+   "tipo": "verbo",
+   "definizione": "finire in una situazione difficile",
+   "definizione2": "cacciarsi nei guai",
+   "sinonimi": [
+    "cacciarsi",
+    "infognarsi",
+    "impantanarsi"
+   ],
+   "contrari": [
+    "districarsi"
+   ],
+   "frasi": [
+    "Si è {impelagato} in un brutto affare.",
+    "Non {impelagarti} in discussioni inutili.",
+    "Si {impelagano} in debiti.",
+    "{Impelagarsi} nella burocrazia.",
+    "Si è {impelagata} in un progetto enorme."
+   ],
+   "sbagliate": [
+    "Si è impelagato nei guai uscendone subito tranquillo.",
+    "Si impelaga nei debiti risparmiando tanto.",
+    "Il gatto si impelaga la coda."
+   ]
+  },
+  {
+   "parola": "ingegnarsi",
+   "tipo": "verbo",
+   "definizione": "cercare con intelligenza una soluzione",
+   "definizione2": "arrangiarsi",
+   "sinonimi": [
+    "arrangiarsi",
+    "industriarsi",
+    "adoperarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {ingegna} per arrivare a fine mese.",
+    "Bisogna {ingegnarsi}.",
+    "Si è {ingegnato} a costruire un tavolo.",
+    "Si {ingegnano} con quello che hanno.",
+    "{Ingegnati} un po'!"
+   ],
+   "sbagliate": [
+    "Si ingegna a risolvere il problema senza pensare né fare nulla.",
+    "Si è ingegnato aspettando che qualcuno lo facesse.",
+    "Il cane si ingegna la coda."
+   ]
+  },
+  {
+   "parola": "intestardirsi",
+   "tipo": "verbo",
+   "definizione": "diventare testardo su un'idea",
+   "definizione2": "ostinarsi",
+   "sinonimi": [
+    "ostinarsi",
+    "impuntarsi",
+    "fissarsi"
+   ],
+   "contrari": [
+    "cedere"
+   ],
+   "frasi": [
+    "Si è {intestardito} a voler fare da solo.",
+    "Non {intestardirti}.",
+    "Si {intestardisce} su un dettaglio.",
+    "Si {intestardiscono} a non cambiare.",
+    "Si è {intestardita} con quell'idea."
+   ],
+   "sbagliate": [
+    "Si è intestardito: ha cambiato idea subito al primo consiglio.",
+    "Si intestardisce cedendo a tutto.",
+    "Il cane si intestardisce la palla."
+   ]
+  },
+  {
+   "parola": "lambiccarsi",
+   "tipo": "verbo",
+   "definizione": "pensare molto per capire qualcosa",
+   "definizione2": "spremersi il cervello",
+   "sinonimi": [
+    "scervellarsi",
+    "arrovellarsi",
+    "spremersi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {lambicca} il cervello sul problema.",
+    "Non {lambiccarti} troppo.",
+    "Si è {lambiccato} per ore.",
+    "{Lambiccarsi} su un indovinello.",
+    "Si {lambiccano} sulla soluzione."
+   ],
+   "sbagliate": [
+    "Si lambicca il cervello senza pensare a niente.",
+    "Si è lambiccato ore sul problema risolvendolo subito senza pensare.",
+    "Il gatto si lambicca la coda."
+   ]
+  },
+  {
+   "parola": "prefiggersi",
+   "tipo": "verbo",
+   "definizione": "stabilire un obiettivo",
+   "definizione2": "proporsi",
+   "sinonimi": [
+    "proporsi",
+    "stabilire",
+    "porsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si è {prefisso} di finire entro giugno.",
+    "Gli obiettivi che ci {prefiggiamo}.",
+    "{Prefiggersi} uno scopo.",
+    "Si {prefigge} di leggere un libro al mese.",
+    "Lo scopo che si {prefigge} il progetto."
+   ],
+   "sbagliate": [
+    "Si è prefisso un obiettivo senza decidere niente.",
+    "Si prefigge uno scopo che non ha.",
+    "Il cane si prefigge la coda."
+   ]
+  },
+  {
+   "parola": "premurarsi",
+   "tipo": "verbo",
+   "definizione": "preoccuparsi di fare qualcosa per tempo",
+   "definizione2": "avere cura",
+   "sinonimi": [
+    "preoccuparsi",
+    "curarsi",
+    "affrettarsi"
+   ],
+   "contrari": [
+    "trascurare"
+   ],
+   "frasi": [
+    "Si è {premurato} di avvisarci.",
+    "{Premurati} di chiudere la porta.",
+    "Si {premura} di ringraziare tutti.",
+    "Nessuno si è {premurato} di chiamare.",
+    "Si {premura} sempre di arrivare puntuale."
+   ],
+   "sbagliate": [
+    "Si è premurato di avvisarci dimenticandosi di farlo.",
+    "Si premura di arrivare puntuale arrivando in ritardo.",
+    "Il gatto si premura la coda."
+   ]
+  },
+  {
+   "parola": "rammaricarsi",
+   "tipo": "verbo",
+   "definizione": "provare dispiacere",
+   "definizione2": "dispiacersi",
+   "sinonimi": [
+    "dispiacersi",
+    "pentirsi",
+    "rimpiangere"
+   ],
+   "contrari": [
+    "rallegrarsi"
+   ],
+   "frasi": [
+    "Si {rammarica} di non essere venuto.",
+    "Mi {rammarico} per l'accaduto.",
+    "Si è {rammaricata} per il ritardo.",
+    "Ci {rammarichiamo} dell'errore.",
+    "Non {rammaricarti}: non è colpa tua."
+   ],
+   "sbagliate": [
+    "Si rammarica della vittoria festeggiando felice.",
+    "Si è rammaricato del regalo che desiderava, contento.",
+    "Il cane si rammarica la palla."
+   ]
+  },
+  {
+   "parola": "ravvedersi",
+   "tipo": "verbo",
+   "definizione": "riconoscere i propri errori e cambiare",
+   "definizione2": "pentirsi",
+   "sinonimi": [
+    "pentirsi",
+    "correggersi",
+    "redimersi"
+   ],
+   "contrari": [
+    "perseverare"
+   ],
+   "frasi": [
+    "Si è {ravveduto} e ha chiesto scusa.",
+    "Speriamo che si {ravveda}.",
+    "Il ladro si è {ravveduto}.",
+    "È ora di {ravvedersi}.",
+    "Dopo il carcere si è {ravveduto}."
+   ],
+   "sbagliate": [
+    "Si è ravveduto continuando a sbagliare come prima.",
+    "Si ravvede vantandosi degli errori.",
+    "Il gatto si ravvede sul tetto."
+   ]
+  },
+  {
+   "parola": "rassegnarsi",
+   "tipo": "verbo",
+   "definizione": "accettare una cosa che non si può cambiare",
+   "definizione2": "arrendersi",
+   "sinonimi": [
+    "arrendersi",
+    "accettare",
+    "adattarsi"
+   ],
+   "contrari": [
+    "ribellarsi"
+   ],
+   "frasi": [
+    "Si è {rassegnato} alla sconfitta.",
+    "Non {rassegnarti}.",
+    "Si {rassegna} a lavorare la domenica.",
+    "Bisogna {rassegnarsi}.",
+    "Si sono {rassegnati} al maltempo."
+   ],
+   "sbagliate": [
+    "Si è rassegnato alla sconfitta lottando fino alla fine senza accettarla.",
+    "Si rassegna protestando sempre.",
+    "Il cane si rassegna la palla."
+   ]
+  },
+  {
+   "parola": "riscattarsi",
+   "tipo": "verbo",
+   "definizione": "rimediare a una sconfitta o a un errore",
+   "definizione2": "redimersi",
+   "sinonimi": [
+    "redimersi",
+    "rifarsi",
+    "riabilitarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La squadra si è {riscattata} vincendo.",
+    "Vuole {riscattarsi} dopo la bocciatura.",
+    "Si {riscatta} con un bel voto.",
+    "Un'occasione per {riscattarsi}.",
+    "Si è {riscattato} agli occhi di tutti."
+   ],
+   "sbagliate": [
+    "Si è riscattato perdendo di nuovo e peggio di prima.",
+    "Si riscatta ripetendo lo stesso errore.",
+    "Il gatto si riscatta la coda."
+   ]
+  },
+  {
+   "parola": "sbilanciarsi",
+   "tipo": "verbo",
+   "definizione": "perdere l'equilibrio; anche: esporsi con un giudizio",
+   "definizione2": "esporsi",
+   "sinonimi": [
+    "esporsi",
+    "compromettersi",
+    "pronunciarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Non vuole {sbilanciarsi} sul risultato.",
+    "Si è {sbilanciato} e ha promesso troppo.",
+    "Il medico non si {sbilancia}.",
+    "Non mi {sbilancio}.",
+    "Si {sbilancia} in previsioni."
+   ],
+   "sbagliate": [
+    "Non si sbilancia: fa previsioni sicure su tutto.",
+    "Si è sbilanciato restando prudente e zitto.",
+    "Il cane si sbilancia la ciotola."
+   ]
+  },
+  {
+   "parola": "schierarsi",
+   "tipo": "verbo",
+   "definizione": "prendere posizione",
+   "definizione2": "stare da una parte",
+   "sinonimi": [
+    "parteggiare",
+    "allinearsi",
+    "prendere posizione"
+   ],
+   "contrari": [
+    "restare neutrale"
+   ],
+   "frasi": [
+    "Si è {schierato} con i lavoratori.",
+    "Non voglio {schierarmi}.",
+    "Si {schierano} contro la legge.",
+    "{Schierarsi} dalla parte dei deboli.",
+    "Si è {schierata} apertamente."
+   ],
+   "sbagliate": [
+    "Si è schierato restando neutrale senza scegliere nessuno.",
+    "Si schiera con tutti e con nessuno.",
+    "Il gatto si schiera la coda."
+   ]
+  },
+  {
+   "parola": "scomporsi",
+   "tipo": "verbo",
+   "definizione": "perdere la calma",
+   "definizione2": "agitarsi",
+   "sinonimi": [
+    "agitarsi",
+    "turbarsi",
+    "alterarsi"
+   ],
+   "contrari": [
+    "restare calmo"
+   ],
+   "frasi": [
+    "Non si è {scomposto} nemmeno di fronte alle accuse.",
+    "Non {scomporti}.",
+    "Si {scompone} per niente.",
+    "Senza {scomporsi}, ha risposto.",
+    "Non si {scompone} mai."
+   ],
+   "sbagliate": [
+    "Non si è scomposto: ha urlato e pianto disperato.",
+    "Si scompone restando calmissimo.",
+    "Il cane si scompone la coda."
+   ]
+  },
+  {
+   "parola": "sincerarsi",
+   "tipo": "verbo",
+   "definizione": "verificare, assicurarsi",
+   "definizione2": "controllare",
+   "sinonimi": [
+    "assicurarsi",
+    "verificare",
+    "accertarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si è {sincerato} che la porta fosse chiusa.",
+    "{Sincerati} che tutto sia a posto.",
+    "Il medico si {sincera} delle condizioni.",
+    "Voglio {sincerarmi} che stia bene.",
+    "Si {sincerano} della qualità."
+   ],
+   "sbagliate": [
+    "Si è sincerato che fosse chiuso senza controllare.",
+    "Si sincera della verità senza chiedere niente.",
+    "Il gatto si sincera sul tetto."
+   ]
+  },
+  {
+   "parola": "sottrarsi",
+   "tipo": "verbo",
+   "definizione": "evitare, sfuggire",
+   "definizione2": "non accettare",
+   "sinonimi": [
+    "evitare",
+    "sfuggire",
+    "esimersi"
+   ],
+   "contrari": [
+    "affrontare"
+   ],
+   "frasi": [
+    "Non si {sottrae} alle responsabilità.",
+    "Si è {sottratto} all'intervista.",
+    "{Sottrarsi} a un controllo.",
+    "Non posso {sottrarmi}.",
+    "Si {sottraggono} al dovere."
+   ],
+   "sbagliate": [
+    "Si sottrae alle responsabilità prendendole tutte su di sé.",
+    "Si è sottratto all'intervista rispondendo per ore.",
+    "Il cane si sottrae la palla."
+   ]
+  },
+  {
+   "parola": "spazientirsi",
+   "tipo": "verbo",
+   "definizione": "perdere la pazienza",
+   "definizione2": "irritarsi",
+   "sinonimi": [
+    "irritarsi",
+    "innervosirsi",
+    "stizzirsi"
+   ],
+   "contrari": [
+    "pazientare"
+   ],
+   "frasi": [
+    "Si {spazientisce} facilmente.",
+    "Dopo un'ora di attesa si è {spazientito}.",
+    "Non {spazientirti}.",
+    "I clienti si {spazientiscono}.",
+    "Si è {spazientita} per il ritardo."
+   ],
+   "sbagliate": [
+    "Si è spazientito aspettando sereno e calmo per ore.",
+    "Si spazientisce ridendo tranquillo.",
+    "Il gatto si spazientisce la coda."
+   ]
+  },
+  {
+   "parola": "svincolarsi",
+   "tipo": "verbo",
+   "definizione": "liberarsi da un vincolo o da una presa",
+   "definizione2": "sciogliersi",
+   "sinonimi": [
+    "liberarsi",
+    "sciogliersi",
+    "divincolarsi"
+   ],
+   "contrari": [
+    "legarsi"
+   ],
+   "frasi": [
+    "Si è {svincolato} dal contratto.",
+    "Il cane si è {svincolato} dal guinzaglio.",
+    "{Svincolarsi} dagli impegni.",
+    "Si {svincola} dalla presa.",
+    "Vorrebbe {svincolarsi} dalla famiglia."
+   ],
+   "sbagliate": [
+    "Si è svincolato dal contratto firmandone un altro più lungo.",
+    "Si svincola stringendosi ancora di più.",
+    "Il cane si svincola la ciotola."
+   ]
+  },
+  {
+   "parola": "trincerarsi",
+   "tipo": "verbo",
+   "definizione": "chiudersi in difesa",
+   "definizione2": "nascondersi dietro qualcosa",
+   "sinonimi": [
+    "rifugiarsi",
+    "chiudersi",
+    "barricarsi"
+   ],
+   "contrari": [
+    "aprirsi"
+   ],
+   "frasi": [
+    "Si {trincera} dietro il silenzio.",
+    "Si è {trincerato} in casa.",
+    "{Trincerarsi} dietro le regole.",
+    "Si {trincerano} dietro scuse.",
+    "Si è {trincerata} nel suo dolore."
+   ],
+   "sbagliate": [
+    "Si trincera dietro il silenzio parlando a tutti di tutto.",
+    "Si è trincerato in casa uscendo ogni sera.",
+    "Il gatto si trincera la coda."
+   ]
+  },
+  {
+   "parola": "arrabattarsi",
+   "tipo": "verbo",
+   "definizione": "darsi molto da fare per cavarsela",
+   "definizione2": "arrangiarsi",
+   "sinonimi": [
+    "arrangiarsi",
+    "ingegnarsi",
+    "barcamenarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si {arrabatta} per pagare l'affitto.",
+    "Si {arrabattano} con due lavori.",
+    "Si è {arrabattato} come poteva.",
+    "{Arrabattarsi} per sopravvivere.",
+    "Si {arrabatta} tra mille impegni."
+   ],
+   "sbagliate": [
+    "Si arrabatta per vivere senza fare niente, ricco e tranquillo.",
+    "Si arrabatta stando sdraiato tutto il giorno.",
+    "Il gatto si arrabatta la coda."
+   ]
+  },
+  {
+   "parola": "accanirsi",
+   "tipo": "verbo",
+   "definizione": "continuare con rabbia contro qualcuno",
+   "definizione2": "insistere con ostinazione",
+   "sinonimi": [
+    "infierire",
+    "ostinarsi",
+    "perseverare"
+   ],
+   "contrari": [
+    "desistere"
+   ],
+   "frasi": [
+    "Non {accanirti} con lui.",
+    "La sfortuna si {accanisce} contro di loro.",
+    "Si è {accanito} sul problema per ore.",
+    "{Accanirsi} contro i più deboli.",
+    "Si {accaniscono} sulle stesse domande."
+   ],
+   "sbagliate": [
+    "Si accanisce contro di lui lasciandolo in pace.",
+    "La sfortuna si accanisce dandogli fortuna.",
+    "Il cane si accanisce la coda."
+   ]
+  },
+  {
+   "parola": "ostinarsi",
+   "tipo": "verbo",
+   "definizione": "non voler cambiare idea",
+   "definizione2": "insistere",
+   "sinonimi": [
+    "intestardirsi",
+    "impuntarsi",
+    "insistere"
+   ],
+   "contrari": [
+    "cedere"
+   ],
+   "frasi": [
+    "Si {ostina} a non chiedere aiuto.",
+    "Non {ostinarti}.",
+    "Si è {ostinata} a voler partire.",
+    "Si {ostinano} a negare.",
+    "{Ostinarsi} contro l'evidenza."
+   ],
+   "sbagliate": [
+    "Si ostina a negare ammettendo tutto subito.",
+    "Si è ostinato cambiando idea al primo consiglio.",
+    "Il gatto si ostina la coda."
+   ]
+  },
+  {
+   "parola": "rivalersi",
+   "tipo": "verbo",
+   "definizione": "chiedere un rimborso; anche: vendicarsi",
+   "definizione2": "rifarsi",
+   "sinonimi": [
+    "rifarsi",
+    "vendicarsi",
+    "chiedere il rimborso"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'assicurazione si {rivale} sul colpevole.",
+    "Si è {rivalso} sui fratelli.",
+    "{Rivalersi} su qualcuno.",
+    "Vuole {rivalersi} dei danni.",
+    "Si {rivale} sui più deboli."
+   ],
+   "sbagliate": [
+    "Si rivale sul colpevole rinunciando a ogni rimborso.",
+    "Si è rivalso perdonando tutti.",
+    "Il gatto si rivale la coda."
+   ]
+  },
+  {
+   "parola": "insediarsi",
+   "tipo": "verbo",
+   "definizione": "prendere possesso di una carica o di un luogo",
+   "definizione2": "stabilirsi",
+   "sinonimi": [
+    "stabilirsi",
+    "installarsi",
+    "entrare in carica"
+   ],
+   "contrari": [
+    "lasciare"
+   ],
+   "frasi": [
+    "Il nuovo sindaco si è {insediato}.",
+    "I coloni si {insediarono} lungo il fiume.",
+    "Il governo si {insedia} oggi.",
+    "Un dubbio si è {insediato} nella mente.",
+    "{Insediarsi} in una nuova città."
+   ],
+   "sbagliate": [
+    "Il sindaco si è insediato lasciando la carica il giorno stesso.",
+    "Si insedia andandosene.",
+    "Il cane si insedia la coda."
+   ]
+  },
+  {
+   "parola": "dileguarsi",
+   "tipo": "verbo",
+   "definizione": "sparire in fretta",
+   "definizione2": "dissolversi",
+   "sinonimi": [
+    "sparire",
+    "svanire",
+    "dissolversi"
+   ],
+   "contrari": [
+    "apparire"
+   ],
+   "frasi": [
+    "Il ladro si è {dileguato}.",
+    "La nebbia si {dilegua}.",
+    "I dubbi si sono {dileguati}.",
+    "Si è {dileguato} nella folla.",
+    "Le paure si {dileguano}."
+   ],
+   "sbagliate": [
+    "Il ladro si è dileguato restando fermo davanti alla polizia.",
+    "La nebbia si dilegua diventando più fitta.",
+    "Il gatto si dilegua la coda."
+   ]
+  },
+  {
+   "parola": "avventurarsi",
+   "tipo": "verbo",
+   "definizione": "andare in un posto rischioso o nuovo",
+   "definizione2": "rischiare",
+   "sinonimi": [
+    "spingersi",
+    "arrischiarsi",
+    "addentrarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si è {avventurato} nel bosco di notte.",
+    "Non {avventurarti} da solo.",
+    "{Avventurarsi} in un nuovo campo.",
+    "Si {avventurano} in mare aperto.",
+    "Si {avventura} in un'impresa difficile."
+   ],
+   "sbagliate": [
+    "Si è avventurato nel bosco restando sul divano di casa.",
+    "Si avventura nell'ignoto facendo le solite cose.",
+    "Il cane si avventura la coda."
+   ]
+  },
+  {
+   "parola": "defilarsi",
+   "tipo": "verbo",
+   "definizione": "andare via senza farsi notare",
+   "definizione2": "sottrarsi",
+   "sinonimi": [
+    "sfilarsi",
+    "svignarsela",
+    "sottrarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si è {defilato} prima della fine.",
+    "Quando c'è da lavorare, si {defila}.",
+    "{Defilarsi} dalle responsabilità.",
+    "Si {defilano} sempre.",
+    "Si è {defilata} in silenzio."
+   ],
+   "sbagliate": [
+    "Si è defilato restando al centro della festa fino all'ultimo.",
+    "Si defila prendendo tutte le responsabilità.",
+    "Il gatto si defila la coda."
+   ]
+  },
+  {
+   "parola": "districarsi",
+   "tipo": "verbo",
+   "definizione": "liberarsi da qualcosa di intricato",
+   "definizione2": "trovare una via d'uscita",
+   "sinonimi": [
+    "cavarsela",
+    "liberarsi",
+    "destreggiarsi"
+   ],
+   "contrari": [
+    "impelagarsi"
+   ],
+   "frasi": [
+    "Si {districa} bene tra le regole.",
+    "{Districarsi} nel traffico.",
+    "È difficile {districarsi} tra tante offerte.",
+    "Si è {districato} dai guai.",
+    "{Districarsi} nella burocrazia."
+   ],
+   "sbagliate": [
+    "Si districa dai guai finendoci dentro sempre di più.",
+    "Si è districato nel traffico restando bloccato per ore.",
+    "Il cane si districa la coda."
+   ]
+  },
+  {
+   "parola": "impratichirsi",
+   "tipo": "verbo",
+   "definizione": "diventare pratico con l'esercizio",
+   "definizione2": "fare esperienza",
+   "sinonimi": [
+    "esercitarsi",
+    "allenarsi",
+    "abituarsi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Deve {impratichirsi} con il computer.",
+    "Si è {impratichito} con la lingua.",
+    "Per {impratichirsi} serve tempo.",
+    "Si {impratichisce} con la cucina.",
+    "{Impratichirsi} con gli strumenti."
+   ],
+   "sbagliate": [
+    "Si è impratichito senza fare mai esercizio.",
+    "Si impratichisce restando fermo senza provare.",
+    "Il gatto si impratichisce la coda."
+   ]
+  },
+  {
+   "parola": "ricredersi",
+   "tipo": "verbo",
+   "definizione": "cambiare opinione",
+   "definizione2": "riconoscere di aver sbagliato",
+   "sinonimi": [
+    "cambiare idea",
+    "ripensarci",
+    "ravvedersi"
+   ],
+   "contrari": [
+    "ostinarsi"
+   ],
+   "frasi": [
+    "Si è {ricreduto} su di lei.",
+    "Dovrai {ricrederti}.",
+    "Dopo averlo conosciuto, la nonna si è {ricreduta}.",
+    "Si {ricrede} spesso.",
+    "Molti si sono {ricreduti}."
+   ],
+   "sbagliate": [
+    "Si è ricreduto restando della stessa idea di sempre.",
+    "Si ricrede senza cambiare opinione.",
+    "Il cane si ricrede la coda."
+   ]
+  },
+  {
+   "parola": "discostarsi",
+   "tipo": "verbo",
+   "definizione": "allontanarsi, essere diverso",
+   "definizione2": "distanziarsi",
+   "sinonimi": [
+    "allontanarsi",
+    "differire",
+    "distanziarsi"
+   ],
+   "contrari": [
+    "avvicinarsi"
+   ],
+   "frasi": [
+    "Si {discosta} dalla tradizione.",
+    "Il risultato si {discosta} dalle attese.",
+    "Non {discostarti} dal tema.",
+    "Le opinioni si {discostano} di poco.",
+    "Si è {discostato} dal partito."
+   ],
+   "sbagliate": [
+    "Si discosta dalla tradizione seguendola alla lettera.",
+    "Il risultato si discosta dalle attese: è identico.",
+    "Il gatto si discosta la coda."
+   ]
+  },
+  {
+   "parola": "adeguarsi",
+   "tipo": "verbo",
+   "definizione": "adattarsi, conformarsi",
+   "definizione2": "mettersi in linea",
+   "sinonimi": [
+    "adattarsi",
+    "conformarsi",
+    "uniformarsi"
+   ],
+   "contrari": [
+    "ribellarsi"
+   ],
+   "frasi": [
+    "Bisogna {adeguarsi} alle nuove regole.",
+    "Si {adegua} ai tempi.",
+    "I prezzi si sono {adeguati}.",
+    "Mi {adeguo} alla decisione.",
+    "{Adeguarsi} al gruppo."
+   ],
+   "sbagliate": [
+    "Si adegua alle regole infrangendole tutte.",
+    "Si è adeguato ribellandosi a tutto.",
+    "Il cane si adegua la coda."
+   ]
+  }
+ ]
+}

@@ -160,6 +160,18 @@ mostra con il tasto "💡 Che cosa mi chiede?"; la voce non la legge.
 ```
 Le parole difficili non tecniche usate in queste domande (*epistemologico, indagine, soffermarsi…*) vanno nel glossario, gruppo "Parole difficili".
 
+**Domande vere d'esame (B70).** Le domande uscite davvero agli esami si mettono **in cima** a `## Domande d'esame`, con il segno
+`[esame vero]` subito dopo il numero e il **testo esatto** della traccia; anche loro hanno la riga `Aiuto:`. L'app le evidenzia con
+l'etichetta "🎓 Domanda vera d'esame"; la voce non legge il segno. Non contano nel numero 3–6 delle domande scritte dall'autore.
+Nelle lezioni già pubblicate si aggiungono **in fondo** all'elenco (l'id della domanda dipende dalla posizione).
+
+```
+1. [esame vero] Parla dell'evoluzione storica del comportamentismo
+   Aiuto: Racconta come è nato il comportamentismo e come è cambiato nel tempo, dai primi autori fino al neo-comportamentismo.
+2. Si confrontino il condizionamento classico e il condizionamento operante, illustrandone i meccanismi.
+   Aiuto: …
+```
+
 **Controllo obbligatorio quando si prepara una lezione (B22):** per ogni paragrafo si fa l'elenco dei concetti
 (persone, date, definizioni, idee, esperimenti, cause e conseguenze) e si verifica che **ognuno** sia toccato da almeno una
 domanda del paragrafo. Se un concetto non è coperto si aggiunge una domanda; le domande nuove vanno **in fondo all'elenco**,

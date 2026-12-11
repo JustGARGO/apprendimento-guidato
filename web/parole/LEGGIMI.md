@@ -31,7 +31,8 @@ Obiettivo: circa 24 fasi (~1200 parole), dalle più utili alle meno utili.
   la parola nella forma usata nella frase (accordata o coniugata). Il contesto deve far capire il significato.
 - `sbagliate`: **3** frasi in cui la parola è usata in modo chiaramente assurdo (non sottilmente sbagliato:
   devono servire a capire il significato, non a fare tranelli di grammatica).
-- Testi neutri rispetto al genere quando si parla a chi legge; nessun dato personale.
+- Testi neutri rispetto al genere: niente prima o seconda persona con participio o aggettivo accordato ("mi sono seduta", "sei stanco"); meglio "ho…", la terza persona o un soggetto come "il cane". Nessun dato personale.
+- Le frasi `sbagliate` sono sbagliate **per il significato** (la parola messa dove il suo senso non c'entra, o confusa con una parola che suona simile), non per la grammatica: non usare un aggettivo come se fosse un nome.
 
 ## Controllo
 

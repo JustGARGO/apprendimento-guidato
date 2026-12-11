@@ -374,6 +374,8 @@ def _norm(t: str) -> str:
 
 
 RE_AIUTO = re.compile(r"^\s*(?:>\s*)?(?:aiuto|in parole semplici)\s*:\s*", re.I)
+# B70: "1. [esame vero] Testo…" = domanda uscita davvero a un esame (l'app la evidenzia; il segno non si legge)
+RE_VERA = re.compile(r"^\s*\[(?:esame vero|domanda vera d['’]esame|vera)\]\s*", re.I)
 
 
 def _domande(righe: list[str], r: Renderer, prefisso: str) -> list[dict]:
@@ -395,11 +397,15 @@ def _domande(righe: list[str], r: Renderer, prefisso: str) -> list[dict]:
             voci = [[testo]]
     for i, v in enumerate(voci, 1):
         src = " ".join(v)
+        vera = bool(RE_VERA.match(src))
+        src = RE_VERA.sub("", src)
         d = {
             "id": f"{prefisso}-q{i}",
             "testo": testo_parlato(src),
             "html": r.frasi(src),
         }
+        if vera:
+            d["vera"] = True
         if aiuti.get(i):
             d["aiuto"] = testo_parlato(aiuti[i])
             d["aiuto_html"] = inline_html(aiuti[i], r.ctx)

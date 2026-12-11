@@ -1,0 +1,1335 @@
+{
+ "fase": 11,
+ "titolo": "Parole da libro 11 – le cose che cambiano",
+ "parole": [
+  {
+   "parola": "attenuare",
+   "tipo": "verbo",
+   "definizione": "rendere meno forte",
+   "definizione2": "ridurre l'intensità di qualcosa",
+   "sinonimi": [
+    "ridurre",
+    "mitigare",
+    "alleviare"
+   ],
+   "contrari": [
+    "accentuare",
+    "aggravare"
+   ],
+   "frasi": [
+    "Il farmaco {attenua} il dolore.",
+    "Le tende {attenuano} la luce.",
+    "Ha cercato di {attenuare} le sue parole.",
+    "La nebbia {attenua} i rumori.",
+    "Le circostanze {attenuanti} riducono la pena."
+   ],
+   "sbagliate": [
+    "Il farmaco ha attenuato il dolore: ora fa molto più male di prima.",
+    "Ho attenuato la torta con la panna.",
+    "Il gatto attenua sul tetto."
+   ]
+  },
+  {
+   "parola": "acuire",
+   "tipo": "verbo",
+   "definizione": "rendere più forte o più acuto",
+   "definizione2": "aumentare, intensificare",
+   "sinonimi": [
+    "intensificare",
+    "accentuare",
+    "aggravare"
+   ],
+   "contrari": [
+    "attenuare",
+    "calmare"
+   ],
+   "frasi": [
+    "La fame {acuisce} i sensi.",
+    "Il silenzio ha {acuito} la tensione.",
+    "La crisi ha {acuito} le differenze.",
+    "Il buio {acuisce} l'udito.",
+    "Le polemiche {acuiscono} il conflitto."
+   ],
+   "sbagliate": [
+    "La buona notizia ha acuito la sua calma, che è diventata pace totale.",
+    "Ho acuito la matita con la gomma per cancellare.",
+    "Il cane acuisce la ciotola."
+   ]
+  },
+  {
+   "parola": "arginare",
+   "tipo": "verbo",
+   "definizione": "fermare o contenere qualcosa che si diffonde",
+   "definizione2": "limitare un pericolo",
+   "sinonimi": [
+    "contenere",
+    "frenare",
+    "limitare"
+   ],
+   "contrari": [
+    "favorire",
+    "diffondere"
+   ],
+   "frasi": [
+    "Bisogna {arginare} il contagio.",
+    "Hanno costruito muri per {arginare} il fiume.",
+    "Il governo cerca di {arginare} la crisi.",
+    "È difficile {arginare} le voci.",
+    "Misure per {arginare} lo spreco."
+   ],
+   "sbagliate": [
+    "Per arginare l'incendio hanno buttato benzina sulle fiamme.",
+    "Ho arginato la pasta nel piatto.",
+    "Il gatto argina sul divano."
+   ]
+  },
+  {
+   "parola": "compromettere",
+   "tipo": "verbo",
+   "definizione": "mettere in pericolo, danneggiare",
+   "definizione2": "rovinare una situazione",
+   "sinonimi": [
+    "danneggiare",
+    "rovinare",
+    "mettere a rischio"
+   ],
+   "contrari": [
+    "salvaguardare",
+    "proteggere"
+   ],
+   "frasi": [
+    "Il fumo {compromette} la salute.",
+    "Un errore può {compromettere} tutto.",
+    "La pioggia ha {compromesso} il raccolto.",
+    "Non voglio {compromettere} la nostra amicizia.",
+    "Una foto che lo {compromette}."
+   ],
+   "sbagliate": [
+    "Lo sport regolare compromette la salute e la fa migliorare.",
+    "Ho compromesso il caffè al bar.",
+    "Il cane compromette la coda."
+   ]
+  },
+  {
+   "parola": "consolidare",
+   "tipo": "verbo",
+   "definizione": "rendere più solido e stabile",
+   "definizione2": "rafforzare",
+   "sinonimi": [
+    "rafforzare",
+    "stabilizzare",
+    "rinforzare"
+   ],
+   "contrari": [
+    "indebolire"
+   ],
+   "frasi": [
+    "Il sonno {consolida} la memoria.",
+    "La squadra ha {consolidato} il primo posto.",
+    "Bisogna {consolidare} il ponte.",
+    "Ripassare serve a {consolidare} quello che hai studiato.",
+    "Un'amicizia {consolidata} negli anni."
+   ],
+   "sbagliate": [
+    "Ha consolidato il muro facendolo crollare.",
+    "Ho consolidato la minestra con l'acqua.",
+    "Il gatto consolida sul letto."
+   ]
+  },
+  {
+   "parola": "debellare",
+   "tipo": "verbo",
+   "definizione": "sconfiggere del tutto",
+   "definizione2": "eliminare una malattia o un male",
+   "sinonimi": [
+    "sconfiggere",
+    "eliminare",
+    "sradicare"
+   ],
+   "contrari": [
+    "diffondere"
+   ],
+   "frasi": [
+    "Il vaccino ha {debellato} il vaiolo.",
+    "Bisogna {debellare} la corruzione.",
+    "Una malattia {debellata} in Europa.",
+    "È difficile {debellare} la povertà.",
+    "Hanno {debellato} l'epidemia."
+   ],
+   "sbagliate": [
+    "Il vaiolo è stato debellato: oggi si diffonde in tutto il mondo.",
+    "Ho debellato la torta.",
+    "Il cane debella la palla."
+   ]
+  },
+  {
+   "parola": "degenerare",
+   "tipo": "verbo",
+   "definizione": "peggiorare, diventare cattivo",
+   "definizione2": "trasformarsi in qualcosa di peggio",
+   "sinonimi": [
+    "peggiorare",
+    "guastarsi",
+    "precipitare"
+   ],
+   "contrari": [
+    "migliorare"
+   ],
+   "frasi": [
+    "La discussione è {degenerata} in rissa.",
+    "La situazione rischia di {degenerare}.",
+    "Una malattia che {degenera} lentamente.",
+    "La festa è {degenerata}.",
+    "Il dibattito non deve {degenerare}."
+   ],
+   "sbagliate": [
+    "La lite è degenerata in un abbraccio e una bella amicizia.",
+    "Ho degenerato il pane.",
+    "Il gatto degenera la coda."
+   ]
+  },
+  {
+   "parola": "dilagare",
+   "tipo": "verbo",
+   "definizione": "diffondersi in fretta e ovunque",
+   "definizione2": "allargarsi senza controllo",
+   "sinonimi": [
+    "diffondersi",
+    "propagarsi",
+    "espandersi"
+   ],
+   "contrari": [
+    "diminuire",
+    "arretrare"
+   ],
+   "frasi": [
+    "La paura {dilaga} in città.",
+    "La moda {dilaga} tra i giovani.",
+    "Il fiume è {dilagato} nei campi.",
+    "La corruzione {dilagava}.",
+    "Le fake news {dilagano} sui social."
+   ],
+   "sbagliate": [
+    "La malattia dilaga: ormai non c'è più neanche un malato.",
+    "Ho dilagato il latte.",
+    "Il cane dilaga sul tappeto la ciotola."
+   ]
+  },
+  {
+   "parola": "esacerbare",
+   "tipo": "verbo",
+   "definizione": "rendere più grave o più aspro",
+   "definizione2": "peggiorare",
+   "sinonimi": [
+    "aggravare",
+    "inasprire",
+    "acuire"
+   ],
+   "contrari": [
+    "alleviare",
+    "mitigare"
+   ],
+   "frasi": [
+    "Le sue parole hanno {esacerbato} il conflitto.",
+    "Lo stress {esacerba} i sintomi.",
+    "Il freddo {esacerba} il dolore alle ossa.",
+    "Non {esacerbare} la situazione.",
+    "La crisi ha {esacerbato} le disuguaglianze."
+   ],
+   "sbagliate": [
+    "Il riposo ha esacerbato la malattia, che è guarita del tutto.",
+    "Ho esacerbato il pane.",
+    "Il cane esacerba la cuccia."
+   ]
+  },
+  {
+   "parola": "incentivare",
+   "tipo": "verbo",
+   "definizione": "spingere, favorire con vantaggi",
+   "definizione2": "stimolare a fare qualcosa",
+   "sinonimi": [
+    "stimolare",
+    "favorire",
+    "promuovere"
+   ],
+   "contrari": [
+    "scoraggiare",
+    "ostacolare"
+   ],
+   "frasi": [
+    "Il comune {incentiva} l'uso della bici.",
+    "Bisogna {incentivare} la lettura.",
+    "Gli sconti {incentivano} gli acquisti.",
+    "Il governo {incentiva} le assunzioni.",
+    "Un premio per {incentivare} i dipendenti."
+   ],
+   "sbagliate": [
+    "Per incentivare l'uso della bici hanno vietato le piste ciclabili.",
+    "Ho incentivato il caffè.",
+    "Il gatto incentiva sul tetto."
+   ]
+  },
+  {
+   "parola": "inasprire",
+   "tipo": "verbo",
+   "definizione": "rendere più duro o più severo",
+   "definizione2": "peggiorare",
+   "sinonimi": [
+    "aggravare",
+    "irrigidire",
+    "esacerbare"
+   ],
+   "contrari": [
+    "addolcire",
+    "attenuare"
+   ],
+   "frasi": [
+    "Il governo ha {inasprito} le pene.",
+    "Il conflitto si è {inasprito}.",
+    "Le regole sono state {inasprite}.",
+    "La crisi ha {inasprito} gli animi.",
+    "Non {inasprire} la discussione."
+   ],
+   "sbagliate": [
+    "Hanno inasprito le multe: ora sono più basse e leggere.",
+    "Ho inasprito la torta con lo zucchero.",
+    "Il cane inasprisce la palla."
+   ]
+  },
+  {
+   "parola": "innescare",
+   "tipo": "verbo",
+   "definizione": "far cominciare, provocare",
+   "definizione2": "dare il via a una reazione",
+   "sinonimi": [
+    "provocare",
+    "scatenare",
+    "avviare"
+   ],
+   "contrari": [
+    "fermare",
+    "spegnere"
+   ],
+   "frasi": [
+    "Una scintilla ha {innescato} l'incendio.",
+    "La notizia ha {innescato} il panico.",
+    "Un piccolo errore può {innescare} una crisi.",
+    "La frase ha {innescato} una lite.",
+    "Lo stimolo {innesca} la risposta."
+   ],
+   "sbagliate": [
+    "La sua battuta ha innescato la fine di ogni discussione, spegnendola.",
+    "Ho innescato il pesce.",
+    "Il gatto innesca la coda."
+   ]
+  },
+  {
+   "parola": "mitigare",
+   "tipo": "verbo",
+   "definizione": "rendere più leggero, meno duro",
+   "definizione2": "addolcire",
+   "sinonimi": [
+    "attenuare",
+    "alleviare",
+    "moderare"
+   ],
+   "contrari": [
+    "aggravare",
+    "inasprire"
+   ],
+   "frasi": [
+    "Il mare {mitiga} il clima.",
+    "Il giudice ha {mitigato} la pena.",
+    "Misure per {mitigare} i rischi.",
+    "Una crema che {mitiga} il prurito.",
+    "Il sole {mitiga} il freddo."
+   ],
+   "sbagliate": [
+    "Il mare mitiga il clima: d'inverno lì fa più freddo che altrove.",
+    "Ho mitigato la pasta.",
+    "Il cane mitiga la palla."
+   ]
+  },
+  {
+   "parola": "perdurare",
+   "tipo": "verbo",
+   "definizione": "continuare a durare",
+   "definizione2": "restare nel tempo",
+   "sinonimi": [
+    "persistere",
+    "continuare",
+    "durare"
+   ],
+   "contrari": [
+    "cessare",
+    "finire"
+   ],
+   "frasi": [
+    "Il maltempo {perdura} da giorni.",
+    "Se il dolore {perdura}, chiama il medico.",
+    "La crisi {perdura}.",
+    "Il ricordo {perdura} negli anni.",
+    "Il silenzio {perdurava}."
+   ],
+   "sbagliate": [
+    "Il dolore perdura: è passato subito dopo un secondo.",
+    "Ho perdurato il pane.",
+    "Il gatto perdura la ciotola."
+   ]
+  },
+  {
+   "parola": "vanificare",
+   "tipo": "verbo",
+   "definizione": "rendere inutile",
+   "definizione2": "far perdere il valore di uno sforzo",
+   "sinonimi": [
+    "annullare",
+    "rendere vano",
+    "sprecare"
+   ],
+   "contrari": [
+    "valorizzare"
+   ],
+   "frasi": [
+    "Un errore ha {vanificato} mesi di lavoro.",
+    "La pioggia ha {vanificato} la gita.",
+    "Non {vanificare} i tuoi sforzi.",
+    "Il gol ha {vanificato} la rimonta.",
+    "Le spese hanno {vanificato} il risparmio."
+   ],
+   "sbagliate": [
+    "Il suo aiuto ha vanificato i nostri sforzi, rendendoli un successo.",
+    "Ho vanificato la torta con la vaniglia.",
+    "Il cane vanifica la cuccia."
+   ]
+  },
+  {
+   "parola": "accentuare",
+   "tipo": "verbo",
+   "definizione": "rendere più evidente o più forte",
+   "definizione2": "sottolineare",
+   "sinonimi": [
+    "sottolineare",
+    "evidenziare",
+    "aumentare"
+   ],
+   "contrari": [
+    "attenuare"
+   ],
+   "frasi": [
+    "Il trucco {accentua} gli occhi.",
+    "La crisi ha {accentuato} le differenze.",
+    "Un vestito che {accentua} la figura.",
+    "Il dolore si è {accentuato}.",
+    "Le luci {accentuano} i colori."
+   ],
+   "sbagliate": [
+    "Il trucco accentua gli occhi: li nasconde del tutto.",
+    "Ho accentuato la pasta con l'accendino.",
+    "Il gatto accentua la ciotola."
+   ]
+  },
+  {
+   "parola": "affievolire",
+   "tipo": "verbo",
+   "definizione": "rendere più debole",
+   "definizione2": "diminuire a poco a poco",
+   "sinonimi": [
+    "indebolire",
+    "attenuare",
+    "spegnere"
+   ],
+   "contrari": [
+    "rafforzare"
+   ],
+   "frasi": [
+    "La voce si {affievolisce}.",
+    "Il ricordo si è {affievolito}.",
+    "La luce si {affievoliva}.",
+    "L'entusiasmo si {affievolisce} col tempo.",
+    "Il rumore si è {affievolito}."
+   ],
+   "sbagliate": [
+    "La voce si affievolisce: diventa sempre più forte e potente.",
+    "Ho affievolito la pasta.",
+    "Il cane affievolisce la palla."
+   ]
+  },
+  {
+   "parola": "aggravare",
+   "tipo": "verbo",
+   "definizione": "rendere più grave",
+   "definizione2": "peggiorare",
+   "sinonimi": [
+    "peggiorare",
+    "appesantire",
+    "esacerbare"
+   ],
+   "contrari": [
+    "alleggerire",
+    "migliorare"
+   ],
+   "frasi": [
+    "Le sue condizioni si sono {aggravate}.",
+    "Il ritardo {aggrava} la situazione.",
+    "Non {aggravare} il problema.",
+    "Il freddo ha {aggravato} la tosse.",
+    "Un'accusa {aggravata}."
+   ],
+   "sbagliate": [
+    "Le cure hanno aggravato la malattia, che è guarita del tutto.",
+    "Ho aggravato la pizza.",
+    "Il gatto aggrava sul tetto."
+   ]
+  },
+  {
+   "parola": "alimentare",
+   "tipo": "verbo",
+   "definizione": "dare cibo; anche: far crescere",
+   "definizione2": "mantenere vivo",
+   "sinonimi": [
+    "nutrire",
+    "sostenere",
+    "fomentare"
+   ],
+   "contrari": [
+    "spegnere"
+   ],
+   "frasi": [
+    "Le voci {alimentano} la paura.",
+    "Il fuoco va {alimentato} con la legna.",
+    "Una batteria {alimenta} il motore.",
+    "Le polemiche {alimentano} il conflitto.",
+    "Bisogna {alimentare} la curiosità."
+   ],
+   "sbagliate": [
+    "Ha alimentato il fuoco gettandoci sopra un secchio d'acqua.",
+    "Ho alimentato la sedia.",
+    "Il gatto alimenta sulla finestra."
+   ]
+  },
+  {
+   "parola": "alterare",
+   "tipo": "verbo",
+   "definizione": "cambiare, modificare",
+   "definizione2": "anche: falsificare o innervosire",
+   "sinonimi": [
+    "modificare",
+    "cambiare",
+    "falsificare"
+   ],
+   "contrari": [
+    "conservare"
+   ],
+   "frasi": [
+    "L'alcol {altera} la percezione.",
+    "Hanno {alterato} i documenti.",
+    "Il caldo {altera} il cibo.",
+    "Si è {alterato} per un niente.",
+    "La foto è stata {alterata}."
+   ],
+   "sbagliate": [
+    "Hanno alterato il documento lasciandolo identico all'originale.",
+    "Ho alterato la pasta.",
+    "Il cane altera la coda."
+   ]
+  },
+  {
+   "parola": "ampliare",
+   "tipo": "verbo",
+   "definizione": "rendere più ampio, più grande",
+   "definizione2": "allargare",
+   "sinonimi": [
+    "allargare",
+    "estendere",
+    "aumentare"
+   ],
+   "contrari": [
+    "ridurre",
+    "restringere"
+   ],
+   "frasi": [
+    "Vogliono {ampliare} la casa.",
+    "Leggere {amplia} il vocabolario.",
+    "Il negozio ha {ampliato} l'offerta.",
+    "{Ampliare} le conoscenze.",
+    "Il comune {amplia} il parco."
+   ],
+   "sbagliate": [
+    "Hanno ampliato la cucina: ora è la metà di prima.",
+    "Ho ampliato la torta.",
+    "Il gatto amplia sul divano."
+   ]
+  },
+  {
+   "parola": "attutire",
+   "tipo": "verbo",
+   "definizione": "rendere meno forte un colpo o un rumore",
+   "definizione2": "smorzare",
+   "sinonimi": [
+    "smorzare",
+    "attenuare",
+    "ammortizzare"
+   ],
+   "contrari": [
+    "amplificare"
+   ],
+   "frasi": [
+    "La neve {attutisce} i rumori.",
+    "Il cuscino ha {attutito} la caduta.",
+    "Il tappeto {attutisce} i passi.",
+    "Un airbag per {attutire} l'urto.",
+    "Ha cercato di {attutire} il colpo."
+   ],
+   "sbagliate": [
+    "Il tappeto attutisce i passi: li fa rimbombare in tutta la casa.",
+    "Ho attutito la pasta.",
+    "Il cane attutisce la palla."
+   ]
+  },
+  {
+   "parola": "contenere",
+   "tipo": "verbo",
+   "definizione": "tenere dentro; anche: limitare",
+   "definizione2": "frenare",
+   "sinonimi": [
+    "racchiudere",
+    "limitare",
+    "frenare"
+   ],
+   "contrari": [
+    "liberare"
+   ],
+   "frasi": [
+    "La bottiglia {contiene} un litro.",
+    "Bisogna {contenere} le spese.",
+    "Non riusciva a {contenere} la rabbia.",
+    "Il libro {contiene} molte immagini.",
+    "Misure per {contenere} il virus."
+   ],
+   "sbagliate": [
+    "Per contenere le spese ha comprato tutto quello che vedeva.",
+    "Ho contenuto il cane al parco.",
+    "Il gatto contiene sul tetto."
+   ]
+  },
+  {
+   "parola": "decadere",
+   "tipo": "verbo",
+   "definizione": "perdere forza o valore",
+   "definizione2": "anche: perdere un diritto",
+   "sinonimi": [
+    "declinare",
+    "deteriorarsi",
+    "scadere"
+   ],
+   "contrari": [
+    "fiorire",
+    "crescere"
+   ],
+   "frasi": [
+    "L'impero romano {decadde} lentamente.",
+    "Il palazzo è {decaduto}.",
+    "Il permesso {decade} dopo un anno.",
+    "La qualità è {decaduta}.",
+    "Un quartiere {decaduto}."
+   ],
+   "sbagliate": [
+    "L'impero è decaduto: è diventato sempre più forte e grande.",
+    "Ho decaduto il pane.",
+    "Il cane decade la coda."
+   ]
+  },
+  {
+   "parola": "deteriorare",
+   "tipo": "verbo",
+   "definizione": "rovinare, consumare",
+   "definizione2": "peggiorare con il tempo",
+   "sinonimi": [
+    "rovinare",
+    "guastare",
+    "logorare"
+   ],
+   "contrari": [
+    "migliorare",
+    "conservare"
+   ],
+   "frasi": [
+    "Il sole {deteriora} la plastica.",
+    "I rapporti si sono {deteriorati}.",
+    "Cibo {deteriorabile}.",
+    "L'umidità ha {deteriorato} i libri.",
+    "La salute si {deteriora}."
+   ],
+   "sbagliate": [
+    "Il frigorifero deteriora il cibo: serve a farlo marcire.",
+    "Ho deteriorato la sedia al parco.",
+    "Il gatto deteriora sul tetto."
+   ]
+  },
+  {
+   "parola": "dimezzare",
+   "tipo": "verbo",
+   "definizione": "ridurre della metà",
+   "definizione2": "diminuire molto",
+   "sinonimi": [
+    "ridurre",
+    "tagliare"
+   ],
+   "contrari": [
+    "raddoppiare"
+   ],
+   "frasi": [
+    "Hanno {dimezzato} il prezzo.",
+    "I tempi di attesa sono stati {dimezzati}.",
+    "La crisi ha {dimezzato} le vendite.",
+    "{Dimezzare} lo zucchero.",
+    "La pioggia ha {dimezzato} il pubblico."
+   ],
+   "sbagliate": [
+    "Hanno dimezzato il prezzo: da 10 euro a 20 euro.",
+    "Ho dimezzato il cane al parco.",
+    "Il gatto dimezza sul letto."
+   ]
+  },
+  {
+   "parola": "esaurire",
+   "tipo": "verbo",
+   "definizione": "finire, consumare del tutto",
+   "definizione2": "anche: stancare molto",
+   "sinonimi": [
+    "finire",
+    "consumare",
+    "esaurire le forze"
+   ],
+   "contrari": [
+    "riempire",
+    "ricaricare"
+   ],
+   "frasi": [
+    "I biglietti sono {esauriti}.",
+    "Abbiamo {esaurito} le scorte.",
+    "Questo lavoro mi {esaurisce}.",
+    "La batteria si è {esaurita}.",
+    "Il libro è {esaurito}."
+   ],
+   "sbagliate": [
+    "I biglietti sono esauriti: ce ne sono ancora tantissimi in vendita.",
+    "Ho esaurito la pasta con il sugo nella pentola sul fuoco perché la mangiassimo.",
+    "Il gatto esaurisce sul tetto."
+   ]
+  },
+  {
+   "parola": "fomentare",
+   "tipo": "verbo",
+   "definizione": "far crescere un sentimento negativo",
+   "definizione2": "eccitare, istigare",
+   "sinonimi": [
+    "istigare",
+    "alimentare",
+    "provocare"
+   ],
+   "contrari": [
+    "calmare",
+    "sedare"
+   ],
+   "frasi": [
+    "Hanno {fomentato} la rivolta.",
+    "Le sue parole {fomentano} l'odio.",
+    "{Fomentare} la paura.",
+    "Accusati di {fomentare} la violenza.",
+    "I social {fomentano} le polemiche."
+   ],
+   "sbagliate": [
+    "Ha fomentato la lite calmando tutti e facendoli abbracciare.",
+    "Ho fomentato il pane.",
+    "Il cane fomenta la palla."
+   ]
+  },
+  {
+   "parola": "intensificare",
+   "tipo": "verbo",
+   "definizione": "rendere più forte o più frequente",
+   "definizione2": "aumentare",
+   "sinonimi": [
+    "aumentare",
+    "rafforzare",
+    "accrescere"
+   ],
+   "contrari": [
+    "diminuire",
+    "ridurre"
+   ],
+   "frasi": [
+    "Hanno {intensificato} i controlli.",
+    "La pioggia si è {intensificata}.",
+    "{Intensificare} lo studio prima dell'esame.",
+    "Il traffico si {intensifica} la sera.",
+    "Gli sforzi vanno {intensificati}."
+   ],
+   "sbagliate": [
+    "Hanno intensificato i controlli: ora non ce n'è più nessuno.",
+    "Ho intensificato il cane.",
+    "Il gatto intensifica sul tetto."
+   ]
+  },
+  {
+   "parola": "invertire",
+   "tipo": "verbo",
+   "definizione": "cambiare l'ordine o la direzione",
+   "definizione2": "mettere al contrario",
+   "sinonimi": [
+    "capovolgere",
+    "rovesciare",
+    "cambiare"
+   ],
+   "contrari": [
+    "mantenere"
+   ],
+   "frasi": [
+    "{Inverti} l'ordine delle parole.",
+    "Il governo ha {invertito} la rotta.",
+    "Bisogna {invertire} la tendenza.",
+    "Hai {invertito} i numeri.",
+    "Ha {invertito} la marcia."
+   ],
+   "sbagliate": [
+    "Ha invertito la direzione e ha continuato dritto nello stesso senso.",
+    "Ho invertito la pasta con il sugo.",
+    "Il gatto inverte sul divano."
+   ]
+  },
+  {
+   "parola": "logorare",
+   "tipo": "verbo",
+   "definizione": "consumare con l'uso",
+   "definizione2": "stancare a poco a poco",
+   "sinonimi": [
+    "consumare",
+    "sciupare",
+    "sfinire"
+   ],
+   "contrari": [
+    "conservare"
+   ],
+   "frasi": [
+    "Il tempo {logora} i vestiti.",
+    "Lo stress lo ha {logorato}.",
+    "Una corda {logorata}.",
+    "Le discussioni {logorano} il rapporto.",
+    "L'attesa {logora}."
+   ],
+   "sbagliate": [
+    "Il riposo lo ha logorato e ora è pieno di energia.",
+    "Ho logorato la torta.",
+    "Il gatto logora sul tetto."
+   ]
+  },
+  {
+   "parola": "mutare",
+   "tipo": "verbo",
+   "definizione": "cambiare",
+   "definizione2": "trasformarsi",
+   "sinonimi": [
+    "cambiare",
+    "trasformare",
+    "modificare"
+   ],
+   "contrari": [
+    "conservare",
+    "restare"
+   ],
+   "frasi": [
+    "Il tempo {muta} in fretta.",
+    "Ha {mutato} opinione.",
+    "Le cose {mutano}.",
+    "La situazione è {mutata}.",
+    "Il bruco {muta} in farfalla."
+   ],
+   "sbagliate": [
+    "Ha mutato idea: la pensa esattamente come prima.",
+    "Ho mutato il cane.",
+    "Il gatto muta la ciotola."
+   ]
+  },
+  {
+   "parola": "placare",
+   "tipo": "verbo",
+   "definizione": "calmare",
+   "definizione2": "far passare la rabbia o la fame",
+   "sinonimi": [
+    "calmare",
+    "tranquillizzare",
+    "saziare"
+   ],
+   "contrari": [
+    "agitare",
+    "eccitare"
+   ],
+   "frasi": [
+    "Un panino ha {placato} la fame.",
+    "Ha cercato di {placare} la folla.",
+    "La pioggia ha {placato} il caldo.",
+    "La sua rabbia si è {placata}.",
+    "Parole per {placare} gli animi."
+   ],
+   "sbagliate": [
+    "Per placare la fame ha saltato pranzo e cena.",
+    "Ho placato la pasta.",
+    "Il cane placa la coda."
+   ]
+  },
+  {
+   "parola": "potenziare",
+   "tipo": "verbo",
+   "definizione": "rendere più forte o efficiente",
+   "definizione2": "aumentare le capacità",
+   "sinonimi": [
+    "rafforzare",
+    "migliorare",
+    "incrementare"
+   ],
+   "contrari": [
+    "indebolire",
+    "ridurre"
+   ],
+   "frasi": [
+    "Hanno {potenziato} il servizio di autobus.",
+    "Esercizi per {potenziare} la memoria.",
+    "{Potenziare} la rete internet.",
+    "Il comune {potenzia} i controlli.",
+    "Un motore {potenziato}."
+   ],
+   "sbagliate": [
+    "Hanno potenziato gli autobus: ora ne passa uno ogni tre ore invece che ogni dieci minuti.",
+    "Ho potenziato la torta.",
+    "Il gatto potenzia sul divano."
+   ]
+  },
+  {
+   "parola": "propagare",
+   "tipo": "verbo",
+   "definizione": "diffondere",
+   "definizione2": "far arrivare lontano",
+   "sinonimi": [
+    "diffondere",
+    "trasmettere",
+    "divulgare"
+   ],
+   "contrari": [
+    "contenere",
+    "fermare"
+   ],
+   "frasi": [
+    "Il suono si {propaga} nell'aria.",
+    "L'incendio si è {propagato}.",
+    "Le notizie si {propagano} in fretta.",
+    "Il virus si {propaga}.",
+    "Un'onda che si {propaga}."
+   ],
+   "sbagliate": [
+    "L'incendio si è propagato: si è spento subito nello stesso punto.",
+    "Ho propagato la pizza.",
+    "Il gatto propaga la ciotola."
+   ]
+  },
+  {
+   "parola": "ridimensionare",
+   "tipo": "verbo",
+   "definizione": "ridurre a una misura più giusta",
+   "definizione2": "dare meno importanza",
+   "sinonimi": [
+    "ridurre",
+    "limitare",
+    "sminuire"
+   ],
+   "contrari": [
+    "ingigantire",
+    "esagerare"
+   ],
+   "frasi": [
+    "Bisogna {ridimensionare} il problema.",
+    "L'azienda ha {ridimensionato} il personale.",
+    "Le sue ambizioni sono state {ridimensionate}.",
+    "{Ridimensiona} la foto prima di inviarla.",
+    "La notizia va {ridimensionata}."
+   ],
+   "sbagliate": [
+    "Ha ridimensionato il problema facendolo sembrare enorme e drammatico.",
+    "Ho ridimensionato la pasta al forno.",
+    "Il gatto ridimensiona sul tetto."
+   ]
+  },
+  {
+   "parola": "rinvigorire",
+   "tipo": "verbo",
+   "definizione": "dare nuova forza",
+   "definizione2": "rendere più vigoroso",
+   "sinonimi": [
+    "rafforzare",
+    "rinforzare",
+    "rianimare"
+   ],
+   "contrari": [
+    "indebolire"
+   ],
+   "frasi": [
+    "Una doccia fredda mi {rinvigorisce}.",
+    "La primavera {rinvigorisce} le piante.",
+    "L'aria di montagna lo ha {rinvigorito}.",
+    "{Rinvigorire} l'economia.",
+    "Il riposo {rinvigorisce} il corpo."
+   ],
+   "sbagliate": [
+    "Quella corsa lo ha rinvigorito: ora è stanco morto e senza forze.",
+    "Ho rinvigorito la pasta.",
+    "Il cane rinvigorisce la palla."
+   ]
+  },
+  {
+   "parola": "scemare",
+   "tipo": "verbo",
+   "definizione": "diminuire a poco a poco",
+   "definizione2": "calare",
+   "sinonimi": [
+    "diminuire",
+    "calare",
+    "affievolirsi"
+   ],
+   "contrari": [
+    "aumentare",
+    "crescere"
+   ],
+   "frasi": [
+    "La febbre sta {scemando}.",
+    "L'interesse è {scemato}.",
+    "Il rumore {scema} piano piano.",
+    "La paura {scemava}.",
+    "La luce {scema} al tramonto."
+   ],
+   "sbagliate": [
+    "La febbre è scemata: è salita a quaranta gradi.",
+    "Ho scemato il pane.",
+    "Il gatto scema la coda."
+   ]
+  },
+  {
+   "parola": "sedare",
+   "tipo": "verbo",
+   "definizione": "calmare, far finire",
+   "definizione2": "anche: addormentare con farmaci",
+   "sinonimi": [
+    "calmare",
+    "placare",
+    "reprimere"
+   ],
+   "contrari": [
+    "agitare",
+    "scatenare"
+   ],
+   "frasi": [
+    "La polizia ha {sedato} la rivolta.",
+    "Il paziente è stato {sedato}.",
+    "{Sedare} una lite.",
+    "Un farmaco per {sedare} il dolore.",
+    "La protesta è stata {sedata}."
+   ],
+   "sbagliate": [
+    "Hanno sedato la rissa facendola diventare più violenta.",
+    "Ho sedato la torta.",
+    "Il cane seda la palla."
+   ]
+  },
+  {
+   "parola": "smorzare",
+   "tipo": "verbo",
+   "definizione": "rendere più debole",
+   "definizione2": "attenuare",
+   "sinonimi": [
+    "attenuare",
+    "spegnere",
+    "attutire"
+   ],
+   "contrari": [
+    "accendere",
+    "intensificare"
+   ],
+   "frasi": [
+    "Il cuscino {smorza} il rumore.",
+    "Ha {smorzato} l'entusiasmo di tutti.",
+    "{Smorzare} i toni.",
+    "La pioggia ha {smorzato} l'incendio.",
+    "Una battuta per {smorzare} la tensione."
+   ],
+   "sbagliate": [
+    "Per smorzare la tensione ha urlato e insultato tutti.",
+    "Ho smorzato la pasta.",
+    "Il gatto smorza sul tetto."
+   ]
+  },
+  {
+   "parola": "stabilizzare",
+   "tipo": "verbo",
+   "definizione": "rendere stabile",
+   "definizione2": "fermare i cambiamenti",
+   "sinonimi": [
+    "consolidare",
+    "fissare",
+    "equilibrare"
+   ],
+   "contrari": [
+    "destabilizzare"
+   ],
+   "frasi": [
+    "Le condizioni del paziente si sono {stabilizzate}.",
+    "{Stabilizzare} i prezzi.",
+    "Un farmaco per {stabilizzare} l'umore.",
+    "La situazione si è {stabilizzata}.",
+    "Bisogna {stabilizzare} la scala."
+   ],
+   "sbagliate": [
+    "Il paziente si è stabilizzato: peggiora e migliora ogni minuto.",
+    "Ho stabilizzato la pasta.",
+    "Il gatto stabilizza sul tetto."
+   ]
+  },
+  {
+   "parola": "stravolgere",
+   "tipo": "verbo",
+   "definizione": "cambiare completamente",
+   "definizione2": "sconvolgere, deformare",
+   "sinonimi": [
+    "sconvolgere",
+    "rivoluzionare",
+    "travisare"
+   ],
+   "contrari": [
+    "conservare"
+   ],
+   "frasi": [
+    "La notizia ha {stravolto} la sua vita.",
+    "Hanno {stravolto} il senso delle mie parole.",
+    "Il film {stravolge} il romanzo.",
+    "Era {stravolto} dalla stanchezza.",
+    "Il progetto è stato {stravolto}."
+   ],
+   "sbagliate": [
+    "La notizia ha stravolto la sua vita, che è rimasta tale e quale.",
+    "Ho stravolto la pasta.",
+    "Il gatto stravolge sul tetto."
+   ]
+  },
+  {
+   "parola": "svanire",
+   "tipo": "verbo",
+   "definizione": "sparire piano piano",
+   "definizione2": "finire, dissolversi",
+   "sinonimi": [
+    "sparire",
+    "dissolversi",
+    "dileguarsi"
+   ],
+   "contrari": [
+    "apparire",
+    "comparire"
+   ],
+   "frasi": [
+    "Il profumo è {svanito}.",
+    "Le speranze sono {svanite}.",
+    "Il dolore {svanisce} piano piano.",
+    "Il sogno è {svanito} al risveglio.",
+    "La nebbia {svanisce} con il sole."
+   ],
+   "sbagliate": [
+    "Il profumo è svanito: si sente fortissimo in tutta la casa.",
+    "Ho svanito la torta.",
+    "Il gatto svanisce la ciotola."
+   ]
+  },
+  {
+   "parola": "sopprimere",
+   "tipo": "verbo",
+   "definizione": "eliminare, abolire",
+   "definizione2": "far cessare",
+   "sinonimi": [
+    "eliminare",
+    "abolire",
+    "cancellare"
+   ],
+   "contrari": [
+    "istituire",
+    "creare"
+   ],
+   "frasi": [
+    "Hanno {soppresso} la linea dell'autobus.",
+    "{Sopprimere} un'emozione non fa bene.",
+    "Il treno è stato {soppresso}.",
+    "La legge è stata {soppressa}.",
+    "Il farmaco {sopprime} la tosse."
+   ],
+   "sbagliate": [
+    "Hanno soppresso il treno delle otto: ora ce ne sono due invece di uno.",
+    "Ho soppresso la pasta.",
+    "Il gatto sopprime sul tetto."
+   ]
+  },
+  {
+   "parola": "intaccare",
+   "tipo": "verbo",
+   "definizione": "cominciare a rovinare o a consumare",
+   "definizione2": "danneggiare in parte",
+   "sinonimi": [
+    "danneggiare",
+    "scalfire",
+    "erodere"
+   ],
+   "contrari": [
+    "preservare"
+   ],
+   "frasi": [
+    "Ha dovuto {intaccare} i risparmi.",
+    "La ruggine ha {intaccato} il ferro.",
+    "Lo scandalo ha {intaccato} la sua immagine.",
+    "Il virus {intacca} le difese.",
+    "Senza {intaccare} il capitale."
+   ],
+   "sbagliate": [
+    "Ha intaccato i risparmi aggiungendo altri soldi senza mai toccarli.",
+    "Ho intaccato le scarpe con i tacchi.",
+    "Il gatto intacca sul divano."
+   ]
+  },
+  {
+   "parola": "corrodere",
+   "tipo": "verbo",
+   "definizione": "consumare lentamente",
+   "definizione2": "rovinare a poco a poco",
+   "sinonimi": [
+    "consumare",
+    "erodere",
+    "logorare"
+   ],
+   "contrari": [
+    "conservare"
+   ],
+   "frasi": [
+    "L'acido {corrode} il metallo.",
+    "La gelosia {corrode} il rapporto.",
+    "Il sale ha {corroso} la macchina.",
+    "L'acqua {corrode} la roccia.",
+    "Un dubbio che {corrode}."
+   ],
+   "sbagliate": [
+    "L'acqua del mare corrode il ferro e lo protegge dalla ruggine.",
+    "Ho corroso al parco.",
+    "Il gatto corrode sul tetto."
+   ]
+  },
+  {
+   "parola": "ristagnare",
+   "tipo": "verbo",
+   "definizione": "restare fermo, non muoversi",
+   "definizione2": "non crescere",
+   "sinonimi": [
+    "stagnare",
+    "fermarsi",
+    "bloccarsi"
+   ],
+   "contrari": [
+    "scorrere",
+    "crescere"
+   ],
+   "frasi": [
+    "L'acqua {ristagna} nei vasi.",
+    "L'economia {ristagna}.",
+    "Le vendite {ristagnano}.",
+    "L'aria {ristagnava} nella stanza.",
+    "Non lasciare {ristagnare} l'acqua."
+   ],
+   "sbagliate": [
+    "L'economia ristagna: cresce a ritmi altissimi.",
+    "Ho ristagnato la pasta.",
+    "Il gatto ristagna sul tetto."
+   ]
+  },
+  {
+   "parola": "lenire",
+   "tipo": "verbo",
+   "definizione": "calmare un dolore",
+   "definizione2": "alleviare una sofferenza",
+   "sinonimi": [
+    "alleviare",
+    "calmare",
+    "mitigare"
+   ],
+   "contrari": [
+    "aggravare"
+   ],
+   "frasi": [
+    "Una crema per {lenire} il prurito.",
+    "Il tempo {lenisce} il dolore.",
+    "Parole che {leniscono}.",
+    "La musica {lenisce} la tristezza.",
+    "Un tè caldo {lenisce} il mal di gola."
+   ],
+   "sbagliate": [
+    "La crema lenisce il prurito: lo fa diventare insopportabile.",
+    "Ho lenito la pasta.",
+    "Il gatto lenisce sul tetto."
+   ]
+  },
+  {
+   "parola": "declinare",
+   "tipo": "verbo",
+   "definizione": "rifiutare con cortesia; anche: diminuire",
+   "definizione2": "scendere",
+   "sinonimi": [
+    "rifiutare",
+    "diminuire",
+    "calare"
+   ],
+   "contrari": [
+    "accettare",
+    "crescere"
+   ],
+   "frasi": [
+    "Ha {declinato} l'invito.",
+    "Il sole {declina} verso sera.",
+    "L'azienda ha iniziato a {declinare}.",
+    "{Declino} ogni responsabilità.",
+    "La popolarità del cantante {declina}."
+   ],
+   "sbagliate": [
+    "Ha declinato l'invito: ha accettato subito con gioia.",
+    "Ho declinato la pasta.",
+    "Il gatto declina la ciotola."
+   ]
+  },
+  {
+   "parola": "sfociare",
+   "tipo": "verbo",
+   "definizione": "finire in qualcosa, arrivare a un risultato",
+   "definizione2": "anche: di un fiume, gettarsi nel mare",
+   "sinonimi": [
+    "sboccare",
+    "risolversi",
+    "finire"
+   ],
+   "contrari": [
+    "nascere"
+   ],
+   "frasi": [
+    "Il Po {sfocia} nell'Adriatico.",
+    "La protesta è {sfociata} in violenza.",
+    "La discussione è {sfociata} in un accordo.",
+    "Dove {sfocia} il fiume?",
+    "Una tensione che {sfocia} in lite."
+   ],
+   "sbagliate": [
+    "Il fiume sfocia nella sorgente in montagna.",
+    "Ho sfociato la pasta.",
+    "Il gatto sfocia sul tetto."
+   ]
+  }
+ ]
+}

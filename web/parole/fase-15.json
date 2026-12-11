@@ -1,0 +1,1261 @@
+{
+ "fase": 15,
+ "titolo": "Parole da libro 15 – ragionare e discutere",
+ "parole": [
+  {
+   "parola": "argomentazione",
+   "tipo": "nome",
+   "definizione": "ragionamento per sostenere un'idea",
+   "definizione2": "insieme di prove e motivi",
+   "sinonimi": [
+    "ragionamento",
+    "dimostrazione",
+    "motivazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un'{argomentazione} convincente.",
+    "La tua {argomentazione} è debole.",
+    "All'esame serve un'{argomentazione} chiara.",
+    "Ha smontato la sua {argomentazione}.",
+    "Un'{argomentazione} logica."
+   ],
+   "sbagliate": [
+    "Un'argomentazione convincente fatta solo di insulti, senza nessun motivo.",
+    "Ha scritto un'argomentazione di una parola: \"boh\".",
+    "L'argomentazione del dolce era la crema."
+   ]
+  },
+  {
+   "parola": "asserzione",
+   "tipo": "nome",
+   "definizione": "affermazione decisa",
+   "definizione2": "cosa detta come vera",
+   "sinonimi": [
+    "affermazione",
+    "dichiarazione",
+    "tesi"
+   ],
+   "contrari": [
+    "negazione"
+   ],
+   "frasi": [
+    "Un'{asserzione} senza prove.",
+    "Le sue {asserzioni} sono false.",
+    "Confutare un'{asserzione}.",
+    "Un'{asserzione} audace.",
+    "Ogni {asserzione} va dimostrata."
+   ],
+   "sbagliate": [
+    "Ha fatto un'asserzione restando in silenzio tutto il tempo.",
+    "L'asserzione era una domanda timida e piena di dubbi.",
+    "Ho mangiato un'asserzione."
+   ]
+  },
+  {
+   "parola": "cavillo",
+   "tipo": "nome",
+   "definizione": "piccolo dettaglio usato per creare difficoltà",
+   "definizione2": "sottigliezza pretestuosa",
+   "sinonimi": [
+    "pretesto",
+    "sottigliezza",
+    "appiglio"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Si attacca a ogni {cavillo}.",
+    "Un {cavillo} burocratico.",
+    "Ha vinto la causa grazie a un {cavillo}.",
+    "Non perdiamoci in {cavilli}.",
+    "Un {cavillo} legale."
+   ],
+   "sbagliate": [
+    "Un cavillo è un problema grande e centrale, il cuore della questione.",
+    "Ho legato il cavillo al palo.",
+    "Il cavillo nitrisce."
+   ]
+  },
+  {
+   "parola": "contraddizione",
+   "tipo": "nome",
+   "definizione": "due cose che non possono essere vere insieme",
+   "definizione2": "incoerenza",
+   "sinonimi": [
+    "incoerenza",
+    "contrasto",
+    "opposizione"
+   ],
+   "contrari": [
+    "coerenza"
+   ],
+   "frasi": [
+    "Cadere in {contraddizione}.",
+    "C'è una {contraddizione} nel suo racconto.",
+    "Lo spirito di {contraddizione}.",
+    "Una {contraddizione} evidente.",
+    "Le {contraddizioni} della società."
+   ],
+   "sbagliate": [
+    "Non c'è nessuna contraddizione tra dire sì e dire no alla stessa domanda nello stesso momento.",
+    "La contraddizione è un accordo perfetto.",
+    "Ho bevuto una contraddizione."
+   ]
+  },
+  {
+   "parola": "controversia",
+   "tipo": "nome",
+   "definizione": "discussione su cui non c'è accordo",
+   "definizione2": "lite",
+   "sinonimi": [
+    "disputa",
+    "polemica",
+    "lite"
+   ],
+   "contrari": [
+    "accordo"
+   ],
+   "frasi": [
+    "Una {controversia} scientifica.",
+    "La {controversia} è finita in tribunale.",
+    "Un tema di {controversia}.",
+    "Risolvere una {controversia}.",
+    "Una {controversia} tra vicini."
+   ],
+   "sbagliate": [
+    "Una controversia: tutti sono d'accordo senza discutere.",
+    "La controversia è un vestito.",
+    "Ho cucinato una controversia."
+   ]
+  },
+  {
+   "parola": "digressione",
+   "tipo": "nome",
+   "definizione": "allontanamento dall'argomento principale",
+   "definizione2": "parentesi",
+   "sinonimi": [
+    "divagazione",
+    "deviazione",
+    "parentesi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Scusate la {digressione}.",
+    "Una lunga {digressione}.",
+    "Il professore fa spesso {digressioni}.",
+    "Dopo una {digressione}, è tornato al tema.",
+    "Una {digressione} storica."
+   ],
+   "sbagliate": [
+    "Ha fatto una digressione restando sempre sull'argomento.",
+    "La digressione è una discesa.",
+    "Ho mangiato una digressione."
+   ]
+  },
+  {
+   "parola": "disquisizione",
+   "tipo": "nome",
+   "definizione": "discussione lunga e dettagliata",
+   "definizione2": "trattazione minuziosa",
+   "sinonimi": [
+    "discussione",
+    "dissertazione",
+    "analisi"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una lunga {disquisizione} sul vino.",
+    "Senza troppe {disquisizioni}.",
+    "Una {disquisizione} filosofica.",
+    "Si è perso in {disquisizioni}.",
+    "Una {disquisizione} inutile."
+   ],
+   "sbagliate": [
+    "Una disquisizione di due parole, breve e superficiale.",
+    "La disquisizione è un dolce.",
+    "Ho bevuto una disquisizione."
+   ]
+  },
+  {
+   "parola": "equivoco",
+   "tipo": "nome",
+   "definizione": "malinteso, errore di comprensione",
+   "definizione2": "fraintendimento",
+   "sinonimi": [
+    "malinteso",
+    "fraintendimento",
+    "errore"
+   ],
+   "contrari": [
+    "chiarezza"
+   ],
+   "frasi": [
+    "C'è stato un {equivoco}.",
+    "Per evitare {equivoci}.",
+    "Un {equivoco} divertente.",
+    "Chiarire l'{equivoco}.",
+    "Senza {equivoci}."
+   ],
+   "sbagliate": [
+    "C'è stato un equivoco: ci siamo capiti perfettamente.",
+    "L'equivoco è un cavallo.",
+    "Ho mangiato un equivoco."
+   ]
+  },
+  {
+   "parola": "incoerenza",
+   "tipo": "nome",
+   "definizione": "mancanza di logica o di coerenza",
+   "definizione2": "contraddizione",
+   "sinonimi": [
+    "contraddizione",
+    "illogicità",
+    "incongruenza"
+   ],
+   "contrari": [
+    "coerenza"
+   ],
+   "frasi": [
+    "L'{incoerenza} del suo comportamento.",
+    "Un'{incoerenza} nel racconto.",
+    "Accusato di {incoerenza}.",
+    "Le {incoerenze} della teoria.",
+    "Una grave {incoerenza}."
+   ],
+   "sbagliate": [
+    "L'incoerenza di chi fa sempre quello che dice.",
+    "L'incoerenza è un fiore.",
+    "Ho bevuto un'incoerenza."
+   ]
+  },
+  {
+   "parola": "obiezione",
+   "tipo": "nome",
+   "definizione": "ragione contraria a un'idea",
+   "definizione2": "critica",
+   "sinonimi": [
+    "critica",
+    "contestazione",
+    "replica"
+   ],
+   "contrari": [
+    "approvazione"
+   ],
+   "frasi": [
+    "Ho un'{obiezione}.",
+    "Nessuna {obiezione}?",
+    "Un'{obiezione} valida.",
+    "Rispondere alle {obiezioni}.",
+    "Obiezione di coscienza: l'{obiezione} al servizio militare."
+   ],
+   "sbagliate": [
+    "Ho un'obiezione: sono completamente d'accordo con te.",
+    "L'obiezione è un oggetto.",
+    "Ho mangiato un'obiezione."
+   ]
+  },
+  {
+   "parola": "pregiudizio",
+   "tipo": "nome",
+   "definizione": "idea fatta prima di conoscere",
+   "definizione2": "giudizio senza basi",
+   "sinonimi": [
+    "preconcetto",
+    "stereotipo",
+    "prevenzione"
+   ],
+   "contrari": [
+    "apertura"
+   ],
+   "frasi": [
+    "Un {pregiudizio} razziale.",
+    "Avere {pregiudizi}.",
+    "Superare i {pregiudizi}.",
+    "Senza {pregiudizi}.",
+    "Un {pregiudizio} sugli anziani."
+   ],
+   "sbagliate": [
+    "Ha un pregiudizio: giudica solo dopo aver conosciuto bene le persone.",
+    "Il pregiudizio è un premio.",
+    "Ho bevuto un pregiudizio."
+   ]
+  },
+  {
+   "parola": "preconcetto",
+   "tipo": "nome",
+   "definizione": "idea formata prima di conoscere",
+   "definizione2": "pregiudizio",
+   "sinonimi": [
+    "pregiudizio",
+    "stereotipo",
+    "prevenzione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un {preconcetto} sbagliato.",
+    "Liberarsi dai {preconcetti}.",
+    "Senza {preconcetti}.",
+    "Un {preconcetto} culturale.",
+    "I {preconcetti} limitano."
+   ],
+   "sbagliate": [
+    "Un preconcetto nasce dopo aver studiato bene la persona.",
+    "Il preconcetto è un concerto.",
+    "Ho mangiato un preconcetto."
+   ]
+  },
+  {
+   "parola": "presunzione",
+   "tipo": "nome",
+   "definizione": "credersi più bravi degli altri",
+   "definizione2": "anche: supposizione",
+   "sinonimi": [
+    "arroganza",
+    "superbia",
+    "supposizione"
+   ],
+   "contrari": [
+    "modestia",
+    "umiltà"
+   ],
+   "frasi": [
+    "La sua {presunzione} lo rende antipatico.",
+    "Una {presunzione} di innocenza.",
+    "Con {presunzione}.",
+    "Peccare di {presunzione}.",
+    "Senza {presunzione}."
+   ],
+   "sbagliate": [
+    "La sua presunzione lo rende umile e modesto.",
+    "La presunzione è un pranzo.",
+    "Ho bevuto una presunzione."
+   ]
+  },
+  {
+   "parola": "sofisma",
+   "tipo": "nome",
+   "definizione": "ragionamento falso che sembra giusto",
+   "definizione2": "inganno logico",
+   "sinonimi": [
+    "cavillo",
+    "inganno",
+    "paralogismo"
+   ],
+   "contrari": [],
+   "frasi": [
+    "È solo un {sofisma}.",
+    "Un {sofisma} ben costruito.",
+    "Smascherare un {sofisma}.",
+    "I {sofismi} dei politici.",
+    "Un {sofisma} ingannevole."
+   ],
+   "sbagliate": [
+    "Un sofisma è un ragionamento vero e corretto.",
+    "Il sofisma è un divano.",
+    "Ho mangiato un sofisma."
+   ]
+  },
+  {
+   "parola": "stereotipo",
+   "tipo": "nome",
+   "definizione": "idea semplificata e rigida su un gruppo",
+   "definizione2": "cliché",
+   "sinonimi": [
+    "cliché",
+    "luogo comune",
+    "pregiudizio"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Uno {stereotipo} di genere.",
+    "Combattere gli {stereotipi}.",
+    "Lo {stereotipo} dell'italiano.",
+    "Uno {stereotipo} da film americano.",
+    "Gli {stereotipi} semplificano la realtà."
+   ],
+   "sbagliate": [
+    "Lo stereotipo è un'idea originale e attenta alle differenze.",
+    "Lo stereotipo è uno stereo.",
+    "Ho mangiato uno stereotipo."
+   ]
+  },
+  {
+   "parola": "supposizione",
+   "tipo": "nome",
+   "definizione": "idea probabile ma non certa",
+   "definizione2": "ipotesi",
+   "sinonimi": [
+    "ipotesi",
+    "congettura"
+   ],
+   "contrari": [
+    "certezza"
+   ],
+   "frasi": [
+    "È solo una {supposizione}.",
+    "Fare {supposizioni}.",
+    "Una {supposizione} infondata.",
+    "Le mie {supposizioni} erano giuste.",
+    "Partire da una {supposizione}."
+   ],
+   "sbagliate": [
+    "È una supposizione: ne ho la prova certa.",
+    "La supposizione è una posizione.",
+    "Ho mangiato una supposizione."
+   ]
+  },
+  {
+   "parola": "antitesi",
+   "tipo": "nome",
+   "definizione": "idea opposta a un'altra",
+   "definizione2": "contrario",
+   "sinonimi": [
+    "opposto",
+    "contrario",
+    "contrapposizione"
+   ],
+   "contrari": [
+    "tesi"
+   ],
+   "frasi": [
+    "Tesi e {antitesi}.",
+    "È l'{antitesi} del fratello.",
+    "In {antitesi} con.",
+    "Un'{antitesi} netta.",
+    "Bianco e nero sono un'{antitesi}."
+   ],
+   "sbagliate": [
+    "È l'antitesi del fratello: identico in tutto.",
+    "L'antitesi è un antipasto.",
+    "Ho bevuto un'antitesi."
+   ]
+  },
+  {
+   "parola": "cognizione",
+   "tipo": "nome",
+   "definizione": "conoscenza; capacità di conoscere",
+   "definizione2": "consapevolezza",
+   "sinonimi": [
+    "conoscenza",
+    "nozione",
+    "coscienza"
+   ],
+   "contrari": [
+    "ignoranza"
+   ],
+   "frasi": [
+    "Con {cognizione} di causa.",
+    "La {cognizione} sociale.",
+    "Perdere la {cognizione} del tempo.",
+    "La psicologia della {cognizione}.",
+    "{Cognizioni} di base."
+   ],
+   "sbagliate": [
+    "Parla con cognizione di causa, cioè senza sapere niente.",
+    "La cognizione è una cognata.",
+    "Ho mangiato una cognizione."
+   ]
+  },
+  {
+   "parola": "lucidità",
+   "tipo": "nome",
+   "definizione": "capacità di pensare in modo chiaro",
+   "definizione2": "chiarezza mentale",
+   "sinonimi": [
+    "chiarezza",
+    "razionalità",
+    "presenza di spirito"
+   ],
+   "contrari": [
+    "confusione"
+   ],
+   "frasi": [
+    "Ha mantenuto la {lucidità}.",
+    "Con {lucidità}.",
+    "La {lucidità} nell'emergenza.",
+    "Perdere la {lucidità}.",
+    "Una {lucidità} sorprendente."
+   ],
+   "sbagliate": [
+    "Con grande lucidità ha fatto tutto in confusione, senza capire niente.",
+    "La lucidità delle scarpe.",
+    "Ho mangiato la lucidità."
+   ]
+  },
+  {
+   "parola": "convinzione",
+   "tipo": "nome",
+   "definizione": "idea in cui si crede fortemente",
+   "definizione2": "certezza",
+   "sinonimi": [
+    "certezza",
+    "persuasione",
+    "credenza"
+   ],
+   "contrari": [
+    "dubbio"
+   ],
+   "frasi": [
+    "Ha parlato con {convinzione}.",
+    "Le mie {convinzioni} politiche.",
+    "Una {convinzione} profonda.",
+    "Senza {convinzione}.",
+    "Rafforzare una {convinzione}."
+   ],
+   "sbagliate": [
+    "Ha parlato con convinzione, pieno di dubbi e senza crederci.",
+    "La convinzione è una convenzione.",
+    "Ho bevuto una convinzione."
+   ]
+  },
+  {
+   "parola": "credenza",
+   "tipo": "nome",
+   "definizione": "cosa in cui si crede; anche: mobile da cucina",
+   "definizione2": "opinione",
+   "sinonimi": [
+    "opinione",
+    "convinzione",
+    "fede"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una {credenza} popolare.",
+    "Le {credenze} religiose.",
+    "Metti i piatti nella {credenza}.",
+    "Una {credenza} infondata.",
+    "Le {credenze} influenzano il comportamento."
+   ],
+   "sbagliate": [
+    "Una credenza è una cosa dimostrata con certezza scientifica.",
+    "Ho bevuto la credenza.",
+    "La credenza miagola."
+   ]
+  },
+  {
+   "parola": "dogma",
+   "tipo": "nome",
+   "definizione": "verità che non si può discutere",
+   "definizione2": "principio indiscutibile",
+   "sinonimi": [
+    "principio",
+    "verità",
+    "assioma"
+   ],
+   "contrari": [
+    "dubbio"
+   ],
+   "frasi": [
+    "Un {dogma} religioso.",
+    "Non è un {dogma}.",
+    "Accettare un {dogma} senza discutere.",
+    "Mettere in discussione un {dogma}.",
+    "Lo diceva come un {dogma}."
+   ],
+   "sbagliate": [
+    "Un dogma è un'idea che tutti possono discutere e cambiare.",
+    "Il dogma è un cane.",
+    "Ho mangiato un dogma."
+   ]
+  },
+  {
+   "parola": "enunciato",
+   "tipo": "nome",
+   "definizione": "frase che esprime un concetto",
+   "definizione2": "affermazione",
+   "sinonimi": [
+    "affermazione",
+    "frase",
+    "proposizione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'{enunciato} del problema.",
+    "Un {enunciato} vero.",
+    "Leggi bene l'{enunciato}.",
+    "L'{enunciato} del teorema.",
+    "Un {enunciato} chiaro."
+   ],
+   "sbagliate": [
+    "L'enunciato del problema è la soluzione finale.",
+    "L'enunciato è un uccello.",
+    "Ho mangiato un enunciato."
+   ]
+  },
+  {
+   "parola": "illazione",
+   "tipo": "nome",
+   "definizione": "conclusione arbitraria, senza prove",
+   "definizione2": "supposizione maligna",
+   "sinonimi": [
+    "supposizione",
+    "congettura",
+    "insinuazione"
+   ],
+   "contrari": [
+    "prova"
+   ],
+   "frasi": [
+    "Sono solo {illazioni}.",
+    "Smentire le {illazioni}.",
+    "Un'{illazione} infondata.",
+    "Non fare {illazioni}.",
+    "{Illazioni} dei giornali."
+   ],
+   "sbagliate": [
+    "È un'illazione: c'è la prova certa e confermata.",
+    "L'illazione è un'illusione ottica.",
+    "Ho bevuto un'illazione."
+   ]
+  },
+  {
+   "parola": "implicazione",
+   "tipo": "nome",
+   "definizione": "conseguenza; coinvolgimento",
+   "definizione2": "significato nascosto",
+   "sinonimi": [
+    "conseguenza",
+    "coinvolgimento",
+    "effetto"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Le {implicazioni} della scoperta.",
+    "Un'{implicazione} etica.",
+    "La sua {implicazione} nel furto.",
+    "Considerare tutte le {implicazioni}.",
+    "Le {implicazioni} pratiche."
+   ],
+   "sbagliate": [
+    "Le implicazioni della scoperta sono la causa che l'ha prodotta.",
+    "L'implicazione è una piega.",
+    "Ho mangiato un'implicazione."
+   ]
+  },
+  {
+   "parola": "intuizione",
+   "tipo": "nome",
+   "definizione": "capacità di capire subito",
+   "definizione2": "idea improvvisa",
+   "sinonimi": [
+    "intuito",
+    "illuminazione",
+    "insight"
+   ],
+   "contrari": [
+    "ragionamento"
+   ],
+   "frasi": [
+    "Ha avuto un'{intuizione}.",
+    "L'{intuizione} di Köhler.",
+    "Fidarsi dell'{intuizione}.",
+    "Una geniale {intuizione}.",
+    "Segui la tua {intuizione}."
+   ],
+   "sbagliate": [
+    "Ha avuto un'intuizione dopo anni di calcoli lentissimi.",
+    "L'intuizione è un tubo.",
+    "Ho bevuto un'intuizione."
+   ]
+  },
+  {
+   "parola": "luogo comune",
+   "tipo": "espressione",
+   "definizione": "idea banale e ripetuta da tutti",
+   "definizione2": "frase fatta",
+   "sinonimi": [
+    "stereotipo",
+    "cliché",
+    "banalità"
+   ],
+   "contrari": [
+    "originalità"
+   ],
+   "frasi": [
+    "È un {luogo comune}.",
+    "Sfatare un {luogo comune}.",
+    "Un discorso pieno di {luoghi comuni}.",
+    "Il {luogo comune} sugli italiani.",
+    "Evita i {luoghi comuni}."
+   ],
+   "sbagliate": [
+    "Un luogo comune è un'idea originalissima che nessuno ha mai detto.",
+    "Un luogo comune è la piazza del paese.",
+    "Ho mangiato un luogo comune."
+   ]
+  },
+  {
+   "parola": "massima",
+   "tipo": "nome",
+   "definizione": "frase breve che insegna qualcosa",
+   "definizione2": "regola di vita",
+   "sinonimi": [
+    "detto",
+    "proverbio",
+    "aforisma"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una {massima} di vita.",
+    "Le {massime} dei filosofi.",
+    "Segue la {massima}: chi fa da sé fa per tre.",
+    "Una {massima} famosa.",
+    "Scrivere una {massima}."
+   ],
+   "sbagliate": [
+    "Una massima è una frase lunghissima e senza significato.",
+    "La massima di oggi è di trenta gradi.",
+    "Ho bevuto una massima."
+   ]
+  },
+  {
+   "parola": "quesito",
+   "tipo": "nome",
+   "definizione": "domanda",
+   "definizione2": "problema da risolvere",
+   "sinonimi": [
+    "domanda",
+    "questione",
+    "problema"
+   ],
+   "contrari": [
+    "risposta"
+   ],
+   "frasi": [
+    "Un {quesito} d'esame.",
+    "Rispondere ai {quesiti}.",
+    "Un {quesito} difficile.",
+    "Il {quesito} del referendum.",
+    "Porre un {quesito}."
+   ],
+   "sbagliate": [
+    "Un quesito è la risposta finale.",
+    "Il quesito è un formaggio.",
+    "Ho mangiato un quesito."
+   ]
+  },
+  {
+   "parola": "retorica",
+   "tipo": "nome",
+   "definizione": "arte del parlare bene; anche: discorso vuoto",
+   "definizione2": "eloquenza",
+   "sinonimi": [
+    "eloquenza",
+    "enfasi",
+    "ampollosità"
+   ],
+   "contrari": [
+    "sincerità"
+   ],
+   "frasi": [
+    "La {retorica} dei politici.",
+    "Il suo discorso era pura {retorica}, senza fatti.",
+    "Senza {retorica}.",
+    "L'arte della {retorica}.",
+    "Un discorso pieno di {retorica}."
+   ],
+   "sbagliate": [
+    "La retorica è parlare in modo semplice e senza effetti.",
+    "La retorica è una rete.",
+    "Ho bevuto la retorica."
+   ]
+  },
+  {
+   "parola": "sillogismo",
+   "tipo": "nome",
+   "definizione": "ragionamento con due premesse e una conclusione",
+   "definizione2": "deduzione",
+   "sinonimi": [
+    "deduzione",
+    "ragionamento",
+    "inferenza"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {sillogismo} di Aristotele.",
+    "Un {sillogismo} sbagliato.",
+    "Tutti gli uomini sono mortali: è un {sillogismo}.",
+    "Costruire un {sillogismo}.",
+    "Il {sillogismo} è deduttivo."
+   ],
+   "sbagliate": [
+    "Il sillogismo è un ragionamento senza premesse né conclusioni.",
+    "Il sillogismo è un sillabario.",
+    "Ho mangiato un sillogismo."
+   ]
+  },
+  {
+   "parola": "teorema",
+   "tipo": "nome",
+   "definizione": "affermazione dimostrata in matematica",
+   "definizione2": "tesi",
+   "sinonimi": [
+    "proposizione",
+    "legge",
+    "principio"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {teorema} di Pitagora.",
+    "Dimostrare un {teorema}.",
+    "Un {teorema} difficile.",
+    "Il {teorema} dell'accusa.",
+    "Enunciare il {teorema}."
+   ],
+   "sbagliate": [
+    "Un teorema è un'idea mai dimostrata.",
+    "Il teorema è un tema.",
+    "Ho bevuto un teorema."
+   ]
+  },
+  {
+   "parola": "allusione",
+   "tipo": "nome",
+   "definizione": "riferimento indiretto",
+   "definizione2": "accenno",
+   "sinonimi": [
+    "accenno",
+    "riferimento",
+    "insinuazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha fatto un'{allusione} al passato.",
+    "Un'{allusione} offensiva.",
+    "Capire l'{allusione}.",
+    "Piena di {allusioni}.",
+    "Una sottile {allusione}."
+   ],
+   "sbagliate": [
+    "Un'allusione è dire le cose in modo diretto e chiaro.",
+    "L'allusione è un'illusione.",
+    "Ho mangiato un'allusione."
+   ]
+  },
+  {
+   "parola": "vaghezza",
+   "tipo": "nome",
+   "definizione": "mancanza di precisione",
+   "definizione2": "indeterminatezza",
+   "sinonimi": [
+    "indeterminatezza",
+    "imprecisione",
+    "genericità"
+   ],
+   "contrari": [
+    "precisione"
+   ],
+   "frasi": [
+    "La {vaghezza} della risposta.",
+    "Con {vaghezza}.",
+    "La {vaghezza} del contratto.",
+    "Evitare la {vaghezza}.",
+    "Una certa {vaghezza}."
+   ],
+   "sbagliate": [
+    "La vaghezza della sua risposta: precisa al millimetro.",
+    "La vaghezza è una vacca.",
+    "Ho bevuto la vaghezza."
+   ]
+  },
+  {
+   "parola": "chiarimento",
+   "tipo": "nome",
+   "definizione": "spiegazione che rende chiaro",
+   "definizione2": "precisazione",
+   "sinonimi": [
+    "spiegazione",
+    "precisazione",
+    "delucidazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Chiedere un {chiarimento}.",
+    "Un {chiarimento} necessario.",
+    "Dopo il {chiarimento} sono tornati amici.",
+    "Per ogni {chiarimento}, scrivete.",
+    "Un {chiarimento} utile."
+   ],
+   "sbagliate": [
+    "Il chiarimento ha reso tutto più confuso.",
+    "Il chiarimento è una candeggina.",
+    "Ho mangiato un chiarimento."
+   ]
+  },
+  {
+   "parola": "consenso",
+   "tipo": "nome",
+   "definizione": "accordo, approvazione",
+   "definizione2": "permesso",
+   "sinonimi": [
+    "approvazione",
+    "accordo",
+    "assenso"
+   ],
+   "contrari": [
+    "dissenso"
+   ],
+   "frasi": [
+    "Il {consenso} informato.",
+    "Un ampio {consenso}.",
+    "Dare il {consenso}.",
+    "Senza il tuo {consenso}.",
+    "Il {consenso} degli esperti."
+   ],
+   "sbagliate": [
+    "C'è un ampio consenso: tutti sono contrari.",
+    "Il consenso è un senso.",
+    "Ho bevuto un consenso."
+   ]
+  },
+  {
+   "parola": "contesto",
+   "tipo": "nome",
+   "definizione": "situazione in cui si trova una cosa",
+   "definizione2": "ambiente",
+   "sinonimi": [
+    "ambiente",
+    "situazione",
+    "quadro"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {contesto} storico.",
+    "Una frase fuori {contesto}.",
+    "Dipende dal {contesto}.",
+    "Il {contesto} sociale.",
+    "Capire il {contesto}."
+   ],
+   "sbagliate": [
+    "Il contesto è la parola stessa, senza niente intorno.",
+    "Il contesto è un cesto.",
+    "Ho mangiato un contesto."
+   ]
+  },
+  {
+   "parola": "dibattito",
+   "tipo": "nome",
+   "definizione": "discussione tra persone con idee diverse",
+   "definizione2": "confronto",
+   "sinonimi": [
+    "discussione",
+    "confronto",
+    "disputa"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il {dibattito} natura-cultura.",
+    "Un {dibattito} in tv.",
+    "Aprire il {dibattito}.",
+    "Un {dibattito} acceso.",
+    "Il {dibattito} è ancora aperto."
+   ],
+   "sbagliate": [
+    "Un dibattito tra persone che la pensano tutte allo stesso modo e non parlano.",
+    "Il dibattito è il battito del cuore.",
+    "Ho bevuto un dibattito."
+   ]
+  },
+  {
+   "parola": "discernimento",
+   "tipo": "nome",
+   "definizione": "capacità di distinguere e giudicare",
+   "definizione2": "giudizio",
+   "sinonimi": [
+    "giudizio",
+    "criterio",
+    "saggezza"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Agire con {discernimento}.",
+    "L'età del {discernimento}.",
+    "Il {discernimento} tra bene e male.",
+    "Usare il {discernimento}.",
+    "Manca di {discernimento}."
+   ],
+   "sbagliate": [
+    "Ha agito con discernimento: senza pensare né distinguere niente.",
+    "Il discernimento è un discorso.",
+    "Ho mangiato il discernimento."
+   ]
+  },
+  {
+   "parola": "disputa",
+   "tipo": "nome",
+   "definizione": "discussione accesa, lite",
+   "definizione2": "contesa",
+   "sinonimi": [
+    "lite",
+    "controversia",
+    "contesa"
+   ],
+   "contrari": [
+    "accordo"
+   ],
+   "frasi": [
+    "Una {disputa} legale.",
+    "La {disputa} per l'eredità.",
+    "Una {disputa} filosofica.",
+    "Risolvere la {disputa}.",
+    "Una lunga {disputa}."
+   ],
+   "sbagliate": [
+    "Una disputa tra amici sempre d'accordo e sereni.",
+    "La disputa è una tazza.",
+    "Ho bevuto una disputa."
+   ]
+  },
+  {
+   "parola": "divergenza",
+   "tipo": "nome",
+   "definizione": "differenza di opinioni",
+   "definizione2": "allontanamento",
+   "sinonimi": [
+    "differenza",
+    "contrasto",
+    "disaccordo"
+   ],
+   "contrari": [
+    "convergenza",
+    "accordo"
+   ],
+   "frasi": [
+    "Una {divergenza} di opinioni.",
+    "Le {divergenze} tra i due partiti.",
+    "Superare le {divergenze}.",
+    "Una piccola {divergenza}.",
+    "Nonostante le {divergenze}."
+   ],
+   "sbagliate": [
+    "Una divergenza di opinioni: la pensano esattamente allo stesso modo.",
+    "La divergenza è un'emergenza.",
+    "Ho mangiato una divergenza."
+   ]
+  },
+  {
+   "parola": "enfasi",
+   "tipo": "nome",
+   "definizione": "forza nel parlare per dare importanza",
+   "definizione2": "rilievo",
+   "sinonimi": [
+    "risalto",
+    "rilievo",
+    "forza"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Ha parlato con {enfasi}.",
+    "Porre l'{enfasi} su un punto.",
+    "Senza {enfasi}.",
+    "Un'{enfasi} eccessiva.",
+    "L'{enfasi} sulla prevenzione."
+   ],
+   "sbagliate": [
+    "Ha parlato con enfasi, piatto e senza alcuna espressione.",
+    "L'enfasi è un enfisema.",
+    "Ho bevuto un'enfasi."
+   ]
+  },
+  {
+   "parola": "interpretazione",
+   "tipo": "nome",
+   "definizione": "modo di capire o spiegare qualcosa",
+   "definizione2": "lettura",
+   "sinonimi": [
+    "lettura",
+    "spiegazione",
+    "chiave"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'{interpretazione} dei sogni.",
+    "Un'{interpretazione} diversa.",
+    "L'{interpretazione} di un attore.",
+    "Una libera {interpretazione}.",
+    "Dare un'{interpretazione}."
+   ],
+   "sbagliate": [
+    "Un'interpretazione è copiare un testo senza capirlo né spiegarlo.",
+    "L'interpretazione è un interprete.",
+    "Ho bevuto un'interpretazione."
+   ]
+  },
+  {
+   "parola": "precisazione",
+   "tipo": "nome",
+   "definizione": "spiegazione più precisa",
+   "definizione2": "chiarimento",
+   "sinonimi": [
+    "chiarimento",
+    "puntualizzazione",
+    "specificazione"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una {precisazione} importante.",
+    "Faccio una {precisazione}.",
+    "Senza {precisazioni}.",
+    "La {precisazione} del giornale.",
+    "Una {precisazione} necessaria."
+   ],
+   "sbagliate": [
+    "Una precisazione che rende tutto più vago e confuso.",
+    "La precisazione è un orologio.",
+    "Ho bevuto una precisazione."
+   ]
+  },
+  {
+   "parola": "preambolo",
+   "tipo": "nome",
+   "definizione": "introduzione prima di un discorso",
+   "definizione2": "premessa",
+   "sinonimi": [
+    "premessa",
+    "introduzione",
+    "prefazione"
+   ],
+   "contrari": [
+    "conclusione"
+   ],
+   "frasi": [
+    "Senza tanti {preamboli}.",
+    "Un lungo {preambolo}.",
+    "Il {preambolo} della costituzione.",
+    "Dopo un breve {preambolo}.",
+    "Fare un {preambolo}."
+   ],
+   "sbagliate": [
+    "Il preambolo è la conclusione finale del discorso.",
+    "Il preambolo è un'ambulanza.",
+    "Ho mangiato un preambolo."
+   ]
+  },
+  {
+   "parola": "sfumatura",
+   "tipo": "nome",
+   "definizione": "piccola differenza di colore o di significato",
+   "definizione2": "dettaglio",
+   "sinonimi": [
+    "gradazione",
+    "tono",
+    "nuance"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una {sfumatura} di blu.",
+    "Le {sfumature} del significato.",
+    "Cogliere le {sfumature}.",
+    "Una {sfumatura} ironica.",
+    "Senza {sfumature}."
+   ],
+   "sbagliate": [
+    "Una sfumatura è una differenza enorme e netta.",
+    "La sfumatura è il fumo.",
+    "Ho bevuto una sfumatura."
+   ]
+  },
+  {
+   "parola": "sottinteso",
+   "tipo": "nome",
+   "definizione": "cosa non detta ma capita",
+   "definizione2": "implicito",
+   "sinonimi": [
+    "implicito",
+    "allusione",
+    "non detto"
+   ],
+   "contrari": [
+    "esplicito"
+   ],
+   "frasi": [
+    "Un {sottinteso} chiaro.",
+    "Parlare per {sottintesi}.",
+    "Senza {sottintesi}.",
+    "Un {sottinteso} offensivo.",
+    "Il {sottinteso} era evidente."
+   ],
+   "sbagliate": [
+    "Un sottinteso è una cosa detta chiaramente con tutte le parole.",
+    "Il sottinteso è un sottopassaggio.",
+    "Ho mangiato un sottinteso."
+   ]
+  },
+  {
+   "parola": "approssimazione",
+   "tipo": "nome",
+   "definizione": "valore vicino ma non esatto",
+   "definizione2": "imprecisione",
+   "sinonimi": [
+    "stima",
+    "imprecisione",
+    "arrotondamento"
+   ],
+   "contrari": [
+    "precisione"
+   ],
+   "frasi": [
+    "Un'{approssimazione} per difetto.",
+    "Con buona {approssimazione}.",
+    "Una grossolana {approssimazione}.",
+    "Lavorare con {approssimazione}.",
+    "Un'{approssimazione} accettabile."
+   ],
+   "sbagliate": [
+    "Un'approssimazione è il valore esatto al millesimo.",
+    "L'approssimazione è un'approvazione.",
+    "Ho bevuto un'approssimazione."
+   ]
+  },
+  {
+   "parola": "punto di vista",
+   "tipo": "espressione",
+   "definizione": "modo personale di vedere le cose",
+   "definizione2": "opinione",
+   "sinonimi": [
+    "opinione",
+    "prospettiva",
+    "parere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Dal mio {punto di vista}...",
+    "Un {punto di vista} diverso.",
+    "Rispetto il tuo {punto di vista}.",
+    "Cambiare {punto di vista}.",
+    "Il {punto di vista} del bambino."
+   ],
+   "sbagliate": [
+    "Il punto di vista è un puntino sul quaderno.",
+    "Ho mangiato un punto di vista.",
+    "Il punto di vista è la vista di un punto in cielo."
+   ]
+  },
+  {
+   "parola": "ragionevolezza",
+   "tipo": "nome",
+   "definizione": "qualità di chi è ragionevole",
+   "definizione2": "buon senso",
+   "sinonimi": [
+    "buon senso",
+    "equilibrio",
+    "sensatezza"
+   ],
+   "contrari": [
+    "irragionevolezza"
+   ],
+   "frasi": [
+    "Con {ragionevolezza}.",
+    "La {ragionevolezza} della proposta.",
+    "Un po' di {ragionevolezza}.",
+    "Fare appello alla {ragionevolezza}.",
+    "La {ragionevolezza} di un prezzo."
+   ],
+   "sbagliate": [
+    "Con ragionevolezza ha fatto una scelta assurda e insensata.",
+    "La ragionevolezza è una ragnatela.",
+    "Ho bevuto la ragionevolezza."
+   ]
+  }
+ ]
+}

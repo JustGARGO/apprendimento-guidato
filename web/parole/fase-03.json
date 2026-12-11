@@ -1,0 +1,1349 @@
+{
+ "fase": 3,
+ "titolo": "Parole da libro 3 – aggettivi per giudicare",
+ "parole": [
+  {
+   "parola": "esplicito",
+   "tipo": "aggettivo",
+   "definizione": "detto chiaramente, senza giri di parole",
+   "definizione2": "che non lascia dubbi",
+   "sinonimi": [
+    "chiaro",
+    "diretto",
+    "evidente"
+   ],
+   "contrari": [
+    "implicito",
+    "sottinteso"
+   ],
+   "frasi": [
+    "Il regolamento è {esplicito}: niente telefoni durante l'esame.",
+    "Mi ha fatto una richiesta {esplicita}.",
+    "Il divieto è scritto in modo {esplicito} sul cartello.",
+    "Sii più {esplicito}: che cosa vuoi dire?",
+    "Non c'era un ordine {esplicito}, ma tutti avevano capito."
+   ],
+   "sbagliate": [
+    "Il suo messaggio era esplicito: nessuno ha capito che cosa volesse.",
+    "Ho fatto una richiesta esplicita, senza dire niente.",
+    "Il cartello è esplicito, ma è scritto in un codice segreto."
+   ]
+  },
+  {
+   "parola": "implicito",
+   "tipo": "aggettivo",
+   "definizione": "non detto, ma che si capisce",
+   "definizione2": "contenuto dentro un discorso senza essere scritto",
+   "sinonimi": [
+    "sottinteso",
+    "tacito",
+    "nascosto"
+   ],
+   "contrari": [
+    "esplicito"
+   ],
+   "frasi": [
+    "Nel suo silenzio c'era un rimprovero {implicito}.",
+    "È {implicito} che chi arriva tardi aspetta fuori.",
+    "La domanda conteneva una critica {implicita}.",
+    "Esiste una memoria {implicita}, che usiamo senza accorgercene.",
+    "C'era un accordo {implicito} tra di loro."
+   ],
+   "sbagliate": [
+    "Ha detto chiaramente e ad alta voce una critica implicita.",
+    "Ho scritto in modo implicito, a lettere maiuscole, il mio nome.",
+    "La regola implicita è scritta grande sul cartello all'ingresso."
+   ]
+  },
+  {
+   "parola": "ambivalente",
+   "tipo": "aggettivo",
+   "definizione": "che ha due lati opposti insieme",
+   "definizione2": "che prova due sentimenti contrari nello stesso momento",
+   "sinonimi": [
+    "contraddittorio",
+    "doppio",
+    "incerto"
+   ],
+   "contrari": [
+    "univoco",
+    "netto"
+   ],
+   "frasi": [
+    "Provo sentimenti {ambivalenti}: sono felice ma ho paura.",
+    "Il risultato è {ambivalente}: ci sono pro e contro.",
+    "Ha un rapporto {ambivalente} con il suo lavoro.",
+    "La sua reazione è stata {ambivalente}.",
+    "Internet ha effetti {ambivalenti} sui ragazzi."
+   ],
+   "sbagliate": [
+    "Questa giacca è ambivalente: costa solo dieci euro.",
+    "Il treno era ambivalente e quindi è arrivato puntuale.",
+    "Ho annaffiato il basilico perché era ambivalente."
+   ]
+  },
+  {
+   "parola": "arbitrario",
+   "tipo": "aggettivo",
+   "definizione": "deciso a caso o per capriccio, senza una regola",
+   "definizione2": "fatto senza ragioni valide",
+   "sinonimi": [
+    "casuale",
+    "ingiustificato",
+    "soggettivo"
+   ],
+   "contrari": [
+    "motivato",
+    "giustificato"
+   ],
+   "frasi": [
+    "La scelta dei vincitori è sembrata {arbitraria}.",
+    "È una decisione {arbitraria}: non c'è nessun motivo.",
+    "L'ordine dei capitoli è {arbitrario}.",
+    "Il divieto è stato giudicato {arbitrario} dal giudice.",
+    "Non dare voti {arbitrari}: segui la griglia."
+   ],
+   "sbagliate": [
+    "Il calciatore è arbitrario: fischia i falli durante la partita.",
+    "Ho seguito la ricetta in modo arbitrario, grammo per grammo, come c'era scritto.",
+    "Il sole è arbitrario perché sorge sempre a est."
+   ]
+  },
+  {
+   "parola": "attendibile",
+   "tipo": "aggettivo",
+   "definizione": "di cui ci si può fidare",
+   "definizione2": "credibile, probabilmente vero",
+   "sinonimi": [
+    "affidabile",
+    "credibile",
+    "sicuro"
+   ],
+   "contrari": [
+    "inattendibile",
+    "dubbio"
+   ],
+   "frasi": [
+    "Questa notizia viene da una fonte {attendibile}.",
+    "Il test è {attendibile} solo se fatto bene.",
+    "Il testimone non è sembrato {attendibile}.",
+    "Cerca dati {attendibili}, non voci da internet.",
+    "Le previsioni del tempo sono {attendibili} per tre giorni."
+   ],
+   "sbagliate": [
+    "Sono attendibile alla fermata da mezz'ora: il bus non arriva.",
+    "Il panino è attendibile: puoi mangiarlo subito.",
+    "La televisione è attendibile, quindi la spengo."
+   ]
+  },
+  {
+   "parola": "autorevole",
+   "tipo": "aggettivo",
+   "definizione": "che ha autorità e viene rispettato",
+   "definizione2": "considerato esperto e credibile",
+   "sinonimi": [
+    "stimato",
+    "prestigioso",
+    "competente"
+   ],
+   "contrari": [
+    "screditato"
+   ],
+   "frasi": [
+    "È un medico {autorevole} nel suo campo.",
+    "La notizia è stata confermata da fonti {autorevoli}.",
+    "Un buon insegnante è {autorevole}, non autoritario.",
+    "Ha parlato con tono {autorevole}.",
+    "È una rivista scientifica molto {autorevole}."
+   ],
+   "sbagliate": [
+    "Ho noleggiato un'auto autorevole per andare al mare.",
+    "Il bambino di due anni è molto autorevole: tutti gli esperti lo ascoltano.",
+    "Questo yogurt è autorevole perché scade domani."
+   ]
+  },
+  {
+   "parola": "controverso",
+   "tipo": "aggettivo",
+   "definizione": "su cui le persone non sono d'accordo",
+   "definizione2": "che fa discutere",
+   "sinonimi": [
+    "discusso",
+    "dibattuto",
+    "polemico"
+   ],
+   "contrari": [
+    "indiscusso",
+    "condiviso"
+   ],
+   "frasi": [
+    "La psicoanalisi è una teoria {controversa}.",
+    "È una legge molto {controversa}.",
+    "Il film affronta un tema {controverso}.",
+    "La decisione dell'arbitro è stata {controversa}.",
+    "Il personaggio è {controverso}: c'è chi lo ama e chi lo odia."
+   ],
+   "sbagliate": [
+    "Ho girato il materasso al controverso.",
+    "Tutti sono d'accordo, quindi la questione è molto controversa.",
+    "Il fiume scorre controverso, cioè dal mare verso la montagna."
+   ]
+  },
+  {
+   "parola": "cruciale",
+   "tipo": "aggettivo",
+   "definizione": "molto importante, decisivo",
+   "definizione2": "da cui dipende tutto il resto",
+   "sinonimi": [
+    "decisivo",
+    "fondamentale",
+    "essenziale"
+   ],
+   "contrari": [
+    "secondario",
+    "marginale"
+   ],
+   "frasi": [
+    "Questo è il momento {cruciale} della partita.",
+    "Il 1879 è un anno {cruciale} per la psicologia.",
+    "Il sonno è {cruciale} per la memoria.",
+    "La prima impressione è {cruciale} in un colloquio.",
+    "Hai fatto una domanda {cruciale}."
+   ],
+   "sbagliate": [
+    "Ho fatto un cruciale con le dita per incrociarle.",
+    "Il dettaglio è cruciale, quindi possiamo ignorarlo.",
+    "La strada è cruciale perché ha la forma di una croce."
+   ]
+  },
+  {
+   "parola": "esiguo",
+   "tipo": "aggettivo",
+   "definizione": "molto piccolo, scarso",
+   "definizione2": "in quantità minima",
+   "sinonimi": [
+    "scarso",
+    "piccolo",
+    "limitato"
+   ],
+   "contrari": [
+    "abbondante",
+    "ingente"
+   ],
+   "frasi": [
+    "Il numero dei partecipanti era {esiguo}.",
+    "Ha uno stipendio {esiguo}.",
+    "La differenza tra i due risultati è {esigua}.",
+    "Abbiamo un budget {esiguo}.",
+    "Solo una parte {esigua} degli studenti ha superato l'esame."
+   ],
+   "sbagliate": [
+    "Il numero di invitati era esiguo: duemila persone.",
+    "Ha un patrimonio esiguo: tre ville e due yacht.",
+    "La sala era esigua di gente: non c'era un posto libero."
+   ]
+  },
+  {
+   "parola": "palese",
+   "tipo": "aggettivo",
+   "definizione": "chiaro, evidente a tutti",
+   "definizione2": "che si vede subito",
+   "sinonimi": [
+    "evidente",
+    "chiaro",
+    "ovvio"
+   ],
+   "contrari": [
+    "nascosto",
+    "dubbio"
+   ],
+   "frasi": [
+    "Era {palese} che non aveva studiato.",
+    "Il suo imbarazzo era {palese}.",
+    "C'è un errore {palese} nel calcolo.",
+    "La verità è {palese}: ha mentito.",
+    "Il problema è {palese} a tutti tranne che a lui."
+   ],
+   "sbagliate": [
+    "Il ladro si è nascosto in modo palese, nessuno l'ha trovato.",
+    "È un segreto palese: non lo sa nessuno.",
+    "Ho cercato il palese in cantina tutto il giorno."
+   ]
+  },
+  {
+   "parola": "sporadico",
+   "tipo": "aggettivo",
+   "definizione": "che capita ogni tanto, raramente",
+   "definizione2": "isolato, non regolare",
+   "sinonimi": [
+    "occasionale",
+    "raro",
+    "saltuario"
+   ],
+   "contrari": [
+    "frequente",
+    "costante"
+   ],
+   "frasi": [
+    "Ci sono stati casi {sporadici} di influenza.",
+    "I nostri incontri sono diventati {sporadici}.",
+    "Fa solo lavori {sporadici}.",
+    "Domani sono previste piogge {sporadiche}.",
+    "Il dolore è {sporadico}: viene e va."
+   ],
+   "sbagliate": [
+    "Respiro in modo sporadico, una volta alla settimana.",
+    "Il sole sorge in modo sporadico: solo qualche giorno.",
+    "Vado in bagno ogni ora in modo sporadico, regolarissimo."
+   ]
+  },
+  {
+   "parola": "effimero",
+   "tipo": "aggettivo",
+   "definizione": "che dura poco",
+   "definizione2": "passeggero, che finisce presto",
+   "sinonimi": [
+    "passeggero",
+    "breve",
+    "fugace"
+   ],
+   "contrari": [
+    "duraturo",
+    "eterno"
+   ],
+   "frasi": [
+    "La fama sui social è spesso {effimera}.",
+    "Fu un successo {effimero}: dopo un mese nessuno se lo ricordava.",
+    "La bellezza dei fiori è {effimera}.",
+    "È stata una gioia {effimera}.",
+    "Le mode sono {effimere}."
+   ],
+   "sbagliate": [
+    "Le piramidi sono effimere: sono lì da migliaia di anni.",
+    "Il nostro matrimonio è stato effimero: siamo sposati da cinquant'anni.",
+    "Il diamante è la pietra più effimera che esista."
+   ]
+  },
+  {
+   "parola": "pragmatico",
+   "tipo": "aggettivo",
+   "definizione": "pratico, concreto",
+   "definizione2": "che bada ai fatti e ai risultati più che alle idee",
+   "sinonimi": [
+    "pratico",
+    "concreto",
+    "realista"
+   ],
+   "contrari": [
+    "idealista",
+    "teorico"
+   ],
+   "frasi": [
+    "È una persona {pragmatica}: trova sempre una soluzione.",
+    "Serve un approccio {pragmatico} al problema.",
+    "Il capo ha preso una decisione {pragmatica}.",
+    "Sii {pragmatico}: che cosa possiamo fare oggi?",
+    "Ha un modo {pragmatico} di studiare: solo quello che serve."
+   ],
+   "sbagliate": [
+    "È molto pragmatico: passa le giornate a sognare e non conclude niente.",
+    "Il cielo è pragmatico stasera, pieno di stelle.",
+    "Ho cucinato un risotto pragmatico allo zafferano."
+   ]
+  },
+  {
+   "parola": "eclatante",
+   "tipo": "aggettivo",
+   "definizione": "che si nota moltissimo",
+   "definizione2": "clamoroso, che fa scalpore",
+   "sinonimi": [
+    "clamoroso",
+    "evidente",
+    "vistoso"
+   ],
+   "contrari": [
+    "discreto",
+    "nascosto"
+   ],
+   "frasi": [
+    "È stato un errore {eclatante}.",
+    "Il caso più {eclatante} è quello del piccolo Albert.",
+    "La squadra ha ottenuto una vittoria {eclatante}.",
+    "Ha fatto un gesto {eclatante} di protesta.",
+    "La differenza è {eclatante}."
+   ],
+   "sbagliate": [
+    "Un errore eclatante è un errore che nessuno nota.",
+    "Il gatto si è mosso in modo eclatante, senza fare il minimo rumore.",
+    "Ha parlato a voce così eclatante che nessuno l'ha sentita."
+   ]
+  },
+  {
+   "parola": "inopportuno",
+   "tipo": "aggettivo",
+   "definizione": "non adatto, nel momento sbagliato",
+   "definizione2": "che crea imbarazzo",
+   "sinonimi": [
+    "sconveniente",
+    "fuori luogo",
+    "inadatto"
+   ],
+   "contrari": [
+    "opportuno",
+    "adatto"
+   ],
+   "frasi": [
+    "La sua battuta al funerale è stata {inopportuna}.",
+    "Mi è sembrata una domanda {inopportuna}.",
+    "Hai chiamato in un momento {inopportuno}.",
+    "È {inopportuno} parlare al telefono in biblioteca.",
+    "Scusa il commento {inopportuno}."
+   ],
+   "sbagliate": [
+    "Il tuo aiuto è stato inopportuno: senza di te non ce l'avrei fatta.",
+    "È stato inopportuno arrivare puntuale al colloquio.",
+    "Il medico ha dato un consiglio inopportuno che ha guarito tutti."
+   ]
+  },
+  {
+   "parola": "intrinseco",
+   "tipo": "aggettivo",
+   "definizione": "che fa parte della natura stessa di una cosa",
+   "definizione2": "interno, essenziale",
+   "sinonimi": [
+    "proprio",
+    "essenziale",
+    "interno"
+   ],
+   "contrari": [
+    "estrinseco",
+    "esterno"
+   ],
+   "frasi": [
+    "Il rischio è {intrinseco} in ogni investimento.",
+    "Studia per motivazione {intrinseca}: le piace imparare.",
+    "Il valore {intrinseco} dell'oro non cambia.",
+    "La curiosità è {intrinseca} nei bambini.",
+    "È un limite {intrinseco} del metodo."
+   ],
+   "sbagliate": [
+    "Ho messo il cappotto intrinseco perché fa freddo fuori.",
+    "Il valore intrinseco di questa banconota è la sua carta da regalo.",
+    "Ho intrinseco il filo nell'ago."
+   ]
+  },
+  {
+   "parola": "precipuo",
+   "tipo": "aggettivo",
+   "definizione": "principale, più importante",
+   "definizione2": "che viene prima di tutto",
+   "sinonimi": [
+    "principale",
+    "fondamentale",
+    "essenziale"
+   ],
+   "contrari": [
+    "secondario"
+   ],
+   "frasi": [
+    "Lo scopo {precipuo} della legge è proteggere i bambini.",
+    "Il compito {precipuo} della scuola è educare.",
+    "La caratteristica {precipua} della Gestalt è l'attenzione all'insieme.",
+    "Il suo interesse {precipuo} è la ricerca.",
+    "L'obiettivo {precipuo} del corso è imparare a ragionare."
+   ],
+   "sbagliate": [
+    "Il vaso è caduto in modo precipuo giù dalle scale.",
+    "Il dettaglio precipuo è quello meno importante.",
+    "Il cane è precipuo dal balcone."
+   ]
+  },
+  {
+   "parola": "lampante",
+   "tipo": "aggettivo",
+   "definizione": "chiarissimo, evidentissimo",
+   "definizione2": "che si capisce subito",
+   "sinonimi": [
+    "evidente",
+    "palese",
+    "ovvio"
+   ],
+   "contrari": [
+    "oscuro",
+    "dubbio"
+   ],
+   "frasi": [
+    "È un esempio {lampante} di condizionamento.",
+    "La verità era {lampante}.",
+    "Il suo talento è {lampante}.",
+    "È {lampante} che hai ragione tu.",
+    "Un errore così {lampante} non dovevi farlo."
+   ],
+   "sbagliate": [
+    "La verità era lampante: nessuno l'ha capita.",
+    "Ho acceso la lampante sul comodino.",
+    "Il suo talento è lampante, ma nascosto a tutti."
+   ]
+  },
+  {
+   "parola": "marginale",
+   "tipo": "aggettivo",
+   "definizione": "poco importante, secondario",
+   "definizione2": "che sta ai margini, ai lati",
+   "sinonimi": [
+    "secondario",
+    "trascurabile",
+    "periferico"
+   ],
+   "contrari": [
+    "centrale",
+    "fondamentale"
+   ],
+   "frasi": [
+    "È un dettaglio {marginale}: concentrati sul resto.",
+    "Ha avuto un ruolo {marginale} nella storia.",
+    "Per il primo cognitivismo il cervello era {marginale}.",
+    "È una questione {marginale}.",
+    "Vivono in una zona {marginale} della città."
+   ],
+   "sbagliate": [
+    "Il protagonista ha un ruolo marginale: è in tutte le scene.",
+    "Ho scritto il tema tutto marginale, sul bordo del foglio, perché era bello.",
+    "La cosa marginale della lezione è il suo argomento principale."
+   ]
+  },
+  {
+   "parola": "irrilevante",
+   "tipo": "aggettivo",
+   "definizione": "senza importanza",
+   "definizione2": "che non cambia niente",
+   "sinonimi": [
+    "insignificante",
+    "trascurabile",
+    "marginale"
+   ],
+   "contrari": [
+    "rilevante",
+    "importante"
+   ],
+   "frasi": [
+    "Il colore della penna è {irrilevante}.",
+    "Per l'esame è {irrilevante} sapere le date esatte.",
+    "La differenza di prezzo è {irrilevante}.",
+    "Ha fatto una domanda {irrilevante}.",
+    "Che sia lunedì o martedì è {irrilevante}."
+   ],
+   "sbagliate": [
+    "Il cuore è irrilevante per vivere.",
+    "La data dell'esame è irrilevante: puoi presentarti quando vuoi.",
+    "Ho scalato l'irrilevante montagna in un'ora."
+   ]
+  },
+  {
+   "parola": "preponderante",
+   "tipo": "aggettivo",
+   "definizione": "che pesa di più, che prevale",
+   "definizione2": "più forte o più numeroso degli altri",
+   "sinonimi": [
+    "prevalente",
+    "dominante",
+    "maggiore"
+   ],
+   "contrari": [
+    "minoritario",
+    "secondario"
+   ],
+   "frasi": [
+    "L'ambiente ha un ruolo {preponderante} per Watson.",
+    "La parte {preponderante} del voto è lo scritto.",
+    "Il colore {preponderante} del quadro è il blu.",
+    "C'è una presenza {preponderante} di giovani.",
+    "Il fattore {preponderante} è il prezzo."
+   ],
+   "sbagliate": [
+    "Il colore preponderante è il blu: c'è un solo puntino blu.",
+    "Ha vinto con un voto preponderante: uno su cento.",
+    "La squadra preponderante ha perso tutte le partite."
+   ]
+  },
+  {
+   "parola": "sostanziale",
+   "tipo": "aggettivo",
+   "definizione": "che riguarda la parte essenziale",
+   "definizione2": "importante, notevole",
+   "sinonimi": [
+    "essenziale",
+    "fondamentale",
+    "notevole"
+   ],
+   "contrari": [
+    "formale",
+    "marginale"
+   ],
+   "frasi": [
+    "C'è una differenza {sostanziale} tra le due teorie.",
+    "Ha fatto progressi {sostanziali}.",
+    "Il contratto ha subito modifiche {sostanziali}.",
+    "In {sostanziale} accordo, hanno firmato.",
+    "È un cambiamento {sostanziale}, non solo di forma."
+   ],
+   "sbagliate": [
+    "Non è cambiato niente: c'è una differenza sostanziale.",
+    "Ho mangiato un pranzo sostanziale fatto di un chicco d'uva.",
+    "Questo è solo un dettaglio sostanziale, cioè inutile."
+   ]
+  },
+  {
+   "parola": "superfluo",
+   "tipo": "aggettivo",
+   "definizione": "non necessario, in più",
+   "definizione2": "che si può togliere senza danno",
+   "sinonimi": [
+    "inutile",
+    "eccessivo",
+    "non necessario"
+   ],
+   "contrari": [
+    "necessario",
+    "indispensabile"
+   ],
+   "frasi": [
+    "Togli le parole {superflue} dal riassunto.",
+    "È {superfluo} dire che sono d'accordo.",
+    "Non fare spese {superflue} questo mese.",
+    "Ogni commento è {superfluo}.",
+    "Nel bagaglio a mano porta niente di {superfluo}."
+   ],
+   "sbagliate": [
+    "L'acqua è superflua per vivere.",
+    "Il cuore è un organo superfluo.",
+    "Ho fatto un superfluo sul lago con la barca a vela."
+   ]
+  },
+  {
+   "parola": "tangibile",
+   "tipo": "aggettivo",
+   "definizione": "che si può toccare",
+   "definizione2": "concreto, che si vede davvero",
+   "sinonimi": [
+    "concreto",
+    "reale",
+    "evidente"
+   ],
+   "contrari": [
+    "astratto",
+    "intangibile"
+   ],
+   "frasi": [
+    "Dopo un mese di studio vedo risultati {tangibili}.",
+    "Servono prove {tangibili}.",
+    "La tensione in sala era {tangibile}.",
+    "Il premio è un segno {tangibile} di riconoscimento.",
+    "I miglioramenti sono {tangibili}."
+   ],
+   "sbagliate": [
+    "Il vento è tangibile: si vede benissimo.",
+    "I sogni sono tangibili: si possono toccare.",
+    "Ho tangibile la porta con il martello."
+   ]
+  },
+  {
+   "parola": "trascurabile",
+   "tipo": "aggettivo",
+   "definizione": "così piccolo che si può non considerare",
+   "definizione2": "poco importante",
+   "sinonimi": [
+    "irrilevante",
+    "minimo",
+    "insignificante"
+   ],
+   "contrari": [
+    "notevole",
+    "importante"
+   ],
+   "frasi": [
+    "L'errore è {trascurabile}.",
+    "La spesa è {trascurabile} rispetto al vantaggio.",
+    "C'è un ritardo {trascurabile} di due minuti.",
+    "Il rischio è {trascurabile}.",
+    "Non è un dettaglio {trascurabile}."
+   ],
+   "sbagliate": [
+    "Ho vinto un premio trascurabile: un milione di euro.",
+    "Il terremoto ha fatto danni trascurabili: la città è distrutta.",
+    "È un errore trascurabile: l'aereo è precipitato."
+   ]
+  },
+  {
+   "parola": "univoco",
+   "tipo": "aggettivo",
+   "definizione": "che ha un solo significato",
+   "definizione2": "chiaro, che non si può interpretare in più modi",
+   "sinonimi": [
+    "chiaro",
+    "preciso",
+    "inequivocabile"
+   ],
+   "contrari": [
+    "ambiguo",
+    "equivoco"
+   ],
+   "frasi": [
+    "Serve una definizione {univoca}.",
+    "I risultati non sono {univoci}.",
+    "La risposta del test deve essere {univoca}.",
+    "Non c'è una spiegazione {univoca} del fenomeno.",
+    "Il segnale è {univoco}: fermarsi."
+   ],
+   "sbagliate": [
+    "La parola ha un significato univoco: ne ha venti diversi.",
+    "Questo è un univoco cavallo con un corno.",
+    "La risposta è univoca: va bene sia sì sia no."
+   ]
+  },
+  {
+   "parola": "plausibile",
+   "tipo": "aggettivo",
+   "definizione": "che sembra possibile e credibile",
+   "definizione2": "ragionevole, accettabile",
+   "sinonimi": [
+    "credibile",
+    "verosimile",
+    "possibile"
+   ],
+   "contrari": [
+    "assurdo",
+    "inverosimile"
+   ],
+   "frasi": [
+    "È una spiegazione {plausibile}.",
+    "Mi ha dato una scusa {plausibile}.",
+    "L'ipotesi è {plausibile}, ma va controllata.",
+    "Non c'è un motivo {plausibile} per quel ritardo.",
+    "È {plausibile} che arrivi stasera."
+   ],
+   "sbagliate": [
+    "La sua scusa era plausibile: un drago gli aveva rubato i compiti.",
+    "È plausibile che il gatto abbia guidato la macchina.",
+    "Ho applaudito in modo plausibile alla fine del concerto."
+   ]
+  },
+  {
+   "parola": "verosimile",
+   "tipo": "aggettivo",
+   "definizione": "che sembra vero",
+   "definizione2": "probabile, simile alla realtà",
+   "sinonimi": [
+    "credibile",
+    "plausibile",
+    "probabile"
+   ],
+   "contrari": [
+    "inverosimile",
+    "assurdo"
+   ],
+   "frasi": [
+    "Il film racconta una storia {verosimile}.",
+    "È {verosimile} che abbia perso il treno.",
+    "Il suo racconto non è molto {verosimile}.",
+    "Il disegno è così {verosimile} che sembra una foto.",
+    "Una scusa più {verosimile}, per favore."
+   ],
+   "sbagliate": [
+    "La storia dell'uomo che vola sbattendo le braccia è verosimile.",
+    "È verosimile che domani piova cioccolato.",
+    "Il quadro è verosimile perché è tutto di colori a caso."
+   ]
+  },
+  {
+   "parola": "opinabile",
+   "tipo": "aggettivo",
+   "definizione": "su cui si possono avere opinioni diverse",
+   "definizione2": "discutibile, non sicuro",
+   "sinonimi": [
+    "discutibile",
+    "contestabile",
+    "incerto"
+   ],
+   "contrari": [
+    "indiscutibile",
+    "certo"
+   ],
+   "frasi": [
+    "La sua scelta è {opinabile}.",
+    "Questa è un'interpretazione {opinabile}.",
+    "Il gusto è {opinabile}.",
+    "È {opinabile} che sia la soluzione migliore.",
+    "Ha preso una decisione molto {opinabile}."
+   ],
+   "sbagliate": [
+    "Che due più due faccia quattro è opinabile.",
+    "È opinabile che l'acqua sia bagnata.",
+    "Ho opinabile la finestra perché faceva caldo."
+   ]
+  },
+  {
+   "parola": "inconfutabile",
+   "tipo": "aggettivo",
+   "definizione": "che non si può dimostrare falso",
+   "definizione2": "certissimo, indiscutibile",
+   "sinonimi": [
+    "indiscutibile",
+    "certo",
+    "innegabile"
+   ],
+   "contrari": [
+    "discutibile",
+    "opinabile"
+   ],
+   "frasi": [
+    "Il video è una prova {inconfutabile}.",
+    "È un fatto {inconfutabile}.",
+    "Ha presentato argomenti {inconfutabili}.",
+    "La sua innocenza è ormai {inconfutabile}.",
+    "Le cifre sono {inconfutabili}."
+   ],
+   "sbagliate": [
+    "La prova è inconfutabile: domani forse scopriremo che è falsa.",
+    "Ho un dubbio inconfutabile, non so cosa pensare.",
+    "Il cuoco ha inconfutabile la torta nel forno."
+   ]
+  },
+  {
+   "parola": "inequivocabile",
+   "tipo": "aggettivo",
+   "definizione": "così chiaro che non si può fraintendere",
+   "definizione2": "che ha un solo significato possibile",
+   "sinonimi": [
+    "chiaro",
+    "evidente",
+    "univoco"
+   ],
+   "contrari": [
+    "ambiguo",
+    "equivoco"
+   ],
+   "frasi": [
+    "Il suo gesto è stato {inequivocabile}: voleva andarsene.",
+    "I risultati sono {inequivocabili}.",
+    "Ci sono segni {inequivocabili} di miglioramento.",
+    "Ha dato una risposta {inequivocabile}: no.",
+    "Il messaggio è {inequivocabile}."
+   ],
+   "sbagliate": [
+    "Il suo sorriso era inequivocabile: poteva voler dire tutto e niente.",
+    "Il cartello è inequivocabile, nessuno capisce che cosa vuol dire.",
+    "Ho mangiato un inequivocabile panino al tonno."
+   ]
+  },
+  {
+   "parola": "ineccepibile",
+   "tipo": "aggettivo",
+   "definizione": "perfetto, senza niente da criticare",
+   "definizione2": "fatto in modo impeccabile",
+   "sinonimi": [
+    "perfetto",
+    "impeccabile",
+    "irreprensibile"
+   ],
+   "contrari": [
+    "criticabile",
+    "difettoso"
+   ],
+   "frasi": [
+    "Il suo comportamento è stato {ineccepibile}.",
+    "Ha fatto un lavoro {ineccepibile}.",
+    "Il metodo è {ineccepibile} dal punto di vista scientifico.",
+    "La sua risposta è {ineccepibile}.",
+    "Ha un curriculum {ineccepibile}."
+   ],
+   "sbagliate": [
+    "Il suo comportamento è stato ineccepibile: ha insultato tutti.",
+    "Il compito era ineccepibile, pieno di errori.",
+    "Ho lavato i piatti in modo ineccepibile, lasciandoli sporchi."
+   ]
+  },
+  {
+   "parola": "imprescindibile",
+   "tipo": "aggettivo",
+   "definizione": "di cui non si può fare a meno",
+   "definizione2": "assolutamente necessario",
+   "sinonimi": [
+    "indispensabile",
+    "necessario",
+    "essenziale"
+   ],
+   "contrari": [
+    "superfluo",
+    "facoltativo"
+   ],
+   "frasi": [
+    "Il libro di testo è {imprescindibile} per l'esame.",
+    "La fiducia è {imprescindibile} in un'amicizia.",
+    "Il passaporto è {imprescindibile} per questo viaggio.",
+    "Fare pratica è {imprescindibile}.",
+    "È una condizione {imprescindibile}."
+   ],
+   "sbagliate": [
+    "Il telefono è imprescindibile per respirare.",
+    "Il cappello è imprescindibile per dormire.",
+    "Ho imprescindibile la bici nel garage."
+   ]
+  },
+  {
+   "parola": "irreversibile",
+   "tipo": "aggettivo",
+   "definizione": "che non si può tornare indietro",
+   "definizione2": "che non si può più annullare",
+   "sinonimi": [
+    "definitivo",
+    "permanente",
+    "irrimediabile"
+   ],
+   "contrari": [
+    "reversibile",
+    "provvisorio"
+   ],
+   "frasi": [
+    "Il danno al cervello è {irreversibile}.",
+    "È una decisione {irreversibile}: pensaci bene.",
+    "Il cambiamento climatico rischia di diventare {irreversibile}.",
+    "Il processo è {irreversibile}.",
+    "Alcuni errori sono {irreversibili}."
+   ],
+   "sbagliate": [
+    "La decisione è irreversibile, quindi domani la cambiamo.",
+    "Ho messo la giacca irreversibile: si può portare anche al rovescio.",
+    "Il danno è irreversibile: basta un cerotto e passa."
+   ]
+  },
+  {
+   "parola": "latente",
+   "tipo": "aggettivo",
+   "definizione": "nascosto, che non si vede ancora",
+   "definizione2": "presente ma non ancora manifesto",
+   "sinonimi": [
+    "nascosto",
+    "occulto",
+    "silenzioso"
+   ],
+   "contrari": [
+    "manifesto",
+    "evidente"
+   ],
+   "frasi": [
+    "Per Tolman c'è un apprendimento {latente}.",
+    "C'era una tensione {latente} tra loro.",
+    "La malattia è rimasta {latente} per anni.",
+    "Ha un talento {latente} che deve scoprire.",
+    "Il conflitto {latente} è esploso all'improvviso."
+   ],
+   "sbagliate": [
+    "La sua rabbia era latente: urlava e rompeva i piatti.",
+    "Il fuoco latente brucia altissimo davanti a tutti.",
+    "Ho comprato una tazza di latte latente."
+   ]
+  },
+  {
+   "parola": "molteplice",
+   "tipo": "aggettivo",
+   "definizione": "fatto di tante parti diverse",
+   "definizione2": "numeroso e vario",
+   "sinonimi": [
+    "vario",
+    "numeroso",
+    "multiplo"
+   ],
+   "contrari": [
+    "unico",
+    "semplice"
+   ],
+   "frasi": [
+    "Le cause del problema sono {molteplici}.",
+    "Ha {molteplici} interessi.",
+    "Il farmaco ha effetti {molteplici}.",
+    "Ci sono {molteplici} modi di risolverlo.",
+    "La mente ha funzioni {molteplici}."
+   ],
+   "sbagliate": [
+    "Il problema ha una causa molteplice: una sola.",
+    "Ho un fratello molteplice: è figlio unico.",
+    "Ho fatto la molteplice per due."
+   ]
+  },
+  {
+   "parola": "mutevole",
+   "tipo": "aggettivo",
+   "definizione": "che cambia spesso",
+   "definizione2": "instabile, variabile",
+   "sinonimi": [
+    "variabile",
+    "instabile",
+    "incostante"
+   ],
+   "contrari": [
+    "stabile",
+    "costante"
+   ],
+   "frasi": [
+    "Il tempo in montagna è {mutevole}.",
+    "Ha un umore {mutevole}.",
+    "Le mode sono {mutevoli}.",
+    "Il mercato del lavoro è {mutevole}.",
+    "È una situazione {mutevole}: tienimi aggiornato."
+   ],
+   "sbagliate": [
+    "Il suo carattere è mutevole: è sempre uguale da trent'anni.",
+    "La montagna è mutevole e cambia forma ogni ora.",
+    "Il mio amico è mutevole: non parla mai."
+   ]
+  },
+  {
+   "parola": "perentorio",
+   "tipo": "aggettivo",
+   "definizione": "deciso, che non ammette discussioni",
+   "definizione2": "obbligatorio, da rispettare senza ritardi",
+   "sinonimi": [
+    "deciso",
+    "categorico",
+    "tassativo"
+   ],
+   "contrari": [
+    "flessibile",
+    "esitante"
+   ],
+   "frasi": [
+    "Il capo ha usato un tono {perentorio}.",
+    "La scadenza è {perentoria}: entro venerdì.",
+    "Mi ha dato un ordine {perentorio}.",
+    "Ha risposto con un no {perentorio}.",
+    "Il termine per l'iscrizione è {perentorio}."
+   ],
+   "sbagliate": [
+    "Ha risposto con un no perentorio: forse sì, forse no, vediamo.",
+    "La scadenza è perentoria, quindi puoi consegnare quando vuoi.",
+    "Ho perentorio il vaso sul tavolo."
+   ]
+  },
+  {
+   "parola": "preliminare",
+   "tipo": "aggettivo",
+   "definizione": "che viene prima, introduttivo",
+   "definizione2": "fatto per preparare qualcosa di più importante",
+   "sinonimi": [
+    "iniziale",
+    "introduttivo",
+    "preparatorio"
+   ],
+   "contrari": [
+    "finale",
+    "conclusivo"
+   ],
+   "frasi": [
+    "Prima dell'esperimento si fa uno studio {preliminare}.",
+    "Questi sono risultati {preliminari}.",
+    "C'è un incontro {preliminare} con i genitori.",
+    "Facciamo una verifica {preliminare}.",
+    "Le analisi {preliminari} sono buone."
+   ],
+   "sbagliate": [
+    "Il preliminare della partita si gioca alla fine.",
+    "Il discorso preliminare è quello di chiusura.",
+    "Ho fatto un esame preliminare dopo la laurea, per finire."
+   ]
+  },
+  {
+   "parola": "prioritario",
+   "tipo": "aggettivo",
+   "definizione": "che viene prima degli altri per importanza",
+   "definizione2": "da fare per primo",
+   "sinonimi": [
+    "principale",
+    "urgente",
+    "primario"
+   ],
+   "contrari": [
+    "secondario"
+   ],
+   "frasi": [
+    "La salute è {prioritaria}.",
+    "Ripassare la lezione 1 è {prioritario}.",
+    "Gli anziani hanno un accesso {prioritario}.",
+    "L'obiettivo {prioritario} è finire in tempo.",
+    "Questa pratica ha carattere {prioritario}."
+   ],
+   "sbagliate": [
+    "La salute è prioritaria: viene dopo tutto il resto.",
+    "Gli anziani hanno l'accesso prioritario: entrano per ultimi.",
+    "Ho prioritario il caffè nella tazza."
+   ]
+  },
+  {
+   "parola": "propedeutico",
+   "tipo": "aggettivo",
+   "definizione": "che prepara a qualcosa di più difficile",
+   "definizione2": "che bisogna fare prima per capire il resto",
+   "sinonimi": [
+    "preparatorio",
+    "introduttivo",
+    "preliminare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Psicologia generale è {propedeutica} agli esami successivi.",
+    "Il corso {propedeutico} dura due settimane.",
+    "Questo capitolo è {propedeutico} al resto del libro.",
+    "Gli esercizi {propedeutici} servono a scaldarsi.",
+    "L'esame di matematica è {propedeutico} a statistica."
+   ],
+   "sbagliate": [
+    "Il corso propedeutico si fa dopo aver finito tutto.",
+    "Questo esame è propedeutico: puoi farlo per ultimo.",
+    "Ho comprato un letto propedeutico per il gatto."
+   ]
+  },
+  {
+   "parola": "rigoroso",
+   "tipo": "aggettivo",
+   "definizione": "molto preciso e severo",
+   "definizione2": "che segue le regole senza eccezioni",
+   "sinonimi": [
+    "preciso",
+    "severo",
+    "scrupoloso"
+   ],
+   "contrari": [
+    "approssimativo",
+    "superficiale"
+   ],
+   "frasi": [
+    "Il comportamentismo usa un metodo {rigoroso}.",
+    "È un professore {rigoroso} ma giusto.",
+    "Serve un controllo {rigoroso} della qualità.",
+    "Segue una dieta {rigorosa}.",
+    "Ha fatto un'analisi {rigorosa} dei dati."
+   ],
+   "sbagliate": [
+    "È un metodo rigoroso: ognuno fa come gli pare.",
+    "Ha studiato in modo rigoroso, leggendo una pagina a caso.",
+    "Il cuoco è rigoroso: mette gli ingredienti a occhio senza mai assaggiare."
+   ]
+  },
+  {
+   "parola": "saliente",
+   "tipo": "aggettivo",
+   "definizione": "più importante, che si nota di più",
+   "definizione2": "fondamentale, centrale",
+   "sinonimi": [
+    "principale",
+    "importante",
+    "essenziale"
+   ],
+   "contrari": [
+    "secondario",
+    "marginale"
+   ],
+   "frasi": [
+    "Riassumi i punti {salienti} della lezione.",
+    "Ecco i momenti {salienti} della partita.",
+    "Il fatto {saliente} è che nessuno sapeva niente.",
+    "Sottolinea solo le frasi {salienti}.",
+    "La caratteristica {saliente} del cognitivismo è lo studio della mente."
+   ],
+   "sbagliate": [
+    "Ho sottolineato le frasi salienti: quelle meno importanti.",
+    "La strada saliente va in discesa.",
+    "Il punto saliente del film è la sigla finale che nessuno guarda."
+   ]
+  },
+  {
+   "parola": "sistematico",
+   "tipo": "aggettivo",
+   "definizione": "fatto con ordine e metodo",
+   "definizione2": "che succede sempre, regolarmente",
+   "sinonimi": [
+    "ordinato",
+    "metodico",
+    "regolare"
+   ],
+   "contrari": [
+    "casuale",
+    "disordinato"
+   ],
+   "frasi": [
+    "Studia in modo {sistematico}: un capitolo al giorno.",
+    "Ci sono errori {sistematici} nelle misure.",
+    "Arriva in ritardo in modo {sistematico}.",
+    "Serve una raccolta {sistematica} dei dati.",
+    "Ha fatto un controllo {sistematico} di tutte le stanze."
+   ],
+   "sbagliate": [
+    "Arriva in ritardo in modo sistematico: è successo una volta sola.",
+    "Ho messo i libri in ordine sistematico, tutti a caso.",
+    "Il sistematico ha riparato il lavandino."
+   ]
+  },
+  {
+   "parola": "subordinato",
+   "tipo": "aggettivo",
+   "definizione": "che dipende da qualcos'altro",
+   "definizione2": "che sta sotto, in una posizione inferiore",
+   "sinonimi": [
+    "dipendente",
+    "sottoposto",
+    "inferiore"
+   ],
+   "contrari": [
+    "indipendente",
+    "superiore"
+   ],
+   "frasi": [
+    "L'iscrizione è {subordinata} al pagamento della tassa.",
+    "È un lavoratore {subordinato}, non autonomo.",
+    "La partenza è {subordinata} al bel tempo.",
+    "Il secondo obiettivo è {subordinato} al primo.",
+    "Una frase {subordinata} dipende dalla principale."
+   ],
+   "sbagliate": [
+    "È un lavoratore subordinato: è il capo di tutta l'azienda.",
+    "La partenza è subordinata al bel tempo, quindi partiamo anche con la tempesta.",
+    "Ho subordinato il pane con il coltello."
+   ]
+  },
+  {
+   "parola": "tassativo",
+   "tipo": "aggettivo",
+   "definizione": "obbligatorio, senza eccezioni",
+   "definizione2": "deciso e preciso, da rispettare per forza",
+   "sinonimi": [
+    "obbligatorio",
+    "categorico",
+    "perentorio"
+   ],
+   "contrari": [
+    "facoltativo",
+    "flessibile"
+   ],
+   "frasi": [
+    "È {tassativo} presentarsi con il documento.",
+    "Il divieto di fumare è {tassativo}.",
+    "La consegna è {tassativa}: entro le dieci.",
+    "Ho ricevuto istruzioni {tassative}.",
+    "È {tassativo} spegnere il telefono in aula."
+   ],
+   "sbagliate": [
+    "È tassativo portare il documento, ma puoi anche lasciarlo a casa.",
+    "Il divieto è tassativo: se vuoi puoi fumare.",
+    "Il tassativo ha portato i clienti in stazione."
+   ]
+  },
+  {
+   "parola": "unanime",
+   "tipo": "aggettivo",
+   "definizione": "condiviso da tutti",
+   "definizione2": "deciso da tutti, senza nessuno contrario",
+   "sinonimi": [
+    "concorde",
+    "generale",
+    "comune"
+   ],
+   "contrari": [
+    "diviso",
+    "discorde"
+   ],
+   "frasi": [
+    "La decisione è stata {unanime}.",
+    "C'è un parere {unanime}: il film è bellissimo.",
+    "Ha ricevuto un applauso {unanime}.",
+    "Il voto è stato {unanime}.",
+    "Gli esperti sono {unanimi} su questo punto."
+   ],
+   "sbagliate": [
+    "La decisione è stata unanime: metà a favore e metà contro.",
+    "Il voto unanime è quello di una sola persona contro tutti.",
+    "Ho parlato a voce unanime perché ero in biblioteca."
+   ]
+  },
+  {
+   "parola": "esaustivo",
+   "tipo": "aggettivo",
+   "definizione": "completo, che dice tutto",
+   "definizione2": "che non tralascia niente",
+   "sinonimi": [
+    "completo",
+    "esauriente",
+    "dettagliato"
+   ],
+   "contrari": [
+    "incompleto",
+    "parziale"
+   ],
+   "frasi": [
+    "Il libro offre un quadro {esaustivo} dell'argomento.",
+    "Questo elenco non è {esaustivo}.",
+    "Ha dato una risposta {esaustiva}.",
+    "Serve un'analisi {esaustiva} del problema.",
+    "Il manuale è {esaustivo}, ma lungo."
+   ],
+   "sbagliate": [
+    "La risposta era esaustiva: una parola e basta.",
+    "Dopo la corsa il cane era esaustivo e si è sdraiato.",
+    "Il manuale è esaustivo: ha solo due pagine."
+   ]
+  },
+  {
+   "parola": "fondato",
+   "tipo": "aggettivo",
+   "definizione": "basato su ragioni o prove",
+   "definizione2": "giustificato, che ha una base solida",
+   "sinonimi": [
+    "giustificato",
+    "motivato",
+    "valido"
+   ],
+   "contrari": [
+    "infondato",
+    "ingiustificato"
+   ],
+   "frasi": [
+    "Ho il {fondato} sospetto che mi stia mentendo.",
+    "La sua paura è {fondata}.",
+    "È una critica {fondata}.",
+    "Le accuse non erano {fondate}.",
+    "Ha {fondati} motivi per lamentarsi."
+   ],
+   "sbagliate": [
+    "Il suo sospetto è fondato: non ha nessuna prova.",
+    "Ho fondato il cioccolato al sole.",
+    "La paura è fondata, quindi non c'è nessun motivo di averla."
+   ]
+  },
+  {
+   "parola": "labile",
+   "tipo": "aggettivo",
+   "definizione": "debole, che dura poco",
+   "definizione2": "fragile, che si perde facilmente",
+   "sinonimi": [
+    "fragile",
+    "debole",
+    "instabile"
+   ],
+   "contrari": [
+    "solido",
+    "stabile"
+   ],
+   "frasi": [
+    "Il confine tra gioco e lavoro è {labile}.",
+    "Ha una memoria {labile}: dimentica tutto.",
+    "È un equilibrio {labile}.",
+    "Il ricordo di quel giorno è {labile}.",
+    "La differenza tra i due termini è {labile}."
+   ],
+   "sbagliate": [
+    "Ha una memoria labile: ricorda tutto quello che ha letto in vita sua.",
+    "Il ponte è labile, quindi è il più solido della città.",
+    "Ho labile le mani con il sapone."
+   ]
+  }
+ ]
+}

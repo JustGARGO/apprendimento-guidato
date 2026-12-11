@@ -1,0 +1,1269 @@
+{
+ "fase": 18,
+ "titolo": "Parole da libro 18 – organizzare e gestire",
+ "parole": [
+  {
+   "parola": "accorpare",
+   "tipo": "verbo",
+   "definizione": "unire più cose in una sola",
+   "definizione2": "raggruppare",
+   "sinonimi": [
+    "unire",
+    "raggruppare",
+    "fondere"
+   ],
+   "contrari": [
+    "separare",
+    "dividere"
+   ],
+   "frasi": [
+    "Hanno {accorpato} due scuole.",
+    "{Accorpare} gli uffici per risparmiare.",
+    "Gli esami sono stati {accorpati}.",
+    "{Accorpiamo} le domande simili.",
+    "Due comuni {accorpati}."
+   ],
+   "sbagliate": [
+    "Hanno accorpato le classi dividendole in tante classi più piccole.",
+    "Ho accorpato la pasta.",
+    "Il cane accorpa la coda."
+   ]
+  },
+  {
+   "parola": "adibire",
+   "tipo": "verbo",
+   "definizione": "destinare a un certo uso",
+   "definizione2": "usare per uno scopo",
+   "sinonimi": [
+    "destinare",
+    "usare",
+    "impiegare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "La stanza è {adibita} a studio.",
+    "Un locale {adibito} a magazzino.",
+    "Hanno {adibito} la palestra a seggio.",
+    "{Adibire} un'area a parcheggio.",
+    "Il garage è {adibito} a cantina."
+   ],
+   "sbagliate": [
+    "La stanza adibita a cucina non ha mai uno scopo preciso né un uso.",
+    "Ho adibito la torta.",
+    "Il gatto adibisce sul tetto."
+   ]
+  },
+  {
+   "parola": "allestire",
+   "tipo": "verbo",
+   "definizione": "preparare, organizzare",
+   "definizione2": "mettere in ordine per un evento",
+   "sinonimi": [
+    "preparare",
+    "organizzare",
+    "montare"
+   ],
+   "contrari": [
+    "smontare"
+   ],
+   "frasi": [
+    "{Allestire} una mostra.",
+    "Hanno {allestito} un ospedale da campo.",
+    "{Allestire} la vetrina.",
+    "Lo spettacolo è stato {allestito} in fretta.",
+    "{Allestire} un banchetto."
+   ],
+   "sbagliate": [
+    "Hanno allestito la mostra smontando tutto e chiudendo la sala.",
+    "Ho allestito la minestra.",
+    "Il cane allestisce la palla."
+   ]
+  },
+  {
+   "parola": "amministrare",
+   "tipo": "verbo",
+   "definizione": "gestire, governare",
+   "definizione2": "curare beni o affari",
+   "sinonimi": [
+    "gestire",
+    "governare",
+    "dirigere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Amministrare} un condominio.",
+    "{Amministra} bene i suoi soldi.",
+    "{Amministrare} la giustizia.",
+    "Il comune è {amministrato} da una nuova giunta.",
+    "{Amministrare} un farmaco."
+   ],
+   "sbagliate": [
+    "Amministra bene i soldi: li spreca tutti in un giorno.",
+    "Ho amministrato la pasta.",
+    "Il gatto amministra sul tetto."
+   ]
+  },
+  {
+   "parola": "approntare",
+   "tipo": "verbo",
+   "definizione": "preparare in fretta",
+   "definizione2": "mettere a punto",
+   "sinonimi": [
+    "preparare",
+    "allestire",
+    "predisporre"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Approntare} un piano d'emergenza.",
+    "Hanno {approntato} i soccorsi.",
+    "{Approntare} un rimedio.",
+    "Il pranzo è stato {approntato} in un'ora.",
+    "{Approntare} le difese."
+   ],
+   "sbagliate": [
+    "Ha approntato il piano senza preparare niente.",
+    "Ho approntato il pane con il burro.",
+    "Il cane appronta la palla."
+   ]
+  },
+  {
+   "parola": "assegnare",
+   "tipo": "verbo",
+   "definizione": "dare a qualcuno un compito o una cosa",
+   "definizione2": "attribuire",
+   "sinonimi": [
+    "attribuire",
+    "affidare",
+    "conferire"
+   ],
+   "contrari": [
+    "togliere"
+   ],
+   "frasi": [
+    "{Assegnare} un premio.",
+    "Mi hanno {assegnato} un nuovo progetto.",
+    "{Assegnare} i compiti per casa.",
+    "Le borse di studio sono {assegnate} per merito.",
+    "{Assegnare} un posto."
+   ],
+   "sbagliate": [
+    "Ha assegnato il premio togliendolo al vincitore senza darlo a nessuno.",
+    "Ho assegnato la pasta nella pentola.",
+    "Il gatto assegna sul divano."
+   ]
+  },
+  {
+   "parola": "coadiuvare",
+   "tipo": "verbo",
+   "definizione": "aiutare qualcuno nel suo lavoro",
+   "definizione2": "collaborare",
+   "sinonimi": [
+    "aiutare",
+    "assistere",
+    "affiancare"
+   ],
+   "contrari": [
+    "ostacolare"
+   ],
+   "frasi": [
+    "L'infermiere {coadiuva} il medico.",
+    "{Coadiuvato} da due assistenti.",
+    "{Coadiuvare} la polizia.",
+    "La terapia è {coadiuvata} da esercizi.",
+    "{Coadiuvare} il direttore."
+   ],
+   "sbagliate": [
+    "L'assistente coadiuva il medico ostacolandolo in ogni modo.",
+    "Ho coadiuvato la pasta.",
+    "Il cane coadiuva la coda."
+   ]
+  },
+  {
+   "parola": "coordinare",
+   "tipo": "verbo",
+   "definizione": "organizzare insieme più persone o attività",
+   "definizione2": "armonizzare",
+   "sinonimi": [
+    "organizzare",
+    "dirigere",
+    "armonizzare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Coordinare} un gruppo di lavoro.",
+    "{Coordina} i soccorsi.",
+    "{Coordinare} i movimenti.",
+    "Un progetto ben {coordinato}.",
+    "{Coordinare} gli orari."
+   ],
+   "sbagliate": [
+    "Ha coordinato il gruppo lasciando ognuno fare a caso.",
+    "Ho coordinato la pasta.",
+    "Il gatto coordina sul tetto."
+   ]
+  },
+  {
+   "parola": "dirottare",
+   "tipo": "verbo",
+   "definizione": "far cambiare direzione",
+   "definizione2": "deviare",
+   "sinonimi": [
+    "deviare",
+    "spostare",
+    "indirizzare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'aereo è stato {dirottato}.",
+    "{Dirottare} il traffico.",
+    "Hanno {dirottato} i fondi su un altro progetto.",
+    "{Dirottare} le chiamate.",
+    "Il volo è {dirottato} su Bologna."
+   ],
+   "sbagliate": [
+    "Hanno dirottato l'aereo facendolo arrivare dove doveva, senza cambiare rotta.",
+    "Ho dirottato la torta.",
+    "Il cane dirotta la palla."
+   ]
+  },
+  {
+   "parola": "smistare",
+   "tipo": "verbo",
+   "definizione": "dividere e mandare nei posti giusti",
+   "definizione2": "distribuire",
+   "sinonimi": [
+    "distribuire",
+    "suddividere",
+    "ordinare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Smistare} la posta.",
+    "I pacchi vengono {smistati}.",
+    "{Smistare} i rifiuti.",
+    "{Smistare} le chiamate.",
+    "Il postino {smista} le lettere."
+   ],
+   "sbagliate": [
+    "Ha smistato la posta buttandola tutta insieme in un sacco.",
+    "Ho smistato la pasta.",
+    "Il gatto smista sul tetto."
+   ]
+  },
+  {
+   "parola": "espandere",
+   "tipo": "verbo",
+   "definizione": "allargare, ingrandire",
+   "definizione2": "diffondere",
+   "sinonimi": [
+    "allargare",
+    "ampliare",
+    "estendere"
+   ],
+   "contrari": [
+    "ridurre",
+    "restringere"
+   ],
+   "frasi": [
+    "{Espandere} l'azienda all'estero.",
+    "Il gas si {espande}.",
+    "{Espandere} le conoscenze.",
+    "La città si è {espansa}.",
+    "{Espandere} il mercato."
+   ],
+   "sbagliate": [
+    "Ha espanso l'azienda chiudendo tutte le sedi.",
+    "Ho espanso la torta.",
+    "Il cane espande la coda."
+   ]
+  },
+  {
+   "parola": "finalizzare",
+   "tipo": "verbo",
+   "definizione": "indirizzare a uno scopo; anche: concludere",
+   "definizione2": "completare",
+   "sinonimi": [
+    "indirizzare",
+    "orientare",
+    "concludere"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Un corso {finalizzato} al lavoro.",
+    "{Finalizzare} un accordo.",
+    "Le spese sono {finalizzate} alla ricerca.",
+    "{Finalizzare} gli sforzi.",
+    "Un progetto {finalizzato} all'inclusione."
+   ],
+   "sbagliate": [
+    "Un corso finalizzato al lavoro, senza nessuno scopo.",
+    "Ho finalizzato la pasta.",
+    "Il gatto finalizza sul tetto."
+   ]
+  },
+  {
+   "parola": "implementare",
+   "tipo": "verbo",
+   "definizione": "mettere in atto, realizzare",
+   "definizione2": "aggiungere una funzione",
+   "sinonimi": [
+    "attuare",
+    "realizzare",
+    "introdurre"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Implementare} un nuovo sistema.",
+    "La funzione è stata {implementata}.",
+    "{Implementare} le misure di sicurezza.",
+    "{Implementare} un software.",
+    "{Implementare} una strategia."
+   ],
+   "sbagliate": [
+    "Ha implementato il sistema senza metterlo in funzione.",
+    "Ho implementato la pasta.",
+    "Il cane implementa la palla."
+   ]
+  },
+  {
+   "parola": "incanalare",
+   "tipo": "verbo",
+   "definizione": "far scorrere in un canale; anche: indirizzare",
+   "definizione2": "dirigere",
+   "sinonimi": [
+    "indirizzare",
+    "convogliare",
+    "dirigere"
+   ],
+   "contrari": [
+    "disperdere"
+   ],
+   "frasi": [
+    "{Incanalare} l'acqua.",
+    "{Incanalare} le energie nello sport.",
+    "{Incanalare} la rabbia.",
+    "La folla è stata {incanalata} verso l'uscita.",
+    "{Incanalare} le idee."
+   ],
+   "sbagliate": [
+    "Ha incanalato l'acqua spargendola ovunque.",
+    "Ho incanalato la pasta.",
+    "Il gatto incanala la coda."
+   ]
+  },
+  {
+   "parola": "incaricare",
+   "tipo": "verbo",
+   "definizione": "dare un compito",
+   "definizione2": "affidare",
+   "sinonimi": [
+    "affidare",
+    "delegare",
+    "assegnare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "L'ho {incaricato} di comprare il pane.",
+    "Chi è {incaricato} delle pulizie?",
+    "{Incaricare} un avvocato.",
+    "È stato {incaricato} di formare il governo.",
+    "{Incaricare} un esperto."
+   ],
+   "sbagliate": [
+    "L'ho incaricato di comprare il pane: non gli ho chiesto niente.",
+    "Ho incaricato la pasta.",
+    "Il cane incarica la palla."
+   ]
+  },
+  {
+   "parola": "ingaggiare",
+   "tipo": "verbo",
+   "definizione": "assumere qualcuno per un lavoro",
+   "definizione2": "impegnare in una lotta",
+   "sinonimi": [
+    "assumere",
+    "reclutare",
+    "scritturare"
+   ],
+   "contrari": [
+    "licenziare"
+   ],
+   "frasi": [
+    "Hanno {ingaggiato} un nuovo attaccante.",
+    "{Ingaggiare} un investigatore.",
+    "{Ingaggiare} una battaglia.",
+    "Il cantante è stato {ingaggiato} per la festa.",
+    "{Ingaggiare} una sfida."
+   ],
+   "sbagliate": [
+    "Hanno ingaggiato il calciatore licenziandolo.",
+    "Ho ingaggiato la pasta.",
+    "Il gatto ingaggia sul tetto."
+   ]
+  },
+  {
+   "parola": "monitorare",
+   "tipo": "verbo",
+   "definizione": "controllare nel tempo",
+   "definizione2": "sorvegliare",
+   "sinonimi": [
+    "controllare",
+    "sorvegliare",
+    "seguire"
+   ],
+   "contrari": [
+    "trascurare"
+   ],
+   "frasi": [
+    "{Monitorare} la pressione.",
+    "La situazione è {monitorata}.",
+    "{Monitorare} i progressi.",
+    "{Monitorare} il traffico.",
+    "{Monitorare} le spese."
+   ],
+   "sbagliate": [
+    "Monitora la pressione senza mai misurarla.",
+    "Ho monitorato la pasta con la televisione.",
+    "Il cane monitora la coda."
+   ]
+  },
+  {
+   "parola": "pianificare",
+   "tipo": "verbo",
+   "definizione": "organizzare in anticipo",
+   "definizione2": "programmare",
+   "sinonimi": [
+    "programmare",
+    "organizzare",
+    "progettare"
+   ],
+   "contrari": [
+    "improvvisare"
+   ],
+   "frasi": [
+    "{Pianificare} lo studio.",
+    "Un viaggio ben {pianificato}.",
+    "{Pianificare} le spese.",
+    "{Pianificare} il futuro.",
+    "{Pianificare} le ferie."
+   ],
+   "sbagliate": [
+    "Ha pianificato il viaggio partendo all'improvviso senza nessun programma.",
+    "Ho pianificato la pasta.",
+    "Il gatto pianifica sul tetto."
+   ]
+  },
+  {
+   "parola": "presiedere",
+   "tipo": "verbo",
+   "definizione": "guidare una riunione o un'istituzione",
+   "definizione2": "dirigere",
+   "sinonimi": [
+    "dirigere",
+    "guidare",
+    "coordinare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Presiedere} una riunione.",
+    "Il giudice {presiede} il processo.",
+    "{Presiede} la commissione d'esame.",
+    "{Presiedere} un'associazione.",
+    "La seduta è {presieduta} dal sindaco."
+   ],
+   "sbagliate": [
+    "Ha presieduto la riunione senza parteciparvi.",
+    "Ho presieduto la pasta.",
+    "Il cane presiede la palla."
+   ]
+  },
+  {
+   "parola": "prevenire",
+   "tipo": "verbo",
+   "definizione": "evitare che qualcosa accada",
+   "definizione2": "anticipare",
+   "sinonimi": [
+    "evitare",
+    "impedire",
+    "anticipare"
+   ],
+   "contrari": [
+    "provocare"
+   ],
+   "frasi": [
+    "{Prevenire} è meglio che curare.",
+    "{Prevenire} gli incidenti.",
+    "{Prevenire} le malattie.",
+    "Ha {prevenuto} la mia domanda.",
+    "Misure per {prevenire} gli incendi."
+   ],
+   "sbagliate": [
+    "Ha prevenuto l'incendio dando fuoco al bosco.",
+    "Ho prevenuto la pasta.",
+    "Il gatto previene la coda."
+   ]
+  },
+  {
+   "parola": "privilegiare",
+   "tipo": "verbo",
+   "definizione": "preferire, favorire",
+   "definizione2": "dare più importanza",
+   "sinonimi": [
+    "preferire",
+    "favorire",
+    "prediligere"
+   ],
+   "contrari": [
+    "trascurare"
+   ],
+   "frasi": [
+    "{Privilegiare} la qualità.",
+    "{Privilegiare} i prodotti locali.",
+    "{Privilegiare} il dialogo.",
+    "Lo studio {privilegia} la pratica.",
+    "{Privilegiare} i più deboli."
+   ],
+   "sbagliate": [
+    "Ha privilegiato la qualità scegliendo il prodotto peggiore.",
+    "Ho privilegiato la pasta.",
+    "Il cane privilegia la palla."
+   ]
+  },
+  {
+   "parola": "razionare",
+   "tipo": "verbo",
+   "definizione": "distribuire in quantità limitate",
+   "definizione2": "limitare",
+   "sinonimi": [
+    "limitare",
+    "dosare",
+    "distribuire"
+   ],
+   "contrari": [
+    "sprecare"
+   ],
+   "frasi": [
+    "{Razionare} l'acqua.",
+    "In guerra il cibo era {razionato}.",
+    "{Razionare} le energie.",
+    "{Razionare} i dolci.",
+    "La benzina è {razionata}."
+   ],
+   "sbagliate": [
+    "Hanno razionato l'acqua sprecandola senza limiti.",
+    "Ho razionato il cane.",
+    "Il gatto raziona sul tetto."
+   ]
+  },
+  {
+   "parola": "reclutare",
+   "tipo": "verbo",
+   "definizione": "cercare e prendere persone per un'attività",
+   "definizione2": "assumere",
+   "sinonimi": [
+    "assumere",
+    "arruolare",
+    "ingaggiare"
+   ],
+   "contrari": [
+    "congedare"
+   ],
+   "frasi": [
+    "{Reclutare} volontari.",
+    "{Reclutare} nuovi soldati.",
+    "L'azienda {recluta} giovani.",
+    "{Reclutare} i partecipanti a uno studio.",
+    "{Reclutare} personale."
+   ],
+   "sbagliate": [
+    "Ha reclutato volontari mandandoli tutti via.",
+    "Ho reclutato la pasta.",
+    "Il cane recluta la coda."
+   ]
+  },
+  {
+   "parola": "regolamentare",
+   "tipo": "verbo",
+   "definizione": "stabilire regole",
+   "definizione2": "disciplinare",
+   "sinonimi": [
+    "disciplinare",
+    "normare",
+    "regolare"
+   ],
+   "contrari": [
+    "liberalizzare"
+   ],
+   "frasi": [
+    "{Regolamentare} il traffico.",
+    "{Regolamentare} l'uso dei telefoni.",
+    "Un settore {regolamentato}.",
+    "{Regolamentare} l'accesso.",
+    "{Regolamentare} le vendite online."
+   ],
+   "sbagliate": [
+    "Hanno regolamentato il traffico togliendo ogni regola.",
+    "Ho regolamentato la pasta.",
+    "Il gatto regolamenta sul tetto."
+   ]
+  },
+  {
+   "parola": "rendicontare",
+   "tipo": "verbo",
+   "definizione": "presentare il resoconto delle spese",
+   "definizione2": "rendere conto",
+   "sinonimi": [
+    "documentare",
+    "giustificare",
+    "dichiarare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Rendicontare} le spese.",
+    "Ogni euro va {rendicontato}.",
+    "{Rendicontare} i fondi europei.",
+    "{Rendicontare} le attività.",
+    "Le spese sono state {rendicontate}."
+   ],
+   "sbagliate": [
+    "Ha rendicontato le spese senza dire niente a nessuno né mostrare carte.",
+    "Ho rendicontato la pasta.",
+    "Il cane rendiconta la palla."
+   ]
+  },
+  {
+   "parola": "sovrintendere",
+   "tipo": "verbo",
+   "definizione": "controllare e dirigere",
+   "definizione2": "sorvegliare",
+   "sinonimi": [
+    "dirigere",
+    "controllare",
+    "supervisionare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Sovrintendere} ai lavori.",
+    "{Sovrintende} alla sicurezza.",
+    "{Sovrintendere} all'organizzazione.",
+    "Chi {sovrintende} al progetto?",
+    "{Sovrintendere} agli esami."
+   ],
+   "sbagliate": [
+    "Sovrintende ai lavori senza mai controllare niente.",
+    "Ho sovrinteso la pasta.",
+    "Il gatto sovrintende la coda."
+   ]
+  },
+  {
+   "parola": "stanziare",
+   "tipo": "verbo",
+   "definizione": "destinare una somma",
+   "definizione2": "mettere a disposizione soldi",
+   "sinonimi": [
+    "destinare",
+    "assegnare",
+    "investire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Il governo ha {stanziato} un milione.",
+    "{Stanziare} fondi per la scuola.",
+    "I soldi {stanziati} non bastano.",
+    "{Stanziare} risorse.",
+    "Sono stati {stanziati} nuovi fondi."
+   ],
+   "sbagliate": [
+    "Ha stanziato i fondi togliendoli al progetto.",
+    "Ho stanziato la pasta.",
+    "Il cane stanzia la palla."
+   ]
+  },
+  {
+   "parola": "supervisionare",
+   "tipo": "verbo",
+   "definizione": "controllare il lavoro degli altri",
+   "definizione2": "sorvegliare",
+   "sinonimi": [
+    "controllare",
+    "sovrintendere",
+    "coordinare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Supervisionare} un tirocinante.",
+    "Il lavoro è {supervisionato}.",
+    "{Supervisionare} gli esperimenti.",
+    "{Supervisionare} la produzione.",
+    "Chi {supervisiona}?"
+   ],
+   "sbagliate": [
+    "Ha supervisionato il lavoro senza guardarlo.",
+    "Ho supervisionato la pasta.",
+    "Il gatto supervisiona la coda."
+   ]
+  },
+  {
+   "parola": "ultimare",
+   "tipo": "verbo",
+   "definizione": "finire, completare",
+   "definizione2": "portare a termine",
+   "sinonimi": [
+    "completare",
+    "terminare",
+    "concludere"
+   ],
+   "contrari": [
+    "iniziare"
+   ],
+   "frasi": [
+    "{Ultimare} i lavori.",
+    "I lavori saranno {ultimati} a giugno.",
+    "{Ultimare} la tesi.",
+    "{Ultimare} i preparativi.",
+    "{Ultimare} un progetto."
+   ],
+   "sbagliate": [
+    "Ha ultimato i lavori lasciandoli a metà.",
+    "Ho ultimato la pasta.",
+    "Il cane ultima la coda."
+   ]
+  },
+  {
+   "parola": "avvicendare",
+   "tipo": "verbo",
+   "definizione": "alternare, far succedere uno dopo l'altro",
+   "definizione2": "sostituire a turno",
+   "sinonimi": [
+    "alternare",
+    "sostituire",
+    "scambiare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Avvicendare} i turni.",
+    "Le stagioni si {avvicendano}.",
+    "{Avvicendare} le colture.",
+    "Gli allenatori si sono {avvicendati}.",
+    "{Avvicendare} i giocatori."
+   ],
+   "sbagliate": [
+    "Ha avvicendato i turni facendo lavorare sempre la stessa persona.",
+    "Ho avvicendato la pasta.",
+    "Il gatto avvicenda sul tetto."
+   ]
+  },
+  {
+   "parola": "calibrare",
+   "tipo": "verbo",
+   "definizione": "regolare con precisione",
+   "definizione2": "dosare",
+   "sinonimi": [
+    "regolare",
+    "dosare",
+    "tarare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Calibrare} le parole.",
+    "{Calibrare} lo strumento.",
+    "Una dieta {calibrata}.",
+    "{Calibrare} lo sforzo.",
+    "{Calibrare} la dose."
+   ],
+   "sbagliate": [
+    "Ha calibrato lo strumento senza regolarlo per niente.",
+    "Ho calibrato la pasta.",
+    "Il cane calibra la coda."
+   ]
+  },
+  {
+   "parola": "centralizzare",
+   "tipo": "verbo",
+   "definizione": "concentrare in un unico centro",
+   "definizione2": "accentrare",
+   "sinonimi": [
+    "accentrare",
+    "concentrare",
+    "unificare"
+   ],
+   "contrari": [
+    "decentrare"
+   ],
+   "frasi": [
+    "{Centralizzare} i servizi.",
+    "{Centralizzare} il potere.",
+    "Un sistema {centralizzato}.",
+    "{Centralizzare} gli acquisti.",
+    "{Centralizzare} i dati."
+   ],
+   "sbagliate": [
+    "Ha centralizzato i servizi sparpagliandoli in tutta la regione.",
+    "Ho centralizzato la pasta.",
+    "Il gatto centralizza la coda."
+   ]
+  },
+  {
+   "parola": "decentrare",
+   "tipo": "verbo",
+   "definizione": "spostare lontano dal centro",
+   "definizione2": "distribuire",
+   "sinonimi": [
+    "distribuire",
+    "delocalizzare",
+    "dislocare"
+   ],
+   "contrari": [
+    "centralizzare"
+   ],
+   "frasi": [
+    "{Decentrare} gli uffici.",
+    "{Decentrare} i servizi nei quartieri.",
+    "{Decentrare} il potere.",
+    "Un'amministrazione {decentrata}.",
+    "{Decentrare} le decisioni."
+   ],
+   "sbagliate": [
+    "Ha decentrato gli uffici riunendoli tutti in centro.",
+    "Ho decentrato la pasta.",
+    "Il cane decentra la palla."
+   ]
+  },
+  {
+   "parola": "diversificare",
+   "tipo": "verbo",
+   "definizione": "rendere vario",
+   "definizione2": "differenziare",
+   "sinonimi": [
+    "differenziare",
+    "variare",
+    "ampliare"
+   ],
+   "contrari": [
+    "uniformare"
+   ],
+   "frasi": [
+    "{Diversificare} gli investimenti.",
+    "{Diversificare} l'alimentazione.",
+    "{Diversificare} l'offerta.",
+    "{Diversificare} le attività.",
+    "Un'economia {diversificata}."
+   ],
+   "sbagliate": [
+    "Ha diversificato l'alimentazione mangiando sempre la stessa cosa.",
+    "Ho diversificato la pasta.",
+    "Il gatto diversifica la coda."
+   ]
+  },
+  {
+   "parola": "esternalizzare",
+   "tipo": "verbo",
+   "definizione": "affidare un lavoro a un'altra azienda",
+   "definizione2": "appaltare",
+   "sinonimi": [
+    "appaltare",
+    "delegare"
+   ],
+   "contrari": [
+    "internalizzare"
+   ],
+   "frasi": [
+    "{Esternalizzare} le pulizie.",
+    "{Esternalizzare} il servizio clienti.",
+    "Hanno {esternalizzato} la mensa.",
+    "{Esternalizzare} costa meno.",
+    "{Esternalizzare} la contabilità."
+   ],
+   "sbagliate": [
+    "Ha esternalizzato le pulizie facendole fare ai propri dipendenti.",
+    "Ho esternalizzato la pasta.",
+    "Il cane esternalizza la coda."
+   ]
+  },
+  {
+   "parola": "fronteggiare",
+   "tipo": "verbo",
+   "definizione": "affrontare un problema",
+   "definizione2": "opporsi",
+   "sinonimi": [
+    "affrontare",
+    "contrastare",
+    "gestire"
+   ],
+   "contrari": [
+    "evitare"
+   ],
+   "frasi": [
+    "{Fronteggiare} un'emergenza.",
+    "{Fronteggiare} la crisi.",
+    "{Fronteggiare} le spese.",
+    "{Fronteggiare} il nemico.",
+    "Come {fronteggiare} l'ansia?"
+   ],
+   "sbagliate": [
+    "Ha fronteggiato l'emergenza scappando via.",
+    "Ho fronteggiato la pasta.",
+    "Il gatto fronteggia la coda."
+   ]
+  },
+  {
+   "parola": "quantificare",
+   "tipo": "verbo",
+   "definizione": "stabilire la quantità",
+   "definizione2": "misurare",
+   "sinonimi": [
+    "misurare",
+    "calcolare",
+    "valutare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Quantificare} i danni.",
+    "È difficile {quantificare} il dolore.",
+    "{Quantificare} i costi.",
+    "{Quantificare} un risultato.",
+    "{Quantificare} il tempo necessario."
+   ],
+   "sbagliate": [
+    "Ha quantificato i danni senza contare né misurare niente.",
+    "Ho quantificato la pasta con il pensiero.",
+    "Il cane quantifica la coda."
+   ]
+  },
+  {
+   "parola": "ripartire",
+   "tipo": "verbo",
+   "definizione": "dividere tra più persone; anche: partire di nuovo",
+   "definizione2": "distribuire",
+   "sinonimi": [
+    "dividere",
+    "distribuire",
+    "suddividere"
+   ],
+   "contrari": [
+    "accentrare"
+   ],
+   "frasi": [
+    "{Ripartire} le spese.",
+    "I compiti sono {ripartiti} tra tutti.",
+    "{Ripartire} il lavoro.",
+    "{Ripartire} gli utili.",
+    "{Ripartire} da zero."
+   ],
+   "sbagliate": [
+    "Ha ripartito le spese pagando tutto da solo.",
+    "Ho ripartito la pasta con il martello.",
+    "Il gatto riparte la coda."
+   ]
+  },
+  {
+   "parola": "scaglionare",
+   "tipo": "verbo",
+   "definizione": "distribuire in tempi diversi",
+   "definizione2": "dividere in gruppi",
+   "sinonimi": [
+    "dilazionare",
+    "distribuire",
+    "rateizzare"
+   ],
+   "contrari": [
+    "concentrare"
+   ],
+   "frasi": [
+    "{Scaglionare} gli ingressi.",
+    "Il pagamento è {scaglionato}.",
+    "{Scaglionare} le ferie.",
+    "{Scaglionare} gli orari.",
+    "Le uscite sono {scaglionate}."
+   ],
+   "sbagliate": [
+    "Ha scaglionato gli ingressi facendo entrare tutti nello stesso momento.",
+    "Ho scaglionato la pasta.",
+    "Il cane scagliona la palla."
+   ]
+  },
+  {
+   "parola": "snellire",
+   "tipo": "verbo",
+   "definizione": "rendere più semplice e veloce",
+   "definizione2": "alleggerire",
+   "sinonimi": [
+    "semplificare",
+    "alleggerire",
+    "velocizzare"
+   ],
+   "contrari": [
+    "appesantire",
+    "complicare"
+   ],
+   "frasi": [
+    "{Snellire} la burocrazia.",
+    "{Snellire} le procedure.",
+    "{Snellire} il testo.",
+    "Un processo {snellito}.",
+    "{Snellire} i tempi."
+   ],
+   "sbagliate": [
+    "Ha snellito le procedure aggiungendo cento passaggi.",
+    "Ho snellito la pasta.",
+    "Il gatto snellisce la coda."
+   ]
+  },
+  {
+   "parola": "strutturare",
+   "tipo": "verbo",
+   "definizione": "organizzare in modo ordinato",
+   "definizione2": "dare una struttura",
+   "sinonimi": [
+    "organizzare",
+    "ordinare",
+    "articolare"
+   ],
+   "contrari": [
+    "disorganizzare"
+   ],
+   "frasi": [
+    "{Strutturare} un discorso.",
+    "Un corso ben {strutturato}.",
+    "{Strutturare} la giornata.",
+    "{Strutturare} un progetto.",
+    "Un'intervista {strutturata}."
+   ],
+   "sbagliate": [
+    "Ha strutturato il discorso dicendo cose a caso senza ordine.",
+    "Ho strutturato la pasta.",
+    "Il cane struttura la coda."
+   ]
+  },
+  {
+   "parola": "uniformare",
+   "tipo": "verbo",
+   "definizione": "rendere uguale",
+   "definizione2": "adeguare",
+   "sinonimi": [
+    "uguagliare",
+    "adeguare",
+    "omologare"
+   ],
+   "contrari": [
+    "diversificare"
+   ],
+   "frasi": [
+    "{Uniformare} le regole.",
+    "{Uniformare} i prezzi.",
+    "{Uniformarsi} alla maggioranza.",
+    "{Uniformare} i documenti.",
+    "{Uniformare} lo stile."
+   ],
+   "sbagliate": [
+    "Ha uniformato le regole rendendole tutte diverse.",
+    "Ho uniformato la pasta.",
+    "Il gatto uniforma la coda."
+   ]
+  },
+  {
+   "parola": "valorizzare",
+   "tipo": "verbo",
+   "definizione": "dare valore, mettere in risalto",
+   "definizione2": "far apprezzare",
+   "sinonimi": [
+    "esaltare",
+    "migliorare",
+    "apprezzare"
+   ],
+   "contrari": [
+    "svalutare",
+    "sminuire"
+   ],
+   "frasi": [
+    "{Valorizzare} il territorio.",
+    "{Valorizzare} i talenti.",
+    "Un vestito che la {valorizza}.",
+    "{Valorizzare} il patrimonio.",
+    "{Valorizzare} le differenze."
+   ],
+   "sbagliate": [
+    "Ha valorizzato il territorio abbandonandolo e rovinandolo.",
+    "Ho valorizzato la pasta.",
+    "Il cane valorizza la coda."
+   ]
+  },
+  {
+   "parola": "destinare",
+   "tipo": "verbo",
+   "definizione": "assegnare a uno scopo o a un luogo",
+   "definizione2": "riservare",
+   "sinonimi": [
+    "assegnare",
+    "riservare",
+    "adibire"
+   ],
+   "contrari": [],
+   "frasi": [
+    "I fondi sono {destinati} alla ricerca.",
+    "{Destinare} una stanza agli ospiti.",
+    "Era {destinato} a vincere.",
+    "{Destinare} risorse.",
+    "Un pacco {destinato} a te."
+   ],
+   "sbagliate": [
+    "Ha destinato i fondi alla ricerca senza darle un solo euro.",
+    "Ho destinato la pasta.",
+    "Il gatto destina la coda."
+   ]
+  },
+  {
+   "parola": "corredare",
+   "tipo": "verbo",
+   "definizione": "fornire di ciò che serve",
+   "definizione2": "completare con aggiunte",
+   "sinonimi": [
+    "fornire",
+    "dotare",
+    "accompagnare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "Una domanda {corredata} di documenti.",
+    "{Corredare} un libro di immagini.",
+    "Una tesi {corredata} di grafici.",
+    "{Corredare} di note.",
+    "Un prodotto {corredato} di istruzioni."
+   ],
+   "sbagliate": [
+    "Una domanda corredata di documenti senza nessun allegato.",
+    "Ho corredato la pasta.",
+    "Il cane correda la palla."
+   ]
+  },
+  {
+   "parola": "dotare",
+   "tipo": "verbo",
+   "definizione": "fornire di qualcosa",
+   "definizione2": "equipaggiare",
+   "sinonimi": [
+    "fornire",
+    "equipaggiare",
+    "munire"
+   ],
+   "contrari": [
+    "privare"
+   ],
+   "frasi": [
+    "La scuola è {dotata} di una palestra.",
+    "{Dotare} gli agenti di telecamere.",
+    "È {dotato} di grande talento.",
+    "{Dotare} la città di nuovi parchi.",
+    "Un'auto {dotata} di navigatore."
+   ],
+   "sbagliate": [
+    "La scuola è dotata di una palestra: non ce l'ha.",
+    "Ho dotato la pasta.",
+    "Il gatto dota la coda."
+   ]
+  },
+  {
+   "parola": "equipaggiare",
+   "tipo": "verbo",
+   "definizione": "fornire dell'attrezzatura necessaria",
+   "definizione2": "attrezzare",
+   "sinonimi": [
+    "attrezzare",
+    "fornire",
+    "dotare"
+   ],
+   "contrari": [],
+   "frasi": [
+    "{Equipaggiare} una nave.",
+    "Ben {equipaggiati} per la montagna.",
+    "{Equipaggiare} un laboratorio.",
+    "{Equipaggiare} i soldati.",
+    "Un'auto {equipaggiata}."
+   ],
+   "sbagliate": [
+    "Ha equipaggiato la spedizione lasciandola senza niente.",
+    "Ho equipaggiato la pasta.",
+    "Il cane equipaggia la coda."
+   ]
+  },
+  {
+   "parola": "preservare",
+   "tipo": "verbo",
+   "definizione": "proteggere, conservare",
+   "definizione2": "difendere da un danno",
+   "sinonimi": [
+    "proteggere",
+    "conservare",
+    "salvaguardare"
+   ],
+   "contrari": [
+    "distruggere"
+   ],
+   "frasi": [
+    "{Preservare} l'ambiente.",
+    "{Preservare} la salute.",
+    "{Preservare} le tradizioni.",
+    "{Preservare} i cibi dal caldo.",
+    "{Preservare} la memoria."
+   ],
+   "sbagliate": [
+    "Ha preservato l'ambiente inquinandolo.",
+    "Ho preservato la pasta con il pensiero.",
+    "Il gatto preserva la coda."
+   ]
+  },
+  {
+   "parola": "salvaguardare",
+   "tipo": "verbo",
+   "definizione": "proteggere, difendere",
+   "definizione2": "tutelare",
+   "sinonimi": [
+    "proteggere",
+    "tutelare",
+    "difendere"
+   ],
+   "contrari": [
+    "danneggiare"
+   ],
+   "frasi": [
+    "{Salvaguardare} il paesaggio.",
+    "{Salvaguardare} i diritti.",
+    "{Salvaguardare} la privacy.",
+    "{Salvaguardare} posti di lavoro.",
+    "{Salvaguardare} la biodiversità."
+   ],
+   "sbagliate": [
+    "Ha salvaguardato i diritti calpestandoli.",
+    "Ho salvaguardato la pasta.",
+    "Il cane salvaguarda la coda."
+   ]
+  },
+  {
+   "parola": "accantonare",
+   "tipo": "verbo",
+   "definizione": "mettere da parte",
+   "definizione2": "rimandare",
+   "sinonimi": [
+    "mettere da parte",
+    "rimandare",
+    "risparmiare"
+   ],
+   "contrari": [
+    "riprendere"
+   ],
+   "frasi": [
+    "{Accantonare} dei soldi.",
+    "{Accantonare} un progetto.",
+    "{Accantonare} un'idea.",
+    "{Accantonare} le divergenze.",
+    "{Accantonare} una parte dello stipendio."
+   ],
+   "sbagliate": [
+    "Ha accantonato i soldi spendendoli tutti subito.",
+    "Ho accantonato la pasta in padella per mangiarla adesso.",
+    "Il gatto accantona la coda."
+   ]
+  }
+ ]
+}
